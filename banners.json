@@ -1,0 +1,40 @@
+{
+ "updatedAt": "2027-01-01T09:30+09:00",
+ "note": "최근 1주 유튜브 조회수 순(언론사·학내 언론 공식 채널). 조회수는 확인 시각 기준. 3일마다 갱신.",
+ "items": [
+  {
+   "kind": "video",
+   "title": "\"탄핵만 하고 있냐\" 불신 '눈덩이'..세계가 주목한 '대학생들의 분노' / SBS / 모아보는 뉴스",
+   "source": "SBS 뉴스",
+   "views": 1681813,
+   "link": "https://www.youtube.com/watch?v=UVmfXWODWI4",
+   "thumb": "https://i.ytimg.com/vi/UVmfXWODWI4/hqdefault.jpg",
+   "checkedAt": "2027-01-01T09:30+09:00",
+   "url": "https://www.youtube.com/watch?v=UVmfXWODWI4",
+   "viewsText": "168만"
+  },
+  {
+   "kind": "video",
+   "title": "대학생부터 졸업생, 중고생까지…번지는 ‘탄핵 규탄’ 어디까지 이어질까 [현장쏙] / 연합뉴스TV(YonhapnewsTV)",
+   "source": "연합뉴스TV",
+   "views": 604097,
+   "link": "https://www.youtube.com/watch?v=nbKBUfwR7U4",
+   "thumb": "https://i.ytimg.com/vi/nbKBUfwR7U4/hqdefault.jpg",
+   "checkedAt": "2027-01-01T09:30+09:00",
+   "url": "https://www.youtube.com/watch?v=nbKBUfwR7U4",
+   "viewsText": "60만"
+  },
+  {
+   "kind": "video",
+   "title": "[🔴 속보] 청소년도 거리로···27일 국회 앞 '탄핵 반대' 행진 예고 [이슈UP]",
+   "source": "뉴스TVCHOSUN",
+   "views": 522601,
+   "link": "https://www.youtube.com/watch?v=bmyIfJUz9ZY",
+   "thumb": "https://i.ytimg.com/vi/bmyIfJUz9ZY/hqdefault.jpg",
+   "checkedAt": "2027-01-01T09:30+09:00",
+   "url": "https://www.youtube.com/watch?v=bmyIfJUz9ZY",
+   "viewsText": "52만"
+  }
+ ],
+ "basis": "유튜브 언론사·학내 언론 채널 · 이번 주 조회수순"
+}

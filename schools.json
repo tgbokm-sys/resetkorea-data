@@ -1,0 +1,2425 @@
+{
+ "updatedAt": "2026-12-26T01:41:08+09:00",
+ "topic": "조희대 대법원장 탄핵소추안 가결(2026-12-10) 규탄 학생총회",
+ "sources": {
+  "namu": "https://namu.wiki/w/2026년 대학가 조희대 탄핵 규탄 학생총회",
+  "siguk": "https://siguk-today.com/news/",
+  "hankyung1222": "https://www.hankyung.com/article/2026122262271",
+  "etoday1221": "https://www.etoday.co.kr/news/view/2663450",
+  "etoday1223": "https://www.etoday.co.kr/news/view/2664818",
+  "newdaily1223": "https://www.newdaily.co.kr/site/data/html/2026/12/23/2026122350283.html",
+  "yna1223": "https://www.yna.co.kr/view/MYH20261223008400038",
+  "yna1223sum": "https://www.yna.co.kr/view/AKR20261223087853004",
+  "kbs1224": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8747000",
+  "yna1224ajou": "https://www.yna.co.kr/view/AKR20261223176951061",
+  "yna1224jnu": "https://www.yna.co.kr/view/AKR20261223179951054",
+  "yna1223postech": "https://www.yna.co.kr/view/AKR20261223181600053",
+  "yna1223gachon": "https://www.yna.co.kr/view/AKR20261223177400061",
+  "yna1223rally": "https://www.yna.co.kr/view/AKR20261223181051004",
+  "joongang1223": "https://www.joongang.co.kr/article/25490331",
+  "tf1223": "https://news.tf.co.kr/read/life/2404952.htm",
+  "mbc1223": "https://imnews.imbc.com/replay/2026/nw2500/article/10002787_36989.html",
+  "pressian1224postech": "https://www.pressian.com/pages/articles/2026122402310512001",
+  "hidomin1224postech": "https://www.hidomin.com/news/articleView.html?idxno=735268",
+  "ytn1224jnu": "https://www.ytn.co.kr/_ln/0115_202612240256342131",
+  "kyeonggi1224ajou": "https://www.kyeonggi.com/article/20261224580004",
+  "seoul1223jeju": "https://www.seoul.co.kr/news/society/2026/12/23/20261223500298",
+  "kbs1223hanyang": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8746780",
+  "cctimes1223": "https://www.cctimes.kr/news/articleView.html?idxno=944074",
+  "ytv1223postech": "https://www.yonhapnewstv.co.kr/news/MYH20261223214355ExT",
+  "joongang1223jnu": "https://www.joongang.co.kr/article/25490328",
+  "kbc1223chosun": "https://news.ikbc.co.kr/article/view/kbc202612230093",
+  "khan1224jnu": "https://www.khan.co.kr/article/202612240142001/amp",
+  "kbs1223jnu": "https://news.kbs.co.kr/news/mobile/view/view.do?ncd=8746591",
+  "kbs1222yonsei": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8745212",
+  "kbs1223ulsan": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8746636",
+  "ekn1224jnu": "https://m.ekn.kr/view.php?key=20261224020317655",
+  "incheontoday1222": "https://www.incheontoday.com/news/articleView.html?idxno=328174",
+  "yna1224postech": "https://www.yna.co.kr/view/AKR20261224003700053",
+  "yna1223focus": "https://www.yna.co.kr/view/MYH20261223004700038",
+  "chosunbiz1223konkuk": "https://biz.chosun.com/topics/topics_social/2026/12/23/BBBJ2QRWRFATTDCQPVDU73BJC4/",
+  "chosun1223cbnu": "https://www.chosun.com/national/regional/chungcheong/2026/12/23/EZUNDEB5R5DIPFCCJGUHJNRXDI/",
+  "kbmaeil1224postech": "https://www.kbmaeil.com/article/20261224500014",
+  "newsis1224gyeonggi": "https://www.newsis.com/view/NISX20261224_0003922127",
+  "newdaily1223uos": "https://www.newdaily.co.kr/site/data/html/2026/12/23/2026122350246.html",
+  "jejusori1223": "https://www.jejusori.net/news/articleView.html?idxno=509601",
+  "fn1224jnu": "https://www.fnnews.com/news/202612240103012337",
+  "ytv1224postech": "https://www.yonhapnewstv.co.kr/news/AKR20261224043929mz5",
+  "ytv1224jnu": "https://www.yonhapnewstv.co.kr/news/MYH20261224054040nC9",
+  "busan1224edit": "https://mobile.busan.com/view/busan/view.php?code=2026122317585654437",
+  "jejusori1224final": "https://www.jejusori.net/news/articleView.html?idxno=509606",
+  "jejusori1224clash": "https://www.jejusori.net/news/articleView.html?idxno=509604",
+  "jejusori1223result": "https://www.jejusori.net/news/articleView.html?idxno=509603",
+  "newsis1222cau": "https://www.newsis.com/view/NISX20261222_0003918417",
+  "ytv1224gangwon": "https://www.yonhapnewstv.co.kr/news/MYH2026122406001561E",
+  "donga1224postech": "https://www.donga.com/news/Society/article/all/20261224/135259758/1",
+  "yna1222police": "https://www.yna.co.kr/view/AKR20261222044600004",
+  "chosunbiz1224sum": "https://biz.chosun.com/topics/topics_social/2026/12/24/FW6MAQQ6YRFF7DLIW3RMCHYO6I/",
+  "etoday1224sum": "https://www.etoday.co.kr/news/view/2664848",
+  "khan1223gangwon": "https://www.khan.co.kr/article/202612231153001",
+  "samda1224jeju": "https://www.samdailbo.com/news/articleView.html?idxno=300320",
+  "kbs1222snu": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8745674",
+  "hani1223delib": "https://www.hani.co.kr/arti/society/society_general/1293445.html",
+  "news1_1224postech": "https://www.news1.kr/local/daegu-gyeongbuk/6397283",
+  "fn1224jnu2": "https://www.fnnews.com/news/202612240654399337",
+  "fn1224gyeonggi": "https://www.fnnews.com/news/202612240709387977",
+  "seoul1224postech": "https://www.seoul.co.kr/news/society/2026/12/24/20261224500013",
+  "fn1224jeju": "https://www.fnnews.com/news/202612240726084474",
+  "straight1224": "https://www.straightnews.co.kr/news/articleView.html?idxno=318475",
+  "yna1222sogang": "https://www.yna.co.kr/view/AKR20261222186800004",
+  "khan1224quorum": "https://www.khan.co.kr/article/202612240600021",
+  "fn1224spread": "https://www.fnnews.com/news/202612240747285494",
+  "kyosu1221": "https://www.kyosu.net/news/articleView.html?idxno=214051",
+  "jejumbc1224": "https://jejumbc.com/NewsArticle/880743",
+  "maeil1224sum": "https://www.m-i.kr/news/articleView.html?idxno=2034945",
+  "hani1224jnu": "https://www.hani.co.kr/arti/area/honam/1293462.html",
+  "news1_1224ajou": "https://www.news1.kr/local/gyeonggi/6397337",
+  "khan1224sum": "https://www.khan.co.kr/article/202612240815001",
+  "khan1224postech": "https://www.khan.co.kr/article/202612240821001/",
+  "weekly1224jnu": "https://weekly.chosun.com/news/articleView.html?idxno=61028",
+  "gjdream1224jnu": "https://www.gjdream.com/news/articleView.html?idxno=675398",
+  "newdaily1224jnu": "https://www.newdaily.co.kr/site/data/html/2026/12/24/2026122450032.html",
+  "newdaily1224jeju": "https://www.newdaily.co.kr/site/data/html/2026/12/24/2026122450035.html",
+  "tvchosun1224jeju": "https://news.tvchosun.com/site/data/html_dir/2026/12/24/2026122490010.html",
+  "sedaily1224jnu": "https://www.sedaily.com/article/20130545",
+  "newsworks1224jnu": "https://www.newsworks.co.kr/news/articleView.html?idxno=907946",
+  "khan1224gg": "https://www.khan.co.kr/article/202612240839001",
+  "mk1224sum": "https://www.mk.co.kr/news/society/12241920",
+  "ytv1224spread": "https://www.yonhapnewstv.co.kr/news/MYH20261224083616uZN",
+  "kbs1223jnu2": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8746831",
+  "fn1224postech2": "https://www.fnnews.com/news/202612240853297383",
+  "hankook1224jeju": "https://www.hankookilbo.com/news/article/A2026122408510000946",
+  "fn1224jnu3": "https://www.fnnews.com/news/202612240804428150",
+  "hans1224jnu": "http://www.hansbiz.co.kr/news/articleViewAmp.html?idxno=897992",
+  "yna1224sum": "https://www.yna.co.kr/view/AKR20261224027700004",
+  "hankyung1224sum": "https://www.hankyung.com/article/2026122496777",
+  "shina1224sum": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5098969",
+  "cjilbo1224jnu": "https://www.cj-ilbo.com/news/articleView.html?idxno=1189960",
+  "yna1224donga": "https://www.yna.co.kr/view/AKR20261224036300051",
+  "joongang1224sum": "https://www.joongang.co.kr/article/25490484",
+  "donga1224jeju": "https://www.donga.com/news/Society/article/all/20261224/135260110/1",
+  "kbs1224jeju": "https://news.kbs.co.kr/news/mobile/view/view.do?ncd=8747124",
+  "kbc1224jnu": "https://news.ikbc.co.kr/article/view/kbc202612240007",
+  "newsis1224postech": "https://mobile.newsis.com/view_amp.html?ar_id=NISX20261224_0003922311",
+  "channela1224postech": "https://ichannela.com/news/detail/000000565999.do",
+  "yna1224jeju": "https://www.yna.co.kr/view/AKR20261224042600056",
+  "daejonilbo1224": "https://www.daejonilbo.com/news/articleView.html?idxno=2322961",
+  "kbs1224jnu": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8747099",
+  "yna1224jnutv": "https://www.yna.co.kr/view/MYH20261224002900038",
+  "ytn1224jeju": "https://m.ytn.co.kr/news_view.amp.php?param=0101_202612240828428109",
+  "hankook1224postech": "https://www.hankookilbo.com/news/article/A2026122409430000444",
+  "asiae1224sum": "https://www.asiae.co.kr/article/2026122409450412795",
+  "kado1224sum": "https://www.kado.net/news/curationView.html?idxno=2093678",
+  "ytn1224jnu2": "https://m.ytn.co.kr/news_view.amp.php?param=0134_202612240733343953",
+  "btv1224incheon": "https://news.skbroadband.com/news/articleView.html?idxno=246895",
+  "bbs1224chosun": "https://news.bbsi.co.kr/news/articleView.html?idxno=4126944",
+  "wikitree1224postech": "https://www.wikitree.co.kr/articles/1185971",
+  "sisa1224sum": "https://www.sisajournal.com/news/articleView.html?idxno=398683",
+  "khan1224keimyung": "https://www.khan.co.kr/article/202612241027001",
+  "sedaily1224gg": "https://www.sedaily.com/article/20130590",
+  "sbs1224sum": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008908023",
+  "ccn1224": "https://www.ccnnews.co.kr/news/articleView.html?idxno=420013",
+  "newscj1224jnu": "https://www.newscj.com/news/articleView.html?idxno=3460230",
+  "jkn1223jnu": "https://news.jkn.co.kr/post/1189763",
+  "sedaily1224sum2": "https://www.sedaily.com/article/20130597",
+  "hidomin1224sum": "https://www.hidomin.com/news/articleView.html?idxno=735271",
+  "edaily1224jeju": "https://www.edaily.co.kr/News/Read?newsId=03283286645681800&mediaCodeNo=257",
+  "tbc1224postech": "https://www.tbc.co.kr/news/view?c1=&c2=&pno=20261224084336AE00665&id=214977",
+  "hankyung1224jnu": "https://www.hankyung.com/article/202612240217i",
+  "yna1224voices": "https://www.yna.co.kr/view/AKR20261224060700004",
+  "newsis1224donga": "https://mobile.newsis.com/view_amp.html?ar_id=NISX20261224_0003922515",
+  "pcib1224daejin": "http://www.pcib21.com/news/articleView.html?idxno=25286",
+  "bbs1224jeju": "https://news.bbsi.co.kr/news/articleView.html?idxno=4126979",
+  "imaeil1224jeju": "https://www.imaeil.com/page/view/2026122409055278703",
+  "seoul1224gn": "https://www.seoul.co.kr/news/society/education-news/2026/12/24/20261224500102",
+  "hani1224gg": "https://www.hani.co.kr/arti/area/capital/1293502.html",
+  "newspim1224jeju": "https://www.newspim.com/news/view/20261224000482",
+  "newspim1224sched": "https://www.newspim.com/news/view/20261224000196",
+  "ytv1224noon": "https://www.yonhapnewstv.co.kr/news/MYH20261224115552jLf",
+  "segye1224postech": "https://www.segye.com/newsView/20261224504397",
+  "hankook1224gg": "https://www.hankookilbo.com/news/article/A2026122409130001271",
+  "joongang1224spread": "https://www.joongang.co.kr/article/25490551",
+  "gwnews1224gangwon": "https://www.gwnews.org/news/articleView.html?idxno=273940",
+  "ohmy1224sum": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003297088",
+  "pressian1223busan": "https://www.pressian.com/pages/articles/2026122314430992510",
+  "donga1224honam": "https://www.donga.com/news/Society/article/all/20261224/135260856/1",
+  "sedaily1224gn": "https://www.sedaily.com/article/20130689",
+  "asiatoday1224long": "https://www.asiatoday.co.kr/kn/view.php?key=20261224010010159",
+  "wikitree1224tally": "https://www.wikitree.co.kr/articles/1186081",
+  "youthdaily1223": "https://www.youthdaily.co.kr/news/article.html?no=231598",
+  "mdilbo1224jnu": "https://www.mdilbo.com/detail/c3QycN/761695",
+  "chosunbiz1223skku": "https://biz.chosun.com/topics/topics_social/2026/12/23/BOGRLRMAK5HSPMSPDHFEKNP7LY/",
+  "kyeonggi1224gg2": "https://www.kyeonggi.com/article/20261224580102",
+  "knnews1224cwnu": "http://www.knnews.co.kr/news/articleView.php?idxno=1558309&gubun=",
+  "yna1222snuopen": "https://www.yna.co.kr/view/AKR20261222181300004",
+  "jigeumjeju1224": "https://www.jigeumjeju.com/news/articleView.html?idxno=120009",
+  "hk1224honam": "https://www.hankookilbo.com/news/article/A2026122411090005055",
+  "cnb1224daejin": "https://www.cnbnews.com/news/articleView.html?idxno=1030246",
+  "ytv1224donga": "https://www.yonhapnewstv.co.kr/news/AKR20261224143239VTn",
+  "ytv1224sum20": "https://www.yonhapnewstv.co.kr/news/MYH20261224114523PBQ",
+  "jejuilbo1224": "https://www.jejunews.com/news/articleView.html?idxno=2229687",
+  "fn1224donga": "https://www.fnnews.com/news/202612241441478753",
+  "tjb1224": "https://www.tjb.co.kr/news05/bodo/view/id/107641/version/1",
+  "imaeil1224daegu": "https://www.imaeil.com/page/view/2026122415371089121",
+  "halla1224jeju": "http://www.ihalla.com/article.php?aid=1798079110794359014",
+  "chosun1224ewhaalumni": "https://www.chosun.com/national/national_general/2026/12/24/IIROMD4TWVAX7IQVIIFI5M2R7Y/",
+  "imaeil1224postech": "https://www.imaeil.com/page/view/2026122411460458758",
+  "incheontoday1224": "https://www.incheontoday.com/news/articleView.html?idxno=328317",
+  "pn1224daegu": "https://www.pn.or.kr/news/articleView.html?idxno=34565",
+  "yna1224contact": "https://www.yna.co.kr/view/AKR20261224134400004",
+  "hankyung1224contact": "https://www.hankyung.com/article/202612241142i",
+  "yna1224daegu": "https://www.yna.co.kr/view/AKR20261224141500053",
+  "yna1224mirae": "https://www.yna.co.kr/view/AKR20261224152600062",
+  "newspost1224": "http://www.newspost.kr/news/articleView.html?idxno=228827",
+  "hani1224pause": "https://www.hani.co.kr/arti/society/society_general/1293570.html",
+  "busan1224spread": "https://www.busan.com/view/busan/view.php?code=2026122417470762141",
+  "sedaily1224sum3": "https://www.sedaily.com/article/20130915",
+  "khan1224daegu": "https://www.khan.co.kr/article/202612241802001",
+  "news1_1224invite": "https://www.news1.kr/society/incident-accident/6398346",
+  "donga1224contact": "https://www.donga.com/news/Society/article/all/20261224/135264183/1",
+  "khan1224spread20": "https://www.khan.co.kr/article/202612241831001",
+  "newsjeju1224": "https://www.newsjeju.net/news/articleView.html?idxno=430334",
+  "chosun1224mirae": "https://www.chosun.com/national/regional/2026/12/24/SVALPKOQXZGQJKVTQUIETH4RHI/",
+  "kbs1224jnu7pm": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8747635",
+  "ytv1224sum1930": "https://www.yonhapnewstv.co.kr/news/MYH20261224193003cNw",
+  "kookje1224busan8": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=00&key=20261225.22001008572",
+  "yna1224chungju": "https://www.yna.co.kr/view/AKR20261224171600064",
+  "koreadaily1223ajou": "https://www.koreadaily.com/article/20261223045011371",
+  "nocut1224daegu": "https://m.nocutnews.co.kr/news/6627049",
+  "kbc1224jnu9pm": "https://news.ikbc.co.kr/news/article/view/kbc202612240076",
+  "chosun1224chungju": "https://www.chosun.com/national/regional/2026/12/24/5ACFQKCJDJB55FRNT7ZLQTMJSA/",
+  "yna1224daegu2": "https://www.yna.co.kr/view/AKR20261224141551053",
+  "daejon1224chungju": "https://www.daejonilbo.com/news/articleView.html?idxno=2323053",
+  "newspim1224daegu": "https://www.newspim.com/news/view/20261224001100",
+  "ytv1224mirae": "https://www.yonhapnewstv.co.kr/news/AKR202612241749302dW",
+  "news1_1224daegu": "https://www.news1.kr/local/daegu-gyeongbuk/6398582",
+  "kbs1224jeju7pm": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8747717",
+  "kbs1224jnu9pm2": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8747835",
+  "newsis1224chungju": "https://www.newsis.com/view/NISX20261224_0003923813",
+  "mbc1222snuopen": "https://imnews.imbc.com/news/2026/society/article/10002466_36918.html",
+  "newsis1224gknu": "https://www.newsis.com/view/NISX20261224_0003923779",
+  "imaeil1224daegu2": "https://www.imaeil.com/page/view/2026122420434324283",
+  "dailyjn1224sum": "https://www.dailyjn.com/news/articleView.html?idxno=105348",
+  "asiae1225cwnu": "https://view.asiae.co.kr/article/2026122500062382796",
+  "chosun1225jeju": "https://www.chosun.com/national/regional/2026/12/25/I2CARJT3FNENDLUE7GRD6MM4TY/",
+  "weekly1225jeju": "https://weekly.chosun.com/news/articleView.html?idxno=61051",
+  "chosun1225jnu": "https://www.chosun.com/national/national_general/2026/12/25/PN43VKBFVREWJMVB7Y3ROY43C4/",
+  "yna1223dku": "https://www.yna.co.kr/view/AKR20261223000851061",
+  "unn1222cau": "https://news.unn.net/news/articleView.html?idxno=603034",
+  "donga1223dku": "https://www.donga.com/news/Society/article/all/20261223/135251606/1",
+  "yna1222spread": "https://www.yna.co.kr/view/AKR20261222011600004",
+  "weekly1223sum": "https://weekly.chosun.com/news/articleView.html?idxno=60994",
+  "khan1225agenda": "https://www.khan.co.kr/article/202612250600071",
+  "yna1225kaist": "https://www.yna.co.kr/view/AKR20261225008900063",
+  "yna1225busan": "https://www.yna.co.kr/view/AKR20261224059300051",
+  "daejon1225kaist": "https://www.daejonilbo.com/news/articleView.html?idxno=2323060",
+  "etoday1225kaist": "https://www.etoday.co.kr/news/view/2665338",
+  "news1_1225kaist": "https://www.news1.kr/local/daejeon-chungnam/6398639",
+  "yna1223sum2": "https://www.yna.co.kr/view/AKR20261223087852004",
+  "news1_1225hannam": "https://www.news1.kr/local/daejeon-chungnam/6398650",
+  "chosun1225kaist": "https://www.chosun.com/national/regional/2026/12/25/JGN7LF3PHVC3JDOWRY5YZTGYIQ/",
+  "newspim1225hannam": "https://www.newspim.com/news/view/20261225000013",
+  "newspim1225kaist": "https://www.newspim.com/news/view/20261225000014",
+  "channela1225kaist": "https://ichannela.com/news/detail/000000566170.do",
+  "yna1225myongji": "https://www.yna.co.kr/view/AKR20261225020800004",
+  "hani1225chungcheong": "https://www.hani.co.kr/arti/area/chungcheong/1293645.html",
+  "ajunews1225myongji": "https://www.ajunews.com/view/20261225101253368",
+  "seoul1225chung": "https://www.seoul.co.kr/news/society/2026/12/25/20261225500040",
+  "hani1225gyeonggibuk": "https://www.hani.co.kr/arti/area/capital/1293665.html",
+  "khan1225daejeon": "https://www.khan.co.kr/article/202612250958001/amp",
+  "hankyung1225kaist": "https://www.hankyung.com/article/2026122519957",
+  "mt1225kaist": "https://www.mt.co.kr/tech/2026/12/25/2026122508534981714",
+  "kbs1222soongsil": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8745439",
+  "joongang1225tk": "https://www.joongang.co.kr/article/25490784",
+  "chosun1225busan": "https://www.chosun.com/national/regional/2026/12/25/45ZLJOVS7ZFI7AVN2II7SOD7AA/",
+  "joongang1225kaist": "https://www.koreadaily.com/article/20261224172411835",
+  "pennmike1225kaist": "https://www.pennmike.com/news/articleView.html?idxno=135318",
+  "nocut1225busan": "https://bs.nocutnews.co.kr/news/6627174",
+  "dailymag1225kaist": "http://www.dailymagazine.co.kr/news/newsview.php?ncode=1065580722364823",
+  "jlmaeil1225jbnu": "http://m.jlmaeil.com/view.php?idx=309756",
+  "donga1225kaist": "https://www.donga.com/news/Society/article/all/20261225/135265963/1",
+  "shinailbo1225cnu": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5099290",
+  "cctimes1225chungju": "https://www.cctimes.kr/news/articleView.html?idxno=944137",
+  "newdaily1225sched": "https://www.newdaily.co.kr/site/data/html/2026/12/25/2026122550013.html",
+  "busan1225gn": "https://www.busan.com/view/busan/view.php?code=2026122512070959607",
+  "gokorea1225kaist": "http://www.gokorea.kr/news/articleView.html?idxno=890545",
+  "ytv1225sched": "https://www.yonhapnewstv.co.kr/news/MYH202612251409214UF",
+  "newsis1225myongji": "https://www.newsis.com/view/NISX20261225_0003923999",
+  "sisa1225look": "https://www.sisajournal.com/news/articleView.html?idxno=398782",
+  "sbs1225myongji": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909694",
+  "incheonilbo1225daejin": "http://www.incheonilbo.com/news/articleView.html?idxno=1340177",
+  "donga1225tk": "https://www.donga.com/news/Society/article/all/20261225/135266289/1",
+  "news1_1225gn": "https://www.news1.kr/local/busan-gyeongnam/6398780",
+  "news1_1225myongji": "https://www.news1.kr/society/incident-accident/6398788",
+  "chosunbiz1225tk": "https://biz.chosun.com/topics/topics_social/2026/12/25/WX2NLABRTBCDXCTZG3ID2EG43Q/",
+  "edaily1225myongji": "https://www.edaily.co.kr/News/Read?newsId=01633446645682128&mediaCodeNo=257",
+  "news1_1225daejeonu": "https://www.news1.kr/local/daejeon-chungnam/6398800",
+  "news1_1225hannam2": "https://www.news1.kr/local/daejeon-chungnam/6398785",
+  "khan1225joint": "https://www.khan.co.kr/article/202612251605001",
+  "ekn1225busan": "https://www.ekn.kr/web/view.php?key=20261225021448220",
+  "khan1225voices": "https://www.khan.co.kr/article/202612251614001",
+  "snunews1225snu": "http://www.snunews.com/news/articleViewAmp.html?idxno=35945",
+  "joongang1225cont": "https://www.joongang.co.kr/article/25490842",
+  "hankook1225kaist": "https://www.hankookilbo.com/news/article/A2026122517320000732",
+  "dailyhk1225tk": "https://daily.hankooki.com/news/articleView.html?idxno=1439021",
+  "obs1225kaist": "https://www.obsnews.co.kr/news/articleView.html?idxno=1548342",
+  "seoul1225tk": "https://www.seoul.co.kr/news/politics/2026/12/25/20261225500136",
+  "yna1225khuglobal": "https://stock.mk.co.kr/news/view/1223695",
+  "newsis1225daejeon10": "https://www.newsis.com/view/NISX20261225_0003924080",
+  "channela1225incheon": "https://ichannela.com/news/detail/000000566221.do",
+  "chosun1225khuglobal": "https://www.chosun.com/national/regional/gyeonggi-incheon/2026/12/25/CDTXLWCCYZG3ZI222Z6L6CFBF4/",
+  "fn1225khuglobal": "https://www.fnnews.com/news/202612251939430110",
+  "imaeil1225knu": "https://www.imaeil.com/page/view/2026122520145192400",
+  "sedaily1225khuglobal": "https://www.sedaily.com/article/20131106",
+  "nbn1225daejin": "http://www.nbnnews.co.kr/news/articleView.html?idxno=1080647",
+  "donga1225holiday": "https://www.donga.com/news/Society/article/all/20261225/135266775/1",
+  "chosunbiz1225tally": "https://biz.chosun.com/topics/topics_social/2026/12/25/2HHAA63SBVHP7DLS5BJ3DLAEPE/",
+  "kbs1224chungju": "https://news.kbs.co.kr/news/mobile/view/view.do?ncd=8748255",
+  "tjmbc1225": "https://tjmbc.co.kr/NewsArticle/881054",
+  "chosun1225yonseialumni": "https://www.chosun.com/national/national_general/2026/12/25/SZRFPVP6UZDL7K2LOLW55DNTUE/",
+  "k1ilbo1225gyeonggibuk": "https://www.k1ilbo.com/270692",
+  "sbs1225voices": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909934",
+  "hani1225yonseialumni": "https://www.hani.co.kr/arti/society/society_general/1293729.html",
+  "newsis1225busanspeech": "https://www.newsis.com/view/NISX20261225_0003924141",
+  "news1_1225knu": "https://www.news1.kr/local/daegu-gyeongbuk/6398891",
+  "tjb1225chung": "https://www.tjb.co.kr/news06/category/view/id/107671",
+  "g1_1225gangwon": "https://www.g1tv.co.kr/news/?mid=1_207_6&newsid=352897",
+  "newdaily1225baek": "https://www.newdaily.co.kr/site/data/html/2026/12/25/2026122550049.html",
+  "kmib1225yonseialumni": "https://www.kmib.co.kr/article/20261225500255",
+  "chosun1226online": "https://www.chosun.com/national/national_general/2026/12/26/Y4HXC76CFRFTZNEJBLC57MK6NM/",
+  "jkn1226yonsei": "https://news.jkn.co.kr/post/1196721"
+ },
+ "statusValues": [
+  "passed",
+  "in_progress",
+  "unknown",
+  "no_quorum",
+  "cancelled",
+  "scheduled",
+  "preparing"
+ ],
+ "schools": [
+  {
+   "name": "고려대",
+   "campus": "서울",
+   "date": "2026-12-17",
+   "time": "18:30",
+   "status": "passed",
+   "quorum": 2000,
+   "total": 2201,
+   "yes": 2166,
+   "no": 9,
+   "abstain": 26,
+   "src": [
+    "etoday1221",
+    "newdaily1223",
+    "namu",
+    "hani1223delib",
+    "khan1224quorum",
+    "kyosu1221",
+    "chosun1225yonseialumni",
+    "hani1225yonseialumni"
+   ],
+   "note": "안건 가결까지 9시간 7분 걸림(한겨레 보도 1곳). 정족수 2,000명을 채우는 데 6시간 34분 걸림(경향신문 보도 1곳). 2,151명이 모여 개의 정족수(2,000명)를 넘김(교수신문 12/21 보도 1곳). 졸업생 1,591명(1974~2024학번)이 재학생 지지 선언에 서명(뉴시스 12/24·조선일보 12/25, 2곳) 한겨레(12/25 21:43)도 졸업생 1,591명의 공동 선언문으로 보도(3곳)"
+  },
+  {
+   "name": "중앙대",
+   "campus": "서울",
+   "date": "2026-12-21",
+   "time": "17:30",
+   "status": "passed",
+   "quorum": 2384,
+   "total": 2803,
+   "yes": 2521,
+   "no": 7,
+   "abstain": 275,
+   "src": [
+    "newdaily1223",
+    "newsis1222cau",
+    "namu",
+    "khan1224quorum",
+    "unn1222cau",
+    "yna1222spread",
+    "sisa1225look",
+    "newdaily1225baek"
+   ],
+   "note": "2,803명 중 찬성 2,521(89.9%)·반대 7·기권 275는 뉴시스도 같은 수치(2곳). 17:30 소집, 20:56 정족수(2,384명) 충족, 21:23경 개의. 장소는 영신관 앞 잔디광장. 2013년 4월 이후 13년 만의 학생총회(뉴시스). 정족수 충족까지 3시간 26분은 경향신문도 보도 한국대학신문(12/22)도 2,803명 중 찬성 2,521(89.9%)·반대 7·기권 275로 보도(3곳), 20:56 정족수 충족·21:23경 개의도 같은 값. 1호 안건 가결은 23:10경, 이후 정족수 미달로 잠시 정회됐다가 자정 무렵 속개, 2호 안건(후속 행동 중앙운영위 위임)은 재석 2,385명 중 찬성 2,283(95.7%)·반대 4·기권 98로 가결(한국대학신문 1곳). 정족수는 재적생 23,834명의 10분의 1 연합뉴스(12/22)도 12/21 23:10경 2,803명 중 2,521명(89.9%) 찬성으로 보도(기존 값과 일치) 시사저널(12/25)도 21:23쯤 성사, 23:10경 2,803명 중 2,521명(89.9%) 찬성으로 보도(기존 값과 일치). 새로 확인(시사저널 1곳): 18:30까지 모인 학생 714명 뉴데일리(12/25 14:22)도 2,803명 중 2,521명(89.9%) 찬성, 13년 만의 학생총회로 보도(기존 값과 일치)"
+  },
+  {
+   "name": "중앙대",
+   "campus": "다빈치",
+   "date": "2026-12-21",
+   "time": "17:00",
+   "status": "passed",
+   "quorum": 456,
+   "total": 546,
+   "yes": 531,
+   "no": 8,
+   "abstain": 7,
+   "src": [
+    "newsis1224gyeonggi",
+    "namu",
+    "siguk",
+    "khan1224gg",
+    "sedaily1224gg",
+    "yna1222spread"
+   ],
+   "note": "표결 참여 546명 중 찬성 531(97.3%)은 뉴시스 보도와 일치. 뉴시스는 가결일을 12/22로 적음 경향신문(12/24 08:39)도 결의안 채택일을 12/22로 적음(뉴시스와 2곳) — 소집일 12/21은 그대로 둠 서울경제(12/24)도 가결을 12/22 새벽으로 적음(3곳), 재학생 500명 이상 참석으로 개회 요건 충족 — 소집일 12/21은 그대로 둠 연합뉴스(12/22)도 546명 중 531명(97.3%) 찬성으로 보도(기존 값과 일치), 통과 시각 12/22 00:15경(연합뉴스 1곳) — 소집일 12/21은 그대로 둠"
+  },
+  {
+   "name": "부산대",
+   "campus": null,
+   "date": "2026-12-21",
+   "time": "18:00",
+   "status": "passed",
+   "quorum": 3164,
+   "total": 3529,
+   "yes": 3487,
+   "no": 14,
+   "abstain": 28,
+   "src": [
+    "hankyung1222",
+    "namu",
+    "busan1224edit",
+    "khan1224quorum",
+    "newsis1224donga",
+    "pressian1223busan",
+    "yna1222spread",
+    "nocut1225busan",
+    "newsis1225busanspeech"
+   ],
+   "note": "12/21 23:45경 의사정족수 3,164명을 넘긴 3,861명 참석으로 개의, 8년 만의 학생총회(부산일보 사진 설명 1곳). 3,861명은 개의 때 참석 인원이고 total 3,529명은 표결 참여 인원. 참석 인원 최대 3,928명(경향신문 보도 1곳) — 개의 때 3,861명(부산일보)과 기준이 달라 함께 적음 뉴시스(12/24)도 3,529표 중 찬성 3,487·반대 14·기권 28로 보도(기존 값과 일치), 가결까지 7시간 15분(뉴시스 1곳) 프레시안(12/23)도 3,529명 중 찬성 3,487(98.8%)·반대 14·기권 28로 보도(기존 값과 일치). 입장 시작 4시간 51분 만에 정족수 3,164명 충족(프레시안 1곳) 연합뉴스(12/22)도 3,529명 중 3,487명(98.8%)·정족수 3,164명·8년 만의 학생총회로 보도(기존 값과 일치). 연합뉴스(1곳): 12/22 01:10경 표결, 정족수는 12/21 23시경 넘어섬 — 부산일보의 23:45경 개의와 기준이 달라 함께 적음 부산노컷뉴스(12/25)도 찬성 3,487명(98.8%)·반대 14·기권 28로 보도(기존 값과 일치) 뉴시스(12/25 21:38)도 8년 만의 학생총회로 보도(기존 값과 일치). 총학생회장은 12/23 총궐기 연단에서 12/21 학생총회에 약 3,900명이 참여해 의결권을 행사했다고 말함(뉴시스 1곳, 발언 속 어림수) — 표결 참여 3,529명·개의 때 3,861명·최대 3,928명과 기준이 달라 수치는 그대로 둠"
+  },
+  {
+   "name": "연세대",
+   "campus": "신촌",
+   "date": "2026-12-22",
+   "time": "00:00",
+   "status": "passed",
+   "quorum": 2710,
+   "total": 2780,
+   "yes": 2714,
+   "no": 13,
+   "abstain": 53,
+   "src": [
+    "hankyung1222",
+    "kbs1222yonsei",
+    "namu",
+    "khan1224quorum",
+    "yna1222spread",
+    "sisa1225look",
+    "chosun1225yonseialumni",
+    "hani1225yonseialumni",
+    "kmib1225yonseialumni",
+    "jkn1226yonsei"
+   ],
+   "note": "12/22 06:17 가결, 찬성률 97.6%(KBS 보도). 소집 40분 만에 정족수 도달, 개회 기준 참석 3,767명(경향신문 보도 1곳). total 2,780명은 표결 참여 인원 연합뉴스(12/22)도 06:17경 가결·2,780명 중 2,714명(97.6%)·정족수 2,710명·최대 3,767명(02:23경)으로 보도(기존 값과 일치). 새로 확인(연합뉴스 1곳): 00:40 개의 선언 당시 참여 2,891명 시사저널(12/25)도 2,780명 중 2,714명 찬성·정족수 2,710명으로 보도(기존 값과 일치). 다른 값(시사저널 1곳): 가결 시각 06:18(기존 06:17 그대로 둠), 00:35 참석 2,709명 집계, 02:24 개회 선언 당시 3,767명(연합뉴스는 00:40 개의 선언 당시 2,891명·최대 3,767명 02:23경) — 둘 다 적어 둠. 토론 중 참석자가 한때 2,719명까지 줄어듦(시사저널 1곳) 조선일보(12/25 21:05)도 06:17 가결·재석 2,780명 중 찬성 2,714명(97.6%)으로 보도(기존 값과 일치). 새로 확인(조선일보 1곳): 졸업생들이 12/24 오후 학생총회 결의를 지지하는 성명을 냈고, 12/25 21시 기준 서명 878명(목표 1,885명) 한겨레(12/25 21:43)도 졸업생 지지 성명을 보도 — (예전 값) 12/25 21시 기준 서명 878명(조선일보 1곳) → 12/25 21:15 기준 879명(한겨레 1곳), 목표 1,885명은 2곳. 새로 확인(한겨레 1곳): 성명은 12/24 23시에 졸업생 712명 명의로 나옴(조선일보는 12/24 오후로 적음 — 둘 다 적어 둠) 국민일보(12/25)도 졸업생 지지 성명을 보도 — (예전 값) 12/25 21:15 기준 서명 879명(한겨레 1곳) → 12/25 23시 기준 883명(국민일보 1곳). 1차 성명 712명 명의는 2곳(한겨레·국민일보), 발표 시각은 국민일보가 12/25 0시로 적음(한겨레 12/24 23시, 조선일보 12/24 오후 — 모두 적어 둠). 새로 확인(국민일보 1곳): 1,000명가량을 더 모아 최종 발표할 계획, 12/24 저녁 연세대 시스템이 사이버공격을 받아 졸업생 인증에 차질, 경찰이 피해 범위와 공격자를 추적 중 재경일보(12/26 01:21)도 12/22 규탄 결의안 통과로 보도(기존 값과 일치). 새로 확인(재경일보 1곳): 2024년 12월 이후 약 2년 만에 정치 현안을 의제로 다룬 학생총회, 재학생 단체 '자유연세'가 12/11 탄핵소추를 비판하는 선언문을 냄"
+  },
+  {
+   "name": "단국대",
+   "campus": "죽전·천안 공동",
+   "date": "2026-12-22",
+   "time": "16:00",
+   "status": "passed",
+   "quorum": 2542,
+   "total": 3120,
+   "yes": 3105,
+   "no": 2,
+   "abstain": 13,
+   "src": [
+    "newdaily1223",
+    "namu",
+    "hani1223delib",
+    "khan1224gg",
+    "sedaily1224gg",
+    "yna1223dku",
+    "donga1223dku"
+   ],
+   "note": "안건 가결까지 9시간 51분 걸림(한겨레 보도 1곳) 경향신문(12/24 08:39)은 결의안 채택일을 12/23으로 적음(1곳) — 소집일 12/22는 그대로 둠 서울경제(12/24)도 3,120명 중 찬성 3,105(99.5%)로 보도(기존 값과 일치). 채택을 12/23 새벽, 장소를 용인 죽전캠퍼스로 적음(채택일 12/23은 경향신문과 2곳) — 소집일 12/22는 그대로 둠 연합뉴스(12/23 02:06, 총학생회 인용)도 표결 참여 3,120명 중 찬성 3,105(99.5%)·죽전캠퍼스·12/23 새벽 통과로 보도(채택일 12/23은 3곳). 새로 확인(연합뉴스 1곳): 장소 죽전캠퍼스 범정관 앞 분수대, 12/22 16:00 소집·22시 기준 1,610명으로 정족수 미달 → 자정까지 2시간 연장해 23:38경 개의, 개의 정족수 2,542명은 양 캠퍼스 재적 20,334명의 8분의 1. 2호 안건(후속 행동을 현·차기 총학생회장단에 위임)은 기사 시점에 표결 중이어서 결과는 이 기사로 확인하지 못함 동아일보(12/23, 총학생회 인용)도 3,120표 중 찬성 3,105·반대 2·기권 13(99.51%)·정족수 2,542명·23:38경 정족수 충족으로 보도(기존 값과 일치). 새로 확인(동아일보 1곳): 12/23 00:10 입장 마감 기준 참석 3,232명(정족수보다 690명 많음) — total 3,120명은 표결 참여 인원. 다른 값: 22시 기준 참석 인원을 동아일보는 1,669명, 연합뉴스는 1,610명으로 적음 — 함께 적음"
+  },
+  {
+   "name": "서강대",
+   "campus": null,
+   "date": "2026-12-22",
+   "time": "18:00",
+   "status": "passed",
+   "quorum": 902,
+   "total": 1053,
+   "yes": 958,
+   "no": 5,
+   "abstain": 90,
+   "src": [
+    "hankyung1222",
+    "namu",
+    "yna1222sogang",
+    "khan1224quorum",
+    "weekly1223sum"
+   ],
+   "note": "소집 3시간 30분 만에 정족수 도달(경향신문 보도 1곳) 주간조선(12/23)도 1,053명 중 찬성 958(91.0%)·반대 5·기권 90으로 보도 — 기존 값과 일치. 2016년 9월 이후 10년 만의 학생총회 성사(주간조선 1곳)"
+  },
+  {
+   "name": "서울대",
+   "campus": null,
+   "date": "2026-12-22",
+   "time": "18:30",
+   "status": "passed",
+   "quorum": 1631,
+   "total": 2410,
+   "yes": 2310,
+   "no": 31,
+   "abstain": 50,
+   "invalid": 19,
+   "src": [
+    "hankyung1222",
+    "yna1223focus",
+    "namu",
+    "kbs1222snu",
+    "hani1223delib",
+    "khan1224quorum",
+    "kyosu1221",
+    "wikitree1224tally",
+    "youthdaily1223",
+    "yna1222snuopen",
+    "mbc1222snuopen",
+    "weekly1223sum",
+    "sisa1225look",
+    "snunews1225snu"
+   ],
+   "note": "12/22 20:13경 1,642명이 모여 정족수(1,631명)를 넘겨 개의. 12/18 소집 요구 연서명에 971명 참여(소집 요건 500명). 2024-12-05 이후 2년 만의 전체학생총회(KBS 12/22 보도 1곳). 안건 가결까지 9시간 5분 걸림(한겨레 보도 1곳). 소집 1시간 43분 만에 정족수 충족은 경향신문도 보도. 참석 인원 최대 2,514명(경향신문 보도 1곳). 소집 연서명 971명·개의 정족수 1,631명(학사과정 재학생 16,394명의 10분의 1)은 교수신문(12/21)도 보도 규탄 안건 외에 헌법재판소에 공정하고 신속한 심리를 촉구하는 안건도 2,071명 중 1,819명(87.8%) 찬성으로 가결(위키트리·청년일보 2곳). 후속 행동을 단과대학생회장연석회의 운영위원회에 위임하는 안건은 2,142명 중 2,020명(94.3%) 찬성으로 가결(청년일보 보도 1곳) 연합뉴스 속보(12/22 20:19 송고)도 개의를 보도 — 20:13경 개의와 맞음 MBC(12/22 20:41)도 20:13 개의 정족수 1,631명 충족, 안건 3건, 2년 만의 학생총회로 보도 — 기존 값과 일치. 입장 시작은 17:30께로 적음(MBC 1곳) 주간조선(12/23)도 2,410명 중 찬성 2,310(95.9%)·반대 31·기권 50·무효 19, 12/23 00:02경 가결로 보도 — 기존 값과 일치. 세 안건 처리 뒤 03:37경 폐회(소집 9시간여 만), 폐회 뒤 아크로폴리스 광장에서 정문까지 행진(주간조선 1곳) 시사저널(12/25)도 12/23 00:02께 찬성 2,310명·반대 31명으로 보도(기존 값과 일치) 대학신문(서울대 학내 언론, 12/25)도 12/22 18:30 아크로폴리스 광장 소집, 정족수 1,631명 충족 뒤 개의, 안건 3건 모두 가결로 보도 — 기존 값과 일치. 03:37 폐회와 폐회 뒤 아크로폴리스에서 정문까지 행진: (예전 값) 주간조선 1곳 → 대학신문과 2곳. 다른 값: 대학신문은 개의를 \"소집 2시간 만인 20:30\"으로 적음 — 기존 값(20:13경, KBS·MBC 등)을 그대로 둠"
+  },
+  {
+   "name": "경희대",
+   "campus": "서울",
+   "date": "2026-12-22",
+   "time": "19:00",
+   "status": "passed",
+   "quorum": 1953,
+   "total": 1982,
+   "yes": 1977,
+   "no": 2,
+   "abstain": 3,
+   "src": [
+    "newdaily1223",
+    "namu",
+    "khan1224quorum",
+    "weekly1223sum"
+   ],
+   "note": "당일 긴급 소집, 5시간 14분 만에 정족수 충족(경향신문 보도 1곳) 주간조선(12/23)도 1,982명 중 찬성 1,977로 보도 — 기존 값과 일치. 12/23 01:28경 서울캠퍼스 노천극장에서 가결(주간조선 1곳)"
+  },
+  {
+   "name": "이화여대",
+   "campus": null,
+   "date": "2026-12-22",
+   "time": "19:00",
+   "status": "passed",
+   "quorum": 1485,
+   "total": 1540,
+   "yes": 1312,
+   "no": 111,
+   "abstain": 117,
+   "src": [
+    "newdaily1223",
+    "namu",
+    "hani1223delib",
+    "yna1224voices",
+    "chosun1224ewhaalumni",
+    "chosun1225yonseialumni"
+   ],
+   "note": "안건 가결까지 10시간 26분 걸림(한겨레 보도 1곳) 연합뉴스(12/24 10:50)도 재석 1,540명 중 찬성 1,312(85.2%)·반대 111·기권 117로 보도. 결의안을 안건으로 상정하는 표결은 재석 1,517명 중 1,473명(97.1%) 찬성(연합뉴스 1곳) 조선일보(12/24)도 참석 1,540명 중 찬성 1,312명으로 보도. 졸업생들이 12/23 밤부터 총회 결의를 지지하는 성명에 서명을 받고 있음(조선일보 1곳, 서명 인원은 기사에 없음) → 조선일보(12/25 21:05): 졸업생 연서명에 12/23부터 최소 1,500명 동참(1곳) — (예전 값) 서명 인원은 기사에 없음"
+  },
+  {
+   "name": "서울시립대",
+   "campus": null,
+   "date": "2026-12-23",
+   "time": "10:00",
+   "status": "passed",
+   "quorum": 333,
+   "total": 1975,
+   "yes": 1935,
+   "no": 27,
+   "abstain": 13,
+   "note": "서면 1,422/25/5 + 현장 513/2/8(총학 발표, 연합뉴스·KBS). 이전 집계값 1,964명 중 찬성 1,907·기권 30(나무위키 등)에서 2026-12-24 정정. 개의 요건은 현장 333명 이상이면서 서면 포함 833명 이상. 11:39경 개의, 12:26경 가결(뉴데일리 1곳). 득표수는 뉴데일리도 같은 값 보도. 12:26경 가결과 득표수는 파이낸셜뉴스(12/24)도 보도(2곳) 매일경제(12/24 08:38)도 1,975명 중 찬성 1,935(97.97%)·반대 27·기권 13, 서면·현장 내역, 개의 요건, 12:26경 가결을 같은 값으로 보도(12:26경 3곳) 개의 정족수를 채운 뒤 사전 신청 자유발언을 모두 듣기 위해 개회를 48분가량 미룸(연합뉴스 12/24 10:50, 1곳)",
+   "src": [
+    "yna1223sum",
+    "kbs1224",
+    "yna1223",
+    "newdaily1223uos",
+    "namu",
+    "siguk",
+    "etoday1224sum",
+    "fn1224spread",
+    "mk1224sum",
+    "yna1224voices"
+   ]
+  },
+  {
+   "name": "한국외대",
+   "campus": "서울",
+   "date": "2026-12-23",
+   "time": "10:00",
+   "status": "passed",
+   "quorum": 903,
+   "total": 969,
+   "yes": 950,
+   "no": 4,
+   "abstain": 15,
+   "src": [
+    "ekn1224jnu",
+    "namu",
+    "siguk",
+    "etoday1224sum",
+    "fn1224spread",
+    "mk1224sum"
+   ],
+   "note": "찬성 950명은 에너지경제신문 보도(1곳)와 일치. 총원·반대·기권 수는 2차 정리 기준 표결 참여 969명 중 찬성 950명은 이투데이도 보도(찬성 수 2곳, 총원 1곳) 969명 중 찬성 950·반대 4·기권 15는 파이낸셜뉴스(12/24)도 같은 값으로 보도. 16:15경 가결, 서울캠퍼스 잔디광장(파이낸셜뉴스 보도 1곳) 매일경제(12/24 08:38)도 969명 중 찬성 950(98.04%)·반대 4·기권 15, 16:15경 가결, 서울캠퍼스 잔디광장으로 보도(가결 시각 2곳)"
+  },
+  {
+   "name": "서울과기대",
+   "campus": null,
+   "date": "2026-12-23",
+   "time": "13:00",
+   "status": "passed",
+   "quorum": 445,
+   "total": 564,
+   "yes": 562,
+   "no": 2,
+   "abstain": 0,
+   "note": "중앙운영위 입장문 채택안, 거수 표결. 이전 집계값 566명 중 찬성 564(나무위키 등)에서 2026-12-24 정정(연합뉴스·KBS) 경향신문 종합(12/24 08:15)도 564명 중 찬성 562(99.6%)로 보도. 채택한 입장문은 국회에 탄핵소추의 법적 근거를 밝히라고 촉구하는 내용으로, 탄핵소추를 직접 규탄하는 내용은 담기지 않음(경향신문 보도 1곳) 위키트리(12/24)도 564명 중 찬성 562(99.6%)로 중앙운영위 입장문 채택, 입장문은 국회에 탄핵소추 발의·의결 과정의 사실관계와 법적 근거를 밝히라고 요구하는 내용으로 보도(입장문 내용 경향신문과 2곳) 13:51경 교내 붕어방 잔디밭에서 개의, 14:32경 가결(연합뉴스 12/23 종합2보, 1곳). 득표수·정족수는 같은 값.",
+   "src": [
+    "yna1223sum",
+    "kbs1224",
+    "namu",
+    "siguk",
+    "etoday1224sum",
+    "khan1224sum",
+    "wikitree1224tally",
+    "yna1223sum2"
+   ]
+  },
+  {
+   "name": "성균관대",
+   "campus": "인사·자과 연석",
+   "date": "2026-12-23",
+   "time": "13:00",
+   "status": "passed",
+   "quorum": 1842,
+   "total": 2189,
+   "yes": 2114,
+   "no": 14,
+   "abstain": 61,
+   "src": [
+    "namu",
+    "siguk",
+    "etoday1224sum",
+    "fn1224spread",
+    "khan1224sum",
+    "mk1224sum",
+    "asiae1224sum",
+    "chosunbiz1223skku"
+   ],
+   "note": "두 캠퍼스 표결 참여 2,189명 중 찬성 2,114명은 이투데이 보도(1곳)와 일치. 반대·기권 수는 2차 정리 기준 반대 14·기권 61도 파이낸셜뉴스(12/24)가 같은 값으로 보도. 12/19~21 소집 연서명에 2,109명 참여, 개회에 필요한 인원 1,842명, 인문사회과학캠퍼스 금잔디광장 개최, 1991년 이후 35년 만의 학생총회(파이낸셜뉴스 보도 1곳) 경향신문 종합(12/24 08:15)도 2,189명 중 찬성 2,114(96.6%)로 보도(3곳). 가결 시각 22:08경(경향신문 보도 1곳) 매일경제(12/24 08:38)도 2,189명 중 찬성 2,114(96.57%)·반대 14·기권 61로 보도. 19:52경 두 캠퍼스 모두 정족수 충족(매일경제 보도 1곳) 아시아경제(12/24)도 2,189명 중 찬성 2,114(96.6%), 22:08경 가결로 보도 조선비즈(12/23)도 2,189명 중 찬성 2,114(96.6%)·반대 14·기권 61, 22:08 가결, 35년 만의 총회로 보도. 19:40경 정족수 충족, 19:52 개회 선언(조선비즈 — 19:52는 매일경제와 2곳)"
+  },
+  {
+   "name": "전남대",
+   "campus": "광주",
+   "date": "2026-12-23",
+   "time": "13:00",
+   "status": "passed",
+   "quorum": 1523,
+   "total": 2103,
+   "yes": 1914,
+   "no": 29,
+   "abstain": 97,
+   "invalid": 63,
+   "src": [
+    "ytv1224jnu",
+    "fn1224jnu",
+    "ekn1224jnu",
+    "yna1224jnu",
+    "kbs1224",
+    "ytn1224jnu",
+    "khan1224jnu",
+    "kbs1223jnu",
+    "joongang1223jnu",
+    "namu",
+    "siguk",
+    "etoday1224sum",
+    "fn1224jnu2",
+    "maeil1224sum",
+    "hani1224jnu",
+    "weekly1224jnu",
+    "gjdream1224jnu",
+    "newdaily1224jnu",
+    "khan1224sum",
+    "sedaily1224jnu",
+    "newsworks1224jnu",
+    "ytv1224spread",
+    "kbs1223jnu2",
+    "fn1224jnu3",
+    "hans1224jnu",
+    "yna1224sum",
+    "hankyung1224sum",
+    "cjilbo1224jnu",
+    "shina1224sum",
+    "kbc1224jnu",
+    "joongang1224sum",
+    "kbs1224jnu",
+    "yna1224jnutv",
+    "asiae1224sum",
+    "kado1224sum",
+    "ytn1224jnu2",
+    "sbs1224sum",
+    "newscj1224jnu",
+    "jkn1223jnu",
+    "sedaily1224sum2",
+    "hidomin1224sum",
+    "hankyung1224jnu",
+    "ytv1224noon",
+    "ohmy1224sum",
+    "donga1224honam",
+    "mdilbo1224jnu",
+    "hk1224honam",
+    "kbs1224jnu7pm",
+    "kbc1224jnu9pm",
+    "kbs1224jnu9pm2",
+    "chosun1225jnu",
+    "sbs1225voices"
+   ],
+   "note": "12/23 21:30경 1,653명 출석으로 개회(정족수 1,523명), 표결 22:31~22:56, 12/24 00:39 결과 발표. 찬성률 91.01%(경향신문), 91%(중앙일보). 후속 대응을 중앙운영위원회에 맡기는 둘째 안건은 12/24 01:40 찬성률 86.96%로 가결(경향신문 보도) 첫 안건 표결 전 입장을 마감한 22:10 참석 2,090명, 13:20경 참석 121명(에너지경제신문 보도 1곳). 개회 전 참석 인원: 14:30 338명, 16:20 619명, 16:50 563명. 토론은 22:06경 거수로 종결하고 종이 투표용지로 표결. 개회를 기다리는 동안 학생 78명이 자유발언. 전남대 학생총회 성사는 2024년 12월 이후 2년 만(뉴스1 보도 1곳, 파이낸셜뉴스 게재). 득표수는 뉴스1도 같은 수치. 장소는 전남대 5·18광장, 찬성률 91%는 연합뉴스TV(12/24 05:40)도 보도 이투데이(12/24)도 2,103명 중 찬성 1,914(91.0%)·반대 29·기권 97·무효 63, 21:30경 1,653명 개회로 보도. 파이낸셜뉴스(12/24 06:54)도 2,103명 중 찬성 1,914(91%)·반대 29·기권 97·무효 63으로 보도. 13:20경 121명·22:10 2,090명은 파이낸셜뉴스도 보도(2곳). 2024년 12월 총회는 참석 1,500명 중 1,467명이 찬성(파이낸셜뉴스 보도 1곳) 매일일보(12/24 종합)도 2,103명 중 찬성 1,914(91.0%), 2024년 12월 이후 2년 만의 성사로 보도(2년 만은 뉴스1과 2곳) 한겨레(12/24 08:12)도 2,103명 중 찬성 1,914(91.0%)·반대 29·기권 97·무효 63, 21:30경 1,653명 개회, 2년 만의 성사로 보도(2년 만은 3곳). 둘째 안건(후속 대응 중앙운영위원회 일임) 득표: 1,617명 중 찬성 1,406(86.96%)·반대 93·기권 57·무효 51(한겨레 보도 1곳). 첫 안건 표결 시작을 한겨레는 22:10경, 결과 발표를 00:40경으로 적음 — 기존 값(표결 22:31~22:56, 발표 00:39)은 그대로 둠 주간조선·광주드림·뉴데일리(12/24)도 2,103명 중 찬성 1,914(91.0%)·반대 29·기권 97·무효 63으로 보도. 결과 발표를 주간조선·광주드림·경향신문 종합은 00:40경으로 적음 — 기존 값 00:39와 함께 적음. 정족수 1,523명은 광주캠퍼스 재학생 15,228명의 10%, 개회 전 참석 인원 18시 591명·20시 989명·21시 1,315명(주간조선). 표결 선택지는 규탄 찬성·규탄 반대·기권(광주드림 보도 1곳) 서울경제·뉴스웍스(12/24)도 2,103명 중 찬성 1,914(91%)·반대 29·기권 97·무효 63으로 보도. 뉴스웍스는 개회 때 참석을 1,629명, 결과 발표를 00:35경으로 적음 — 기존 값(1,653명, 00:39)은 그대로 둠 연합뉴스TV(12/24 08:36)도 2,103명 중 찬성 1,914(91%), 2년 만으로 보도. 규탄에 반대하는 발언 신청자가 없어 토론을 마치고 표결(연합뉴스TV 1곳). 12/19 학생총회를 요구하는 서명운동이 시작돼 천여 명이 참여, 소집 요건인 재학생 5천 명 동의에는 못 미쳤으나 총학생회가 개최를 결정(KBS 12/23 21:50 보도 1곳) 파이낸셜뉴스(12/24 08:04)·한스경제(12/24)도 2,103명 중 찬성 1,914(91.0%), 21:30 1,653명 개회, 2년 만으로 보도. 파이낸셜뉴스는 개표·검표 종료와 가결을 01:40으로, 표결 시작을 22:30경으로, 한스경제는 결과 발표를 00:40, 표결 시작을 22:20으로 적음 — 기존 값(표결 22:31~22:56, 발표 00:39)은 그대로 둠. 18시 참석 인원을 한스경제는 730명으로 적음(1곳) — 기존 값 18시 591명(주간조선)과 함께 적음. 2024년 12월 총회는 12/12, 참석 1,500명 중 1,467명 찬성(파이낸셜뉴스 2건). 00:40경 채택·91.0%는 연합뉴스(12/24 08:53 종합)·한국경제도 보도 청주일보(12/24)도 2,103명 중 찬성 1,914(91.0%)·반대 29·기권 97·무효 63, 21:30경 개회, 00:40경 발표로 보도. 신아일보(12/24 09:26 종합)도 학생총회로 규탄을 공식화한 대학을 누적 20곳으로 보도 KBC광주방송(12/24 09:31)도 2,103명 중 찬성 1,914·반대 29(91%), 13시 소집 후 8시간 30분 만에 정족수 1,523명 충족으로 보도(기존 값과 일치) 아시아경제(12/24 09:45)도 2,103명 중 찬성 1,914(91.0%)·반대 29·기권 97·무효 63, 21:30경 개회, 00:40경 발표로 보도. YTN(12/24 07:33)도 찬성 1,914표·반대 29표로 보도. 강원도민일보(12/24)도 00:40경·91.0%로 보도(기존 값과 일치) SBS(12/24)도 00:40경·91.0%로 보도(기존 값과 일치) 천지일보(12/24)도 2,103명 중 찬성 1,914(91.01%)·반대 29·기권 97·무효 63, 21:30 1,653명 개회로 보도. 둘째 안건 기권 수를 천지일보는 67로 적음(1,617명 중 찬성 1,406·반대 93·기권 67·무효 51) — 기존 값 기권 57(한겨레)과 함께 적음. 첫 안건 표결 참여 2,103명은 광주캠퍼스 재학생 15,228명의 약 13.8%(천지일보 1곳). 개회 전 15시 참석 440명(재경일보 1곳). 다른 값: 서울경제(12/24 종합)는 개회 때 참석을 1,635명, 결과 발표를 00:38경으로 적음 — 기존 값(1,653명, 00:39)은 그대로 둠 한국경제(12/24 11:02)도 2,103명 중 찬성 1,914(91%), 13시 예정에서 8시간 30분 뒤인 21:30경 시작, 2년 만의 성사로 보도(기존 값과 일치) 연합뉴스TV(12/24 11:55)도 투표자 2,103명 중 91% 찬성, 2년 만의 학생총회로 보도(기존 값과 일치). 규탄에 반대하는 발언 신청자가 없어 토론을 마치고 표결(연합뉴스TV) 오마이뉴스(12/24 12:19)도 2,103명 중 찬성 1,914(91%)·반대 29·기권 97·무효 63, 00:40경 발표, 2년 만의 총회로 보도(기존 값과 일치). 총회에서 규탄에 반대하는 토론자가 없었다는 점도 같은 내용(연합뉴스TV와 2곳) 뉴스1(동아일보 게재, 12/24 10:44)도 2,103명 중 찬성 1,914(91.0%), 00:40경 발표로 보도(기존 값과 일치) 무등일보(12/24)도 2,103명 중 찬성 1,914(91.01%)·반대 29·기권 97·무효 63으로 보도. 둘째 안건은 1,617명 중 찬성 1,406(86.96%)·반대 93·기권 67·무효 51로 적음 — 기권 67은 천지일보와 2곳, 57은 한겨레 1곳. 결과 발표 00:38경·둘째 안건 가결 01:38경으로 적음 — 기존 값(00:39, 01:40)과 함께 적음. 개회 전 참석 17시 569명·19시 748명(무등일보 1곳) 한국일보(12/24)도 2,103명 중 찬성 1,914(91.01%)·반대 29·기권 97·무효 63, 둘째 안건 1,617명 중 찬성 1,406·반대 93·기권 67·무효 51로 보도(기존 값과 일치, 기권 67은 3곳). 다른 값: 둘째 안건 찬성률을 86.95%로 적음 — 86.96%(경향신문·무등일보)와 함께 적음. 개회 전 참석 16시 605명·17시 569명. 새로 확인(한국일보 1곳): 첫 안건 개표와 함께 퇴장을 허용한 뒤 00:02 현장 1,418명으로 정족수에 105명 모자랐다가 00:30 1,538명으로 회복, 총회는 01:43에 끝났고(12시간 43분) 끝까지 1,568명이 남음 KBS(12/24 19:03)도 정족수 1,523명 충족 뒤 개회, 표결 참여 학생의 91%인 1,900여 명 찬성, 소집 8시간여 만의 개회로 보도(기존 값과 일치) KBC광주방송(12/24 21:22)도 2,103명 중 찬성 1,914·반대 29, 13시 소집 8시간 30분 만에 정족수 1,523명 충족으로 보도(기존 값과 일치) KBS(12/24 21:03)도 표결 참여 학생의 91%, 1,900여 명 찬성으로 보도(기존 값과 일치) 조선일보(12/25 00:38 기자수첩)도 21:30경 1,653명 개회(정족수 1,523명), 12/24 00:39 발표, 2,103명 중 찬성 1,914(91%), 13:20 121명·16:20 619명·16:50 563명, 기표 방식 표결로 보도(기존 값과 일치). 18:00 591명은 조선일보도 보도(주간조선과 2곳). 15:30 536명, 수개표·검표 모두 네 차례(조선일보 1곳) SBS(12/25 21:33)도 91% 찬성 가결로 보도(기존 값과 일치). 개표가 늦어지는 동안 한때 정족수 아래로 떨어졌던 인원이 다시 1,500명을 넘김(기존 값 00:02 1,418명 → 00:30 1,538명과 일치)"
+  },
+  {
+   "name": "전남대",
+   "campus": "여수",
+   "date": "2026-12-23",
+   "time": "13:00",
+   "status": "no_quorum",
+   "quorum": 250,
+   "src": [
+    "namu",
+    "kbs1224jnu",
+    "yna1224jnutv",
+    "hk1224honam",
+    "khan1225voices",
+    "joongang1225cont",
+    "chosun1226online"
+   ],
+   "note": "한국일보(12/24) 보도 1곳: 밤샘 대기에도 정족수 250명을 채우지 못해 12/24 저녁까지 소집 시간을 연장. 결과는 아직 확인되지 않음 경향신문(12/25 16:14) 보도 1곳: (예전 값) 12/24 저녁까지 소집 시간 연장, 결과 미확인 → 학생총회가 36시간 가까이 이어졌으나 끝내 개회 정족수 250명을 채우지 못하고 12/25 폐회. 참석 인원은 20명 아래까지 떨어졌다가 12/25 105명까지 늘었음. 상태 값(정족수 미달)은 그대로 중앙일보(12/25 17:10)도 12/23 13시부터 36시간 가까이 이어졌으나 개회 정족수 250명을 채우지 못했다고 보도 — (예전 값) 정족수 미달 폐회·105명은 경향신문 1곳 → 2곳(확정). 새로 확인(중앙일보 1곳): 12/25 00:46까지 학생 105명이 자리를 지킴. 조선일보(12/26 00:39)도 12/23 13시 소집 뒤 유튜브 생중계가 36시간 이어져 12/25 새벽에 끝났고 개회 정족수(250명)를 채우지 못했다고 보도 — (예전 값) 정족수 미달 폐회 2곳 → 3곳. 12/25 00:46 학생 105명이 강당에 모임: (예전 값) 시각은 중앙일보 1곳 → 2곳. 새로 확인(조선일보 1곳): 생중계 실시간 시청자가 1,200여 명까지 늘었음."
+  },
+  {
+   "name": "한양대",
+   "campus": "서울",
+   "date": "2026-12-23",
+   "time": "13:00",
+   "status": "passed",
+   "quorum": 1560,
+   "total": 1761,
+   "yes": 1745,
+   "no": 4,
+   "abstain": 12,
+   "note": "20:40경 가결(KBS). 정족수가 출처별로 1,560/1,583명으로 다름. 18년 만의 학생총회(KBS) 1,761명 중 찬성 1,745명은 이투데이 보도(1곳)와 일치 반대 4·기권 12도 파이낸셜뉴스(12/24)가 같은 값으로 보도. 가결 시각을 파이낸셜뉴스는 20:38경으로 보도. 약 18년 만의 학생총회는 파이낸셜뉴스도 보도(2곳) 경향신문 종합(12/24 08:15)도 1,761명 중 찬성 1,745(99.1%), 20:38경 가결, 약 18년 만으로 보도(20:38경은 파이낸셜뉴스와 2곳) 매일경제(12/24 08:38)도 1,761명 중 찬성 1,745(99.09%)·반대 4·기권 12, 20:38경 가결, 약 18년 만으로 보도(20:38경 3곳). 13시 소집, 서울캠퍼스 노천극장(매일경제) 아시아경제(12/24)도 1,761명 중 찬성 1,745(99.1%), 20:39경 가결로 보도 — 가결 시각은 20:40경(KBS)·20:38경(파이낸셜뉴스)과 함께 적음 시사저널(12/24 10:18)도 1,761명 중 찬성 1,745(99.1%), 20:38경 가결로 보도(20:38경 4곳)",
+   "src": [
+    "kbs1223hanyang",
+    "namu",
+    "siguk",
+    "etoday1224sum",
+    "fn1224spread",
+    "khan1224sum",
+    "mk1224sum",
+    "asiae1224sum",
+    "sisa1224sum"
+   ]
+  },
+  {
+   "name": "건국대",
+   "campus": "서울",
+   "date": "2026-12-23",
+   "time": "14:00",
+   "status": "passed",
+   "quorum": 1627,
+   "total": 1965,
+   "yes": 1926,
+   "no": 4,
+   "abstain": 35,
+   "src": [
+    "chosunbiz1223konkuk",
+    "namu",
+    "siguk",
+    "etoday1224sum",
+    "fn1224spread",
+    "khan1224sum",
+    "mk1224sum",
+    "asiae1224sum"
+   ],
+   "note": "22:26 가결. 14시 소집, 21시경 1,647명 참석으로 개회(정족수 1,627명). 서울캠퍼스 노천극장. 조선비즈 보도(1곳)로 수치 확인 1,965명 중 찬성 1,926명은 이투데이도 보도(2곳) 찬성 1,926·반대 4·기권 35는 파이낸셜뉴스(12/24)도 같은 값으로 보도 경향신문 종합(12/24 08:15)도 1,965명 중 찬성 1,926(98.0%)으로 보도, 가결 시각은 22:27경으로 적음 — 기존 값 22:26과 함께 적음 매일경제(12/24 08:38)도 1,965명 중 찬성 1,926(98.02%)·반대 4·기권 35로 보도. 매일경제는 채택 시각을 \"오후 9시쯤\"으로 적음(1곳) — 기존 값(21시경 개회, 22:26·22:27경 가결)은 그대로 둠 아시아경제(12/24)도 1,965명 중 찬성 1,926(98.0%)으로 보도, 가결 시각은 22:27경으로 적음 — 기존 값 22:26은 그대로 둠"
+  },
+  {
+   "name": "아주대",
+   "campus": null,
+   "date": "2026-12-23",
+   "time": "16:00",
+   "status": "passed",
+   "quorum": 1055,
+   "total": 1169,
+   "yes": 1150,
+   "no": 1,
+   "abstain": 7,
+   "invalid": 11,
+   "src": [
+    "yna1224ajou",
+    "kyeonggi1224ajou",
+    "newsis1224gyeonggi",
+    "namu",
+    "siguk",
+    "chosunbiz1224sum",
+    "etoday1224sum",
+    "fn1224gyeonggi",
+    "news1_1224ajou",
+    "khan1224sum",
+    "khan1224gg",
+    "mk1224sum",
+    "sedaily1224gg",
+    "sbs1224sum",
+    "hani1224gg",
+    "hankook1224gg",
+    "kyeonggi1224gg2",
+    "koreadaily1223ajou"
+   ],
+   "note": "무효표: 11표(경기일보·뉴시스 2곳) / 10표(연합뉴스) — (예전 값) 10표로 적었으나 2곳이 11표로 보도하고 찬성·반대·기권·무효 합이 표결 참여 1,169명과 맞아 11표로 고침(2026-12-24 05:34). 재학생 638명의 소집 요구 연서로 소집, 12년 만의 학생총회(경기일보). 가결 시각은 12/23 21:40경, 찬성률 98.3%(조선비즈 12/24 보도 1곳). 1,169명 중 찬성 1,150 근거에 조선비즈 추가. 파이낸셜뉴스(12/24 07:17)도 1,169명 중 찬성 1,150(98.3%)·21:40경 가결로 보도(가결 시각 2곳). 20:07경 1,165명이 모여 개회, 정족수 1,055명은 재적 10,547명의 10분의 1, 후속 조치를 중앙운영위원회에 위임하는 2호 안건도 가결(파이낸셜뉴스 보도 1곳) 뉴스1(12/24 08:04)도 표결 참여 1,169명 중 찬성 1,150으로 보도 경향신문 종합(12/24 08:15)도 1,169명 중 찬성 1,150, 21:40경 가결로 보도. 찬성률은 경향신문 98.4%, 조선비즈·파이낸셜뉴스 98.3%로 적음 경향신문(12/24 08:39)도 1,169명 중 찬성 1,150(98.3%), 21:40경 가결, 2호 안건(후속 조치 중앙운영위원회 위임) 가결로 보도(2호 안건 가결 2곳) 서울경제(12/24)도 1,169명 중 찬성 1,150(98.3%), 노천극장, 후속 대응 중앙운영위원회 위임으로 보도(기존 값과 일치) 한겨레(12/24)도 1,169명 중 찬성 1,150(98.3%), 21:40경 표결로 보도(기존 값과 일치) 한국일보(12/24 10:24)도 1,169명 중 찬성 1,150(98.3%)·21:40경 가결·2호 안건 가결로 보도. 20:07경 1,165명 참석으로 개회, 재적 10,547명은 한국일보도 같은 값(파이낸셜뉴스와 2곳) 경기일보(12/24 13:35)도 1호 안건(규탄 결의)·2호 안건(후속 조치 중앙운영위원회 위임) 의결로 보도(2호 안건 4곳). 득표수는 이 기사에 없음 미주중앙일보(12/23)도 1,169명 중 찬성 1,150·반대 1·기권 7·무효 11로 보도(무효 11표 3곳), 찬성률은 98.4%로 적음. 20:07경 개회, 638명 연서, 12년 만의 학생총회도 같은 내용"
+  },
+  {
+   "name": "경기대",
+   "campus": "서울·수원",
+   "date": "2026-12-23",
+   "time": "18:00",
+   "status": "passed",
+   "quorum": 1251,
+   "total": 1452,
+   "yes": 1407,
+   "yesRate": 96.9,
+   "note": "학생 입장 결정안(1호 안건), 12/24 01:11경 가결. 재석 1,452명 중 찬성 1,407(96.9%)은 연합뉴스·뉴시스 2곳 일치. 반대 5·기권 40은 뉴시스 보도(1곳) — (예전 값) 반대·기권 수 미확인, 가결 시각 01:10경. 정족수는 두 캠퍼스 재학생 12,505명의 10분의 1. 23:17 수원 1,206명·서울 214명 등 1,420명 참석으로 개회(뉴시스). 가결 시각을 조선비즈(12/24 06:18)는 01:10경으로 보도. 1,452명 중 찬성 1,407(96.9%) 근거에 조선비즈 추가(3곳). 파이낸셜뉴스(12/24 07:17)도 1,452명 중 찬성 1,407(96.9%), 01:10경 가결, 23:17경 1,420명으로 개회로 보도(득표수 4곳) 뉴스1(12/24 08:04)도 표결 참여 1,452명 중 찬성 1,407로 보도(득표수 5곳) 경향신문 종합(12/24 08:15)도 1,452명 중 찬성 1,407(96.9%), 01:10경 가결로 보도(득표수 6곳) 경향신문(12/24 08:39)도 1,452명 중 찬성 1,407(96.9%), 01:10경 가결로 보도 서울경제(12/24)도 1,452명 중 찬성 1,407(96.9%), 수원·서울캠퍼스 동시 진행으로 보도. SBS(12/24)도 01:10경·96.9%로 보도(기존 값과 일치) 한겨레(12/24)도 1,452명 중 찬성 1,407(96.9%), 01:10경 가결로 보도(기존 값과 일치) 한국일보(12/24 10:24)도 1,452명 중 찬성 1,407(96.9%), 01:10경 채택, 23:17경 1,420명으로 개회로 보도(기존 값과 일치) 경기일보(12/24 13:35)도 01:10경 96.9% 찬성으로 가결, 12/23 18시부터 수원캠퍼스 텔레컨벤션센터·서울캠퍼스 본관 8층 체육관에서 진행으로 보도(장소는 경기일보 1곳) 경향신문(12/25 06:00, 1곳): 같은 총회에서 이사장과 경기대 구성원 간 공식 간담회 개최 요구 결의의 건도 가결(득표수는 기사에 없음)",
+   "src": [
+    "yna1224ajou",
+    "newsis1224gyeonggi",
+    "siguk",
+    "chosunbiz1224sum",
+    "etoday1224sum",
+    "fn1224gyeonggi",
+    "news1_1224ajou",
+    "khan1224sum",
+    "khan1224gg",
+    "sedaily1224gg",
+    "sbs1224sum",
+    "hani1224gg",
+    "hankook1224gg",
+    "kyeonggi1224gg2",
+    "khan1225agenda"
+   ],
+   "no": 5,
+   "abstain": 40
+  },
+  {
+   "name": "제주대",
+   "campus": null,
+   "date": "2026-12-23",
+   "time": "18:00",
+   "status": "passed",
+   "quorum": 430,
+   "total": 491,
+   "yes": 479,
+   "no": 6,
+   "abstain": 6,
+   "note": "재학생 8,583명의 20분의 1(430명)이 정족수. 18시 개회 예정이었으나 19:30 넘어 509명 출석으로 성사. 표에 적은 수치는 1호 안건(입장 결의). 후속 행동 중앙운영위 위임 안건은 재석 476명 중 찬성 17·반대 404·기권 55로 부결. 이후 기존 결의안을 대체하는 규탄 안건이 긴급 상정돼 과반 찬성으로 통과(찬반 인원 미집계). 21년 만의 학생총회(서울신문). 12/24 04:00 재소집된 총회에서 '대법원장 탄핵소추 규탄 결의문'을 의결 참여 564명 중 찬성 559·반대 0·기권 5로 최종 채택(제주의소리 보도 1곳). 재소집은 중앙운영위가 12/24 01:30경 만장일치로 결정, 03:30경 458명 집계로 정족수(430명) 충족, 부총학생회장이 임시의장. 첫 총회는 의사진행을 둘러싼 갈등 속에 정족수 미달로 정회된 뒤 폐회가 선언됨. 첫 총회 장소는 야외음악당, 재소집 총회는 사회과학대학 대강당 재소집 총회 564명 중 찬성 559명과 위임 안건 반대 404표 부결은 이투데이도 보도(제주의소리와 2곳) 19:30 509명 출석 성사, 1호 안건 491명 중 찬성 479·반대 6·기권 6, 위임 안건 476명 중 찬성 17·반대 404·기권 55 부결은 삼다일보도 보도. 파이낸셜뉴스(12/24 07:31)도 재소집 총회에서 표결 참여 564명 중 찬성 559(99.1%)·반대 0·기권 5로 보도(3곳). 표결은 12/24 05시경 사회과학대학 강당에서 거수로 진행(파이낸셜뉴스 1곳) 제주MBC(12/24)도 재소집 총회 투표자 564명 중 찬성 559·반대 0·기권 5로 보도(4곳), 21년 만의 학생총회도 같은 내용(서울신문과 2곳). 제주MBC는 첫 총회 정족수(430명) 충족을 12/23 19:40경으로 적음 — 기존 값 \"19:30 넘어\"와 함께 적음. 첫 총회 폐회 뒤 현장에 경찰이 출동(제주MBC 1곳). 매일일보(12/24 종합)도 564명 중 559명(99.1%)으로 보도 뉴데일리·경향신문 종합(12/24)도 재소집 총회 564명 중 찬성 559(99.1%)·반대 0·기권 5로 보도(6곳). 표결 05시경·사회과학대학 강당은 뉴데일리도 보도(2곳), TV조선은 가결을 05:05경으로 적음(1곳). 첫 총회 개회를 뉴데일리는 19:38경 509명으로 적음 — 기존 값 \"19:30 넘어\"·\"19:40경\"과 함께 적음. 21년 만의 학생총회는 TV조선·뉴데일리도 보도 연합뉴스TV(12/24 08:36)도 재소집 총회 찬성률 99.1%, 21년 만의 대면 학생총회로 보도 한국일보(12/24 08:59)도 12/24 04시 재소집 총회에서 564명 중 찬성 559(99.1%)·반대 0·기권 5로 보도(7곳). 결의문은 국회에 탄핵소추 강행에 대한 사과와 충분한 조사·숙의를 거치지 않은 이유의 설명을, 헌재에 신속하고 공정한 심판을 요구(한국일보 1곳) 동아일보(12/24 09:14)도 재소집 총회 재석 564명 중 찬성 559(99.1%)·반대 0·기권 5로 보도(8곳). 가결 05:05경은 동아일보도 보도(TV조선과 2곳). 재소집 총회 정족수 충족을 동아일보는 03:45경 459명으로 적음 — 기존 값 \"03:30경 458명\"과 함께 적음. 첫 총회 폐회 뒤 12/24 00:30경 학생 200여 명이 사회과학대학 건물로 이동(동아일보 1곳). KBS(12/24 07:47)는 첫 총회 성사를 19:30경 500여 명, 04시까지 450여 명이 자리를 지킴으로 보도(기존 값과 일치) 연합뉴스(12/24 09:37)도 12/24 04시 재소집 총회에서 564명 중 찬성 559·반대 0·기권 5로 보도(9곳). 첫 총회는 18시 예정에서 1시간 38분 뒤 509명 출석으로 시작, 재소집 총회는 03:30경 458명 집계로 시작, 04:30경 결의문 초안 공개 뒤 문구 조율을 거쳐 최종 표결(연합뉴스 — 03:30경 458명은 제주의소리와 2곳, 04:30경 초안 공개는 1곳) SBS(12/24)도 04시경·99.1%, 재소집 끝 가결로 보도 이데일리·서울경제(12/24)도 재소집 총회 564명 중 찬성 559(99.1%)·반대 0·기권 5로 보도(11곳). 1호 안건 491명 중 479명 찬성, 위임 안건 476명 중 404명 반대 부결도 이데일리가 같은 값으로 보도 BBS·매일신문(12/24)도 재소집 총회 564명 중 찬성 559·반대 0·기권 5로 보도(13곳). 다른 값: BBS는 재개 때 인원을 03:45경 459명으로 적음 — 03:30경 458명(연합뉴스·제주의소리)은 그대로 둠 뉴스핌(12/24)도 재소집 총회 564명 중 찬성 559(99.1%)·반대 0·기권 5, 05:05경 가결로 보도(기존 값과 일치). 재개 때 인원을 뉴스핌도 03:45경 459명으로 적음(BBS와 2곳) — 03:30경 458명(연합뉴스·제주의소리)과 함께 적음 연합뉴스TV(12/24 11:55)도 21년 만의 학생총회가 한때 파행을 빚은 뒤 다시 열려 찬성 99.1%로 결의문 채택으로 보도(기존 값과 일치) 오마이뉴스(12/24 12:19)도 1호 안건 491명 중 찬성 479, 위임 안건 476명 중 반대 404 부결, 재소집 총회 재석 564명 중 찬성 559(99.1%)·반대 0·기권 5, 05:05경 가결로 보도(기존 값과 일치). 재개 때 인원 03:45경 459명은 오마이뉴스도 보도 — 03:30경 458명(연합뉴스·제주의소리)과 함께 적음. 첫 총회 정회는 12/23 22:30경 정족수(430명) 미달 때문(오마이뉴스 1곳) 지금제주(12/24)도 재소집 총회 재석 564명 중 찬성 559(99.1%)·반대 0·기권 5, 05:05경 표결, 1호 안건 491명 중 찬성 479·위임 안건 476명 중 반대 404 부결로 보도(기존 값과 일치). 다른 값: 지금제주는 재소집 총회의 정족수 충족을 04시경으로 적음 — 03:30경 458명·03:45경 459명과 함께 적음 제주일보(12/24 14:46)도 첫 총회 19:30 509명 성사, 1호 안건 491명 중 찬성 479, 재소집 총회 05:05경 재석 564명 중 찬성 559(99.1%)·반대 0·기권 5로 보도(기존 값과 일치). 다른 값: 제주일보는 정족수 430명을 재학생 8,583명의 \"20% 이상\"으로 적음 — 8,583명의 20분의 1이 430명이라 기존 값(20분의 1)을 그대로 둠 한라일보(12/24)도 재소집 총회 564명 중 찬성 559·반대 0·기권 5, 첫 총회 19:38경 509명 개회, 재소집 총회 03:30경 개회·05시 넘어 가결로 보도(기존 값과 일치) 뉴스제주(12/24 17:33)도 첫 총회 509명 출석 성사, 1호 안건 491명 중 찬성 479, 위임 안건 476명 중 반대 404 부결, 12/24 01:30경 재소집 결정, 05시경 재소집 총회 재석 564명 중 찬성 559·기권 5로 보도(기존 값과 일치) 조선일보(12/25 00:38)·주간조선(12/25)도 재소집 총회 재석 564명 중 찬성 559(99.1%)·반대 0·기권 5로 보도(기존 값과 일치). 조선일보는 첫 총회 개회를 19:30 509명, 재소집 총회 성사를 03:30경, 채택을 05:05경으로, 주간조선은 첫 총회 성사를 19:38 509명, 1호 안건 491명 중 찬성 479·반대 6·기권 6, 위임 안건 476명 중 찬성 17·반대 404·기권 55 부결로 적음(기존 값과 일치)",
+   "src": [
+    "seoul1223jeju",
+    "jejusori1223",
+    "namu",
+    "siguk",
+    "jejusori1223result",
+    "jejusori1224clash",
+    "jejusori1224final",
+    "etoday1224sum",
+    "samda1224jeju",
+    "fn1224jeju",
+    "jejumbc1224",
+    "maeil1224sum",
+    "newdaily1224jeju",
+    "tvchosun1224jeju",
+    "khan1224sum",
+    "ytv1224spread",
+    "hankook1224jeju",
+    "donga1224jeju",
+    "kbs1224jeju",
+    "yna1224jeju",
+    "ytn1224jeju",
+    "sbs1224sum",
+    "edaily1224jeju",
+    "sedaily1224sum2",
+    "hidomin1224sum",
+    "bbs1224jeju",
+    "imaeil1224jeju",
+    "newspim1224jeju",
+    "ytv1224noon",
+    "ohmy1224sum",
+    "jigeumjeju1224",
+    "jejuilbo1224",
+    "halla1224jeju",
+    "newsjeju1224",
+    "kbs1224jeju7pm",
+    "chosun1225jeju",
+    "weekly1225jeju"
+   ]
+  },
+  {
+   "name": "숭실대",
+   "campus": null,
+   "date": "2026-12-23",
+   "time": "19:00",
+   "status": "passed",
+   "quorum": 1370,
+   "total": 1731,
+   "yes": 1698,
+   "no": 0,
+   "abstain": 33,
+   "src": [
+    "hidomin1224postech",
+    "namu",
+    "siguk",
+    "etoday1224sum",
+    "fn1224spread",
+    "khan1224sum",
+    "mk1224sum",
+    "asiae1224sum",
+    "kbs1222soongsil"
+   ],
+   "note": "총 1,731명·찬성 1,698명은 경북도민일보 보도(1곳)와 일치. 반대·기권 수는 2차 정리 기준 1,731명 중 찬성 1,698명은 이투데이도 보도(2곳) 반대 0·기권 33도 파이낸셜뉴스(12/24)가 같은 값으로 보도. 19시 소집, 23:10경 가결(파이낸셜뉴스 보도 1곳) 경향신문 종합(12/24 08:15)도 1,731명 중 찬성 1,698(98.1%), 23:10경 가결로 보도(가결 시각 2곳) 매일경제(12/24 08:38)도 1,731명 중 찬성 1,698(98.09%)·반대 0·기권 33, 19시 소집, 23:10경 가결로 보도(가결 시각 3곳) 아시아경제(12/24)도 1,731명 중 찬성 1,698(98.1%), 23:10경 가결로 보도(가결 시각 2곳) 총회 소집 경위: 총학생회가 12/22 13시 교내 베어드홀에서 임시 전체학생대표자회의를 열어 표결 참여 학생 대표 76명 전원 찬성으로 긴급 학생총회 소집안을 의결(KBS 12/22 보도 1곳)"
+  },
+  {
+   "name": "포스텍",
+   "campus": null,
+   "date": "2026-12-23",
+   "time": "22:00",
+   "status": "passed",
+   "quorum": 606,
+   "total": 639,
+   "yes": 624,
+   "no": 2,
+   "abstain": 13,
+   "yesRate": 97.7,
+   "note": "개교 후 첫 학생총회, 대강당·온라인 병행. 규탄 결의안 가결. 득표수는 연합뉴스(12/24 04:26 종합)·경북도민일보·경북매일 3곳 일치: 표결 참여 639명 중 찬성 624(97.7%)·반대 2·기권 13, 12/24 02:40경 가결. 프레시안은 다른 수치를 보도(12/24 01:20경 표결, 총 투표수 699표 중 찬성 685·반대 6·기권 8) — 같은 표결인지 확인하지 못함. 후속 대응을 전체학생 대의원회의에 위임하는 안건도 찬성 595·반대 10·기권 20·미투표 11로 가결(연합뉴스·경북매일 2곳). 개회 시각은 보도마다 다름: 22:45(연합뉴스), 23:07 재석 715명(경북도민일보). 안건 표결은 기명 방식(연합뉴스TV, 총회 전 보도). 정족수 606명은 재적 학부생 1,816명의 3분의 1, 총회는 12/24 03:35경 종료(경북매일 1곳). 639명 중 624명(97.7%) 찬성·02:40경 가결·22:45 개회는 연합뉴스TV(12/24 04:39)도 같은 내용. 동아일보(12/24 06:05)도 639표 중 찬성 624(97.7%)·반대 2·기권 13으로 보도(득표수 5곳 일치). 재석 704명 대비 찬성률은 88.6%(동아일보 보도 1곳). 조선비즈(12/24 06:18)도 639명 중 찬성 624(97.7%)·반대 2·기권 13, 02:40경 의결, 22:45경 개회로 보도(득표수 6곳 일치). 총학생회의 소집 시작은 12/23 21:55경(조선비즈 1곳). 뉴스1(12/24)도 찬성 624·반대 2·기권 13으로 보도(득표수 7곳 일치). 서울신문(12/24 07:09)도 639명 중 찬성 624(97.7%)·반대 2·기권 13으로 보도(득표수 8곳 일치). 위임 안건 수치는 3곳, 03:35경 종료는 경북매일·서울신문 2곳 매일일보(12/24 종합)도 639명 중 624명(97.7%)·02:40경 표결로 보도 경향신문(12/24 08:21)도 639명 중 찬성 624(97.7%)·반대 2·기권 13으로 보도(득표수 9곳 일치). 21:55 입장 시작(조선비즈·경향신문 2곳), 22:45 개회, 03:35경 종료(3곳) 연합뉴스TV(12/24 08:36)도 투표자 639명 중 찬성 624(97.7%)로 보도 파이낸셜뉴스(12/24 08:53)도 639표 중 찬성 624(97.7%)·반대 2·기권 13으로 보도(득표수 10곳 일치). 재석 704명 대비 찬성률 88.6%는 파이낸셜뉴스도 보도(동아일보와 2곳). 12/23 22:50 기준 참석 607명으로 개회 정족수(606명) 충족(파이낸셜뉴스 1곳). 02:40경 가결·97.7%는 연합뉴스(12/24 08:53 종합)·한국경제도 보도 위임 안건 찬성 595·반대 10·기권 20·미투표 11은 뉴시스·채널A도 보도(5곳). 22:45 개회, 재적 1,816명의 3분의 1인 606명 정족수는 뉴시스도 같은 내용 한국일보(12/24 09:43)도 639명 중 찬성 624(97.7%)·반대 2·기권 13, 02:40경 표결, 22:45 개회, 재적 1,816명의 3분의 1인 606명 정족수로 보도(득표수 11곳 일치). 입장 시작 50여 분 만에 개회 정족수 충족(한국일보 1곳). 강원도민일보(12/24)도 02:40경·97.7%로 보도 위키트리(12/24)도 639명 중 찬성 624(97.7%)·반대 2·기권 13, 위임 안건 595·10·20·미투표 11, 22:45 개회·03:35경 종료로 보도(기존 값과 일치). 입장은 계획보다 10분 늦은 21:55에 시작, 50분 만에 정족수 충족(위키트리 — 한국일보와 2곳) SBS(12/24)도 02:40경·97.7%로 보도(기존 값과 일치) TBC(12/24)도 639명 중 찬성 624(97.7%)·반대 2·기권 13, 개교 후 첫 학생총회로 보도. 다른 값: 서울경제(12/24 종합)는 가결을 02:49경으로 적음 — 기존 값 02:40경은 그대로 둠 한겨레(12/24)도 639명 중 찬성 624(97.7%), 02:40경 가결로 보도(기존 값과 일치) 세계일보(12/24)도 639명 중 찬성 624(97.7%)·반대 2·기권 13, 02:40경 가결, 22:45 개회, 위임 안건 595·10·20·미투표 11로 보도(기존 값과 일치). 처음에는 탄핵소추안에 관한 논의안이 상정됐고 논의 뒤 절차를 거쳐 규탄 결의안이 심의 안건으로 상정됨(세계일보) 매일신문(12/24)도 639표 중 찬성 624(97.7%)·반대 2·기권 13으로 보도(기존 값과 일치), 위임 안건은 625표 중 찬성 595·반대 10·기권 20. 새로 확인(매일신문 1곳): 처음 상정된 논의안을 규탄 결의안으로 바꾸는 수정동의안이 659표 중 찬성 633·반대 8·기권 18로 통과. 참석 인원은 22:10 200명 → 22:50경 607명(정족수 충족, 파이낸셜뉴스와 2곳) → 23:07경 715명으로 개회(경북도민일보와 2곳) → 23:55경 783명. 폐회는 03:34경(기존 값 03:35경과 함께 적음) 경향신문(12/24 18:31)도 개교 이래 첫 전체학생총회 성사, 후속 대응의 전체학생대의원회의 위임으로 보도(기존 값과 일치) 중앙일보(12/25 11:20)도 639명 중 624명(97.7%) 찬성, 개교 후 첫 학생총회로 보도(기존 값과 일치) 동아일보(12/25 15:06)도 12/24 02:40경 가결, 639명 중 624명(97.7%) 찬성으로 보도(기존 값과 일치)",
+   "src": [
+    "yna1224postech",
+    "pressian1224postech",
+    "hidomin1224postech",
+    "kbmaeil1224postech",
+    "yna1223postech",
+    "namu",
+    "siguk",
+    "ytv1223postech",
+    "ytv1224postech",
+    "donga1224postech",
+    "chosunbiz1224sum",
+    "etoday1224sum",
+    "news1_1224postech",
+    "seoul1224postech",
+    "maeil1224sum",
+    "khan1224postech",
+    "khan1224sum",
+    "ytv1224spread",
+    "fn1224postech2",
+    "yna1224sum",
+    "hankyung1224sum",
+    "newsis1224postech",
+    "channela1224postech",
+    "hankook1224postech",
+    "kado1224sum",
+    "asiae1224sum",
+    "wikitree1224postech",
+    "sbs1224sum",
+    "tbc1224postech",
+    "sedaily1224sum2",
+    "hidomin1224sum",
+    "hani1224gg",
+    "segye1224postech",
+    "ytv1224noon",
+    "imaeil1224postech",
+    "khan1224spread20",
+    "joongang1225tk",
+    "donga1225tk"
+   ]
+  },
+  {
+   "name": "한남대",
+   "campus": null,
+   "date": "2026-12-21",
+   "time": "18:00",
+   "status": "cancelled",
+   "note": "사전 참석 신청 2,200명 미달 연합뉴스(12/25, 1곳): 2027-01-07 임시 학생총회를 다시 소집하기 위해 2027-01-06까지 재학생 1,071명 이상을 목표로 연서명을 받는 중 — 재소집은 아직 확정되지 않음. 12/21 총회 무산은 기존 값과 일치 대전일보(12/25)도 2027-01-07 재소집을 위한 연서명(2027-01-06까지 1,071명 이상 목표)을 보도(2곳). 재소집은 아직 확정되지 않음 이투데이(12/25)도 같은 내용으로 보도(3곳). 재소집은 아직 확정되지 않음 뉴스1(12/25 08:54, 1곳): 중앙운영위원회가 임시 학생총회 재소집 요구 연서명을 진행 중이며 12/25 02시 기준 신청 1,026명(소집 기준 1,071명의 95.80%), 마감 2027-01-06. 중앙운영위는 이 신청이 재소집 의사를 집계한 것이고 안건 찬반을 뜻하지 않는다고 설명. 재소집은 아직 확정되지 않음 뉴스핌(12/25)도 12/25 02시 기준 연서명 1,026명(소집 기준 1,071명까지 45명), 마감 2027-01-06으로 보도(뉴스1과 2곳). 재소집은 아직 확정되지 않음 한겨레(12/25 09:54)도 2027-01-07 재소집을 위해 1,071명 이상을 목표로 서명을 모으는 중으로 보도. 재소집은 아직 확정되지 않음 경향신문(12/25 09:58)도 재소집 연서명(2027-01-06까지, 1,071명 이상 사전 참석 신청 시 2027-01-07 임시 학생총회)을 보도(기존 값과 일치) 뉴스1(12/25 15:30·16:05, 같은 매체 1곳): 중앙운영위원회가 12/25 SNS로 임시 학생총회 재소집 연서명 요건을 채웠다고 밝히고 이른 시일 안에 총회를 열겠다고 함 — (예전 값) 12/25 02시 기준 1,026명·재소집 미확정 → 12/25 11:30 기준 1,094명(소집 기준 1,071명보다 23명 많음). 연서명 마감일(2027-01-06)보다 앞서 열 계획이며 연서명은 총회 전까지 계속. 재소집 일시는 아직 정해지지 않음 한국일보(12/25 18:00)도 12/25 재소집 연서명 요건을 채웠다고 보도 — 요건 충족 (예전 값) 뉴스1 1곳 → 2곳(확정). 한국일보는 2027-01-06 이전에 학생총회를 열 예정이라고 적음. 재소집 일시는 아직 정해지지 않음. 뉴시스(12/25 17:53)도 12/25 11:30 기준 연서명 1,094명(소집 기준 1,071명보다 23명 많음), 마감일(2027-01-06)보다 앞서 개최할 방침으로 보도 — 요건 충족 3곳. 일정은 조율 중이며 아직 정해지지 않음.",
+   "src": [
+    "namu",
+    "siguk",
+    "yna1225kaist",
+    "daejon1225kaist",
+    "etoday1225kaist",
+    "news1_1225hannam",
+    "newspim1225hannam",
+    "hani1225chungcheong",
+    "khan1225daejeon",
+    "news1_1225hannam2",
+    "news1_1225daejeonu",
+    "hankook1225kaist",
+    "newsis1225daejeon10"
+   ]
+  },
+  {
+   "name": "동국대",
+   "campus": "서울",
+   "date": "2026-12-26",
+   "time": "20:00",
+   "status": "scheduled",
+   "quorum": 1286,
+   "src": [
+    "namu",
+    "khan1224sum",
+    "joongang1224sum",
+    "yna1224sum",
+    "sbs1224sum",
+    "sedaily1224sum3",
+    "khan1224spread20",
+    "edaily1225myongji",
+    "joongang1225cont",
+    "donga1225holiday",
+    "chosunbiz1225tally",
+    "chosun1226online"
+   ],
+   "note": "12/26 학생총회 예정은 경향신문 종합(12/24 08:15)도 보도 — (예전 값) 2차 정리뿐 → 언론 보도 1곳. 시각·정족수는 여전히 2차 정리 값 12/26 저녁 개최는 중앙일보·연합뉴스 종합(12/24)도 보도(3곳) SBS(12/24)도 12/26 저녁 개최로 보도(4곳) 서울경제(12/24 17:40)도 12/26 개최로 보도 경향신문(12/24 18:31)도 12/26 개최로 보도 이데일리(12/25 16:03)도 12/26 개최 추진으로 보도 중앙일보(12/25 17:10)도 12/26 개최로 보도. 동아일보(12/25 20:16)도 12/26 20:00 서울캠퍼스 소집으로 보도 — (예전 값) 시각 20:00은 2차 정리뿐 → 언론 보도 1곳. 장소 세부·정족수는 여전히 2차 정리 값. 조선비즈(12/25 21:01)도 12/26 학생총회 소집으로 보도. 조선일보(12/26 00:39)도 12/26 학생총회로 보도(기존 값과 일치)."
+  },
+  {
+   "name": "고려대",
+   "campus": "세종",
+   "date": "2026-12-27",
+   "time": "13:00",
+   "status": "scheduled",
+   "src": [
+    "namu",
+    "joongang1224sum",
+    "yna1224sum",
+    "sbs1224sum",
+    "ccn1224",
+    "sedaily1224sum3",
+    "daejon1225kaist",
+    "newdaily1225sched",
+    "edaily1225myongji",
+    "joongang1225cont",
+    "chosunbiz1225tally",
+    "chosun1226online"
+   ],
+   "note": "12/27 학생총회 예정은 중앙일보·연합뉴스 종합(12/24)도 보도 — (예전 값) 2차 정리뿐 → 언론 보도 2곳. 시각은 여전히 2차 정리 값 SBS(12/24)도 12/27 개최로 보도(3곳). 12/27 13시 교내 테니스장, 개의 정족수는 회원의 10% 이상(충청뉴스(12/24) 보도 1곳) — (예전 값) 시각 13:00은 2차 정리뿐 → 언론 보도 1곳 서울경제(12/24 17:40)도 12/27 개최로 보도 대전일보(12/25)도 12/27 개최로 보도 뉴데일리(12/25 12:27)도 12/27 개최로 보도 이데일리(12/25 16:03)도 12/27 개최 추진으로 보도 중앙일보(12/25 17:10)도 12/27 개최로 보도. 조선비즈(12/25 21:01)도 12/27 학생총회 예고로 보도. 조선일보(12/26 00:39)도 12/27 학생총회 소집으로 보도(기존 값과 일치)."
+  },
+  {
+   "name": "동아대",
+   "campus": null,
+   "date": "2026-12-27",
+   "time": "13:00",
+   "status": "scheduled",
+   "quorum": 1699,
+   "src": [
+    "namu",
+    "yna1224donga",
+    "joongang1224sum",
+    "yna1224sum",
+    "sbs1224sum",
+    "newsis1224donga",
+    "joongang1224spread",
+    "pressian1223busan",
+    "ytv1224donga",
+    "ytv1224sum20",
+    "fn1224donga",
+    "busan1224spread",
+    "sedaily1224sum3",
+    "kookje1224busan8",
+    "yna1225busan",
+    "chosun1225busan",
+    "nocut1225busan",
+    "newdaily1225sched",
+    "edaily1225myongji",
+    "ekn1225busan",
+    "joongang1225cont",
+    "chosunbiz1225tally",
+    "chosun1226online"
+   ],
+   "note": "총학생회가 소집 공고: 12/27 13시 승학캠퍼스 뉴턴공원 일대. 안건 2건(탄핵소추안 가결 규탄 결의, 후속 조치 위임). 전체 학생의 10%인 1,699명 이상 참석 시 성립(연합뉴스 12/24 09:21) — (예전 값) 2차 정리뿐 → 언론 보도 확인. 12/27 개최는 중앙일보·연합뉴스 종합(12/24)도 보도 SBS(12/24)도 12/27 개최로 보도 뉴시스(12/24)도 12/27 13시 승학캠퍼스 뉴턴공원 일대·안건 2건·정족수 1,699명으로 보도(연합뉴스와 2곳, 확정) 중앙일보(12/24 12:17)도 12/27 13시 승학캠퍼스 뉴턴공원 일대·안건 2건·정족수 1,699명으로 보도(3곳) 다른 보도: 프레시안(12/23)은 동아대가 승학캠퍼스 공사에 따른 안전·장소 문제로 학생총회 대신 재학생 총의 조사(12/24 18시까지)를 택했다고 보도 — 그 뒤 연합뉴스·뉴시스·중앙일보(12/24)는 12/27 학생총회 소집 공고를 보도해 나중 보도 3곳을 따름. 총의 조사가 함께 진행되는지는 확인하지 못함 연합뉴스TV(12/24 14:32)도 같은 내용으로 보도(연합뉴스와 같은 계열이라 독립된 곳으로 세지 않음) 파이낸셜뉴스(12/24 14:42)도 12/27 13시 승학캠퍼스 뉴턴공원 일대·안건 2건·정족수 1,699명으로 보도(4곳) 부산일보(12/24 17:49)·서울경제(12/24 17:40)도 12/27 개최로 보도 국제신문(12/24 19:55)도 12/27 13시·안건 2건·정족수 1,699명으로 보도(5곳). 장소를 국제신문은 \"뉴턴광장 일대\"로 적음 — 기존 값 \"뉴턴공원 일대\"(연합뉴스 등)는 그대로 둠 연합뉴스(12/25 07:20)도 12/27 13시 승학캠퍼스 뉴턴공원 일대로 보도(앞선 연합뉴스 기사와 같은 매체라 독립된 곳으로 세지 않음) 조선일보(12/25 11:19)도 12/27 13시 승학캠퍼스 뉴턴공원 일대·안건 2건·정족수 1,699명(전체 학생의 10%)으로 보도(6곳) 부산노컷뉴스(12/25)도 12/27 13시 승학캠퍼스 뉴턴공원 일대로 보도(기존 값과 일치, 7곳). 정족수는 이 기사에 없음 뉴데일리(12/25 12:27)도 12/27 승학캠퍼스 뉴턴공원 일대로 보도(기존 값과 일치) 이데일리(12/25 16:03)도 12/27 개최 추진으로 보도 에너지경제(12/25 16:20)도 12/27 13시 승학캠퍼스 뉴턴공원 일대로 보도(기존 값과 일치) 중앙일보(12/25 17:10)도 12/27 개최로 보도. 조선비즈(12/25 21:01)도 12/27 학생총회 예고로 보도. 조선일보(12/26 00:39)도 12/27 학생총회 소집으로 보도(기존 값과 일치)."
+  },
+  {
+   "name": "국립목포대",
+   "campus": null,
+   "date": "2026-12-28",
+   "time": "13:00",
+   "status": "scheduled",
+   "src": [
+    "namu",
+    "donga1224honam",
+    "hk1224honam",
+    "kbs1224jnu7pm",
+    "kbs1224jnu9pm2",
+    "joongang1225cont"
+   ],
+   "note": "뉴스1(동아일보 게재, 12/24 10:44)이 12/28 13시 교내 70주년기념관 청강아카데미홀로 보도 — (예전 값) 일시는 2차 정리뿐 → 언론 보도 1곳. 총학생회가 12/23 확대운영위원회에서 학생총회 소집·운영 규정을 두도록 학생회칙을 개정. 안건·정족수는 소집 공고에서 공개될 전망이라 아직 미확인 한국일보(12/24)도 12/28 학생총회 개최와 소집 절차를 위한 학생회칙 개정을 보도(날짜·회칙 개정 2곳) KBS(12/24 19:03)도 12/28 총회 예정으로 보도(날짜 3곳) KBS(12/24 21:03)도 12/28 총회 예정으로 보도 중앙일보(12/25 17:10)도 12/28 13시 소집으로 보도 — (예전 값) 시각 13시는 뉴스1 1곳 → 2곳(확정). 장소는 뉴스1 1곳 그대로."
+  },
+  {
+   "name": "세종대",
+   "campus": null,
+   "date": "2026-12-28",
+   "time": "13:00",
+   "status": "scheduled",
+   "quorum": 1000,
+   "src": [
+    "namu",
+    "joongang1224sum",
+    "yna1224sum",
+    "sedaily1224sum3"
+   ],
+   "note": "12/28 학생총회 예정은 중앙일보·연합뉴스 종합(12/24)도 보도 — (예전 값) 2차 정리뿐 → 언론 보도 2곳. 시각·정족수는 여전히 2차 정리 값 서울경제(12/24 17:40)도 12/28 예정으로 보도"
+  },
+  {
+   "name": "영남대",
+   "campus": null,
+   "date": "2026-12-28",
+   "time": "13:00",
+   "status": "scheduled",
+   "quorum": 1945,
+   "src": [
+    "namu",
+    "ytv1224spread",
+    "hankook1224postech",
+    "imaeil1224daegu",
+    "pn1224daegu",
+    "yna1224daegu",
+    "nocut1224daegu",
+    "yna1224daegu2",
+    "newspim1224daegu",
+    "news1_1224daegu",
+    "joongang1225tk",
+    "newdaily1225sched",
+    "donga1225tk",
+    "chosunbiz1225tk",
+    "dailyhk1225tk",
+    "seoul1225tk"
+   ],
+   "note": "소집 날짜는 연합뉴스TV(12/24 08:36)도 같은 날로 보도. 12/28 13:00 경산캠퍼스 운동장 개최는 한국일보(12/24 09:43)도 보도 — 시각·장소 언론 보도 1곳 12/28 13:00은 매일신문(12/24)도 보도(한국일보와 2곳) 12/28 13:00은 평화뉴스(12/24)도 보도(3곳). 장소는 한국일보 \"경산캠퍼스 운동장\", 평화뉴스 \"정문 천연잔디 축구장\". 정족수 1,945명(전체 학생의 10분의 1)·학생 1,000명 이상의 연서명으로 소집·안건(대법원장 탄핵소추안 가결에 따른 규탄의 건)은 평화뉴스 보도 1곳 노컷뉴스(12/24 17:19)도 12/28 13:00 교내 운동장 개최로 보도(4곳). 정족수는 전체 학부 재학생 19,446명의 10분의 1 이상 — 1,945명은 (예전 값) 평화뉴스 1곳 → 노컷뉴스와 2곳(확정) 연합뉴스 종합(12/24 21:34)도 12/28 개최로 보도 뉴스핌(12/24 21:57)도 12/28 개최로 보도 뉴스1 종합(12/24 21:49)도 12/28 13:00 개최로 보도. 장소는 \"교내 천연잔디 축구장\"(평화뉴스와 2곳). 학부 재학생 19,446명 중 1,945명 이상 참석 시 성립(3곳). 성립하면 2014년 이후 12년 만의 학생총회(뉴스1 1곳) 중앙일보(12/25 11:20)도 12/28 13:00 개최로 보도. 장소는 \"정문 운동장\"으로 적음(기존 표기와 함께 적음) 뉴데일리(12/25 12:27)도 12/28 개최로 보도 동아일보(12/25 15:06)도 12/28 13:00 경산캠퍼스 천연잔디축구장 개최로 보도(기존 값과 일치) 조선비즈(12/25)도 12/28 13:00 경산캠퍼스 소집으로 보도(기존 값과 일치) 데일리한국(12/25 10:37)도 12/28 개최로 보도(기존 값과 일치) 서울신문(12/25 16:24)도 12/28 13:00 경산캠퍼스 천연잔디축구장 개최로 보도(기존 값과 일치)"
+  },
+  {
+   "name": "한국외대",
+   "campus": "글로벌",
+   "date": "2026-12-28",
+   "time": "13:00",
+   "status": "scheduled",
+   "src": [
+    "yna1223gachon",
+    "namu",
+    "fn1224gyeonggi",
+    "khan1224gg",
+    "sedaily1224gg",
+    "hani1224gg",
+    "chosun1226online"
+   ],
+   "note": "소집 날짜는 파이낸셜뉴스(12/24 07:17)도 같은 날로 보도(2곳) 경향신문(12/24 08:39)도 12/28 소집으로 보도(3곳) 서울경제(12/24)도 12/28 소집으로 보도(4곳). 13시 용인캠퍼스 임시 학생총회, 안건은 규탄 결의와 후속 대응 위임(서울경제 1곳) — (예전 값) 시각 13:00은 2차 정리뿐 → 언론 보도 1곳 한겨레(12/24)도 12/28 학생총회로 보도 조선일보(12/26 00:39)도 12/28 학생총회 소집으로 보도(기존 값과 일치)."
+  },
+  {
+   "name": "건국대",
+   "campus": "글로컬",
+   "date": "2026-12-28",
+   "time": "14:00",
+   "status": "scheduled",
+   "src": [
+    "namu",
+    "ccn1224",
+    "yna1224chungju",
+    "chosun1224chungju",
+    "daejon1224chungju",
+    "newsis1224chungju",
+    "joongang1225kaist",
+    "cctimes1225chungju",
+    "kbs1224chungju"
+   ],
+   "note": "12/28 학생총회 예정, 정족수는 정회원의 10분의 1(충청뉴스 12/24 보도 1곳) — (예전 값) 2차 정리뿐 → 언론 보도 1곳. 시각 14:00은 여전히 2차 정리 값 연합뉴스(12/24 20:56)도 12/28로 보도(날짜 2곳). 시각 14:00은 연합뉴스 보도로 확인(1곳) — (예전 값) 2차 정리뿐. 장소는 교내 노천극장, 안건은 규탄 결의와 후속 대응 중앙운영위원회 위임(연합뉴스 1곳) 조선일보(12/24 21:27)도 12/28 14:00 교내 노천극장으로 보도 — 시각·장소 2곳(확정), 날짜 3곳. 정족수: (예전 값) 정회원의 10분의 1(충청뉴스) → 전체 재학생 7,667명의 10%인 767명(조선일보 보도 1곳) 대전일보(12/24 21:33)도 12/28 14:00 교내 노천극장으로 보도(시각·장소 3곳). 정족수는 재학생 10분의 1 이상으로 적음(수치 없음) 뉴시스(12/24 22:14)도 12/28 14:00 교내 노천극장, 정족수 전체 재학생의 10분의 1, 안건 2건으로 보도(시각·장소 4곳) 중앙일보(미주중앙일보 게재, 12/25 10:23)도 12/28 14:00 교내 노천극장, 재학생 10분의 1 이상 참석 시 개회로 보도(시각·장소 5곳) 충청타임즈(12/25)도 12/28 14:00 교내 노천극장, 재학생 10분의 1 이상 참석 시 개회, 안건 2건으로 보도(시각·장소 6곳) KBS(12/25 08:37)도 12/28 14:00 교내 노천극장, 767명 이상 참석 시 성립·참석 과반 의결로 보도 — 시각·장소 7곳, 정족수 767명 (예전 값) 조선일보 1곳 → 2곳.",
+   "quorum": 767
+  },
+  {
+   "name": "한림대",
+   "campus": null,
+   "date": "2026-12-28",
+   "time": "14:00",
+   "status": "scheduled",
+   "src": [
+    "namu",
+    "ytv1224gangwon",
+    "khan1223gangwon",
+    "ytv1224spread",
+    "g1_1225gangwon"
+   ],
+   "note": "총학생회가 중앙운영위원회 의결을 거쳐 12/28 14:00 학생총회를 열기로 함. 연합뉴스TV 보도 장소는 대학 본부 앞 잔디광장, 안건은 대법원장 탄핵소추안 가결 규탄과 후속 대응 논의 2건, 소집은 11개 단과대로 구성된 중앙운영위원회가 12/22 의결(경향신문). 12/28 14시 개최는 경향신문도 보도(연합뉴스TV와 2곳) 소집 날짜는 연합뉴스TV(12/24 08:36)도 같은 날로 보도 G1방송(12/25 22:39)도 학생총회 소집, 규탄 결의와 후속 대응 논의 계획으로 보도(기존 값과 일치, 날짜는 기사에 따로 없음)"
+  },
+  {
+   "name": "조선대",
+   "campus": null,
+   "date": "2026-12-28",
+   "time": "15:00",
+   "status": "scheduled",
+   "quorum": 1687,
+   "src": [
+    "kbc1223chosun",
+    "namu",
+    "hani1224jnu",
+    "ytv1224spread",
+    "bbs1224chosun",
+    "donga1224honam",
+    "hk1224honam",
+    "sedaily1224sum3",
+    "kbs1224jnu7pm",
+    "kbs1224jnu9pm2",
+    "joongang1225cont"
+   ],
+   "note": "조선대 1·8극장. 총학생회가 12/23 소집 공고. 전체 학생의 10%(1,687명) 이상 참석 시 성립. 안건: 규탄 결의, 후속 조치 위임(KBC광주방송) 12/28 15시 개최, 정족수 1,687명(전체 학생의 10%), 안건 2건(규탄 결의·후속 조치 위임)은 한겨레(12/24)도 보도(KBC광주방송과 2곳) 소집 날짜는 연합뉴스TV(12/24 08:36)도 같은 날로 보도 BBS불교방송(12/24)도 12/28 15시 교내 1·8극장, 안건 2건(규탄 결의·후속 조치 위임)으로 보도(3곳). 조선대 학생총회는 2024년 12월 이후 2년 만(BBS 1곳) 뉴스1(동아일보 게재, 12/24)도 12/28 15시 1·8극장·안건 2건·정족수 1,687명으로 보도(4곳) 한국일보(12/24)도 12/28 개최로 보도 서울경제(12/24 17:40)도 12/28 예정으로 보도 KBS(12/24 19:03)도 12/28 예정으로 보도 KBS(12/24 21:03)도 12/28 총회 예정으로 보도 중앙일보(12/25 17:10)도 12/28 15시 소집으로 보도."
+  },
+  {
+   "name": "동의대",
+   "campus": null,
+   "date": "2026-12-28",
+   "time": "17:00",
+   "status": "scheduled",
+   "quorum": 3382,
+   "src": [
+    "namu",
+    "busan1224spread",
+    "kookje1224busan8",
+    "yna1225busan",
+    "chosun1225busan",
+    "nocut1225busan",
+    "newdaily1225sched",
+    "ekn1225busan"
+   ],
+   "note": "12/28 학생총회 소집을 부산일보(12/24 17:49)가 보도 — (예전 값) 2차 정리뿐 → 언론 보도 1곳. 시각·정족수는 여전히 2차 정리 값 국제신문(12/24 19:55)이 12/28 17시 교내 지천관 앞, 정족수 3,382명(전체 재학생의 4분의 1)으로 보도 — (예전 값) 정족수 2,577명(2차 정리) → 3,382명(언론 보도 1곳). 날짜는 부산일보와 2곳, 시각·장소는 국제신문 1곳 연합뉴스(12/25 07:20)도 12/28 17시 교내 지천관 앞으로 보도 — (예전 값) 시각·장소는 국제신문 1곳 → 2곳. 정족수는 이 기사에 없음 조선일보(12/25 11:19)도 12/28 17시 교내 지천관 앞, 정족수 3,382명(전체 재학생의 4분의 1)으로 보도 — 정족수 (예전 값) 국제신문 1곳 → 2곳(확정), 시각·장소 3곳 부산노컷뉴스(12/25)도 12/28 17시 교내 지천관 앞으로 보도(시각·장소 4곳). 정족수는 이 기사에 없음 뉴데일리(12/25 12:27)도 12/28 17시 교내 지천관 앞으로 보도(시각·장소 5곳) 에너지경제(12/25 16:20)도 12/28 17시 지천관 앞으로 보도(시각·장소 6곳)"
+  },
+  {
+   "name": "한성대",
+   "campus": null,
+   "date": "2026-12-28",
+   "time": "17:00",
+   "status": "scheduled",
+   "quorum": 669,
+   "src": [
+    "namu"
+   ]
+  },
+  {
+   "name": "강원대",
+   "campus": "춘천",
+   "date": "2026-12-28",
+   "time": "18:00",
+   "status": "scheduled",
+   "quorum": 1432,
+   "src": [
+    "namu",
+    "ytv1224gangwon",
+    "khan1223gangwon",
+    "ytv1224spread",
+    "gwnews1224gangwon",
+    "sedaily1224sum3",
+    "g1_1225gangwon"
+   ],
+   "note": "춘천캠퍼스 비상대책위원회가 12/28 18:00 대운동장에서 긴급 학생총회 개최를 공고. 소집 연서명에 735명 참여(소집 요건 500명). 연합뉴스TV 보도 12/28 18:00 대운동장 개최 공고(12/23)는 경향신문도 보도(연합뉴스TV와 2곳) 소집 날짜는 연합뉴스TV(12/24 08:36)도 같은 날로 보도 강원신문(12/24)도 12/28 18:00 대운동장 긴급 학생총회로 보도(3곳). 안건 2건: 국회의 대법원장 탄핵소추안 가결 규탄 결의, 결의 결과에 따른 후속 행동을 비상대책위원회에 위임(강원신문 보도 1곳) 서울경제(12/24 17:40)도 12/28 예정으로 보도 G1방송(12/25 22:39)도 춘천캠퍼스 12/28 학생총회로 보도. 새로 나온 내용(G1방송 1곳, 짧은 단신): 강릉·원주·삼척·도계캠퍼스에서도 같은 날(12/28) 학생총회를 열기로 함 — 시각·장소·주최·정족수는 기사에 없고, 12/23 보도(경향신문 등)는 이 캠퍼스들이 운영 규칙에 소집 규정이 없어 공식 개최가 어렵다고 적었음. 다른 매체에서 확인하지 못해 캠퍼스별 항목은 따로 만들지 않음"
+  },
+  {
+   "name": "국립부경대",
+   "campus": null,
+   "date": "2026-12-28",
+   "time": "18:00",
+   "status": "scheduled",
+   "quorum": 1432,
+   "src": [
+    "namu",
+    "yna1224donga",
+    "newsis1224donga",
+    "joongang1224spread",
+    "pressian1223busan",
+    "busan1224spread",
+    "khan1224spread20",
+    "yna1225busan",
+    "chosun1225busan",
+    "nocut1225busan",
+    "newdaily1225sched",
+    "ekn1225busan"
+   ],
+   "note": "12/28 규탄 결의를 위한 학생총회 소집은 연합뉴스(12/24 09:21)도 보도 — (예전 값) 2차 정리뿐 → 언론 보도 1곳. 시각·정족수는 여전히 2차 정리 값 뉴시스(12/24)가 12/28 18시 대연캠퍼스 잔디광장으로 보도 — (예전 값) 시각은 2차 정리뿐 → 언론 보도 1곳, 날짜는 연합뉴스와 2곳. 정족수는 여전히 2차 정리 값 중앙일보(12/24 12:17)도 12/28 소집 예정으로 보도(날짜 3곳) 프레시안(12/23)이 정족수 1,432명(전체 재학생 14,311명 기준)으로 보도 — (예전 값) 정족수는 2차 정리뿐 → 언론 보도 1곳. 12/28 18시 대연캠퍼스 잔디광장은 프레시안도 보도(시각·장소 2곳). 소집 연서명은 12/22 19시 기준 1,495명으로 발의 요건 1,432명을 넘김, 안건 2건(규탄 결의·후속 대응 중앙운영위원회 위임)(프레시안 1곳) 부산일보(12/24 17:49)도 12/28 소집으로 보도 경향신문(12/24 18:31)도 12/28~29 사이 개최 예정 대학으로 보도 연합뉴스(12/25 07:20)도 총학생회가 12/28 18시 대연캠퍼스 잔디광장 임시 학생총회 소집을 공고했다고 보도(시각·장소 3곳). 소집 연서명이 12/22 발의 요건 1,432명을 넘었다는 것도 보도(프레시안과 2곳) 조선일보(12/25 11:19)도 12/28 18시 대연캠퍼스 잔디광장으로 보도(기존 값과 일치) 부산노컷뉴스(12/25)도 12/28 18시 대연캠퍼스 잔디광장, 소집 연서명이 12/22 발의 요건 1,432명을 넘어 임시 학생총회 소집 공고로 보도(기존 값과 일치) 뉴데일리(12/25 12:27)도 12/28 개최로 보도 에너지경제(12/25 16:20)도 12/28 18시 대연캠퍼스 잔디광장으로 보도(기존 값과 일치)"
+  },
+  {
+   "name": "국립금오공대",
+   "campus": null,
+   "date": "2026-12-28",
+   "time": "18:00",
+   "status": "scheduled",
+   "quorum": 437,
+   "src": [
+    "namu",
+    "news1_1224daegu",
+    "donga1225tk",
+    "chosunbiz1225tk",
+    "seoul1225tk"
+   ],
+   "note": "(예전 값: 12/28 18:00·정족수 437명, 2차 정리뿐) → 뉴스1 종합(12/24 21:49)이 12/28 18:00 야외공연장 개최로 보도(언론 보도 1곳). 안건: 대법원장 탄핵소추안 가결 규탄 결의안, 후속 대응의 제43·44대 중앙운영위원회 위임. 재학생 4,361명 중 437명 이상 참석 시 성립, 참석자 과반 찬성으로 의결. 총학생회 공지 원문은 확인하지 못함 동아일보(12/25 15:06)도 12/28 18:00 개최로 보도 — (예전 값) 일시 뉴스1 1곳 → 2곳(확정). 장소·정족수는 이 기사에 없음 조선비즈(12/25)도 12/28 18:00 소집으로 보도 — (예전 값) 일시 2곳 → 3곳. 장소·정족수는 이 기사에 없음 서울신문(12/25 16:24)도 12/28 18:00 개최로 보도 — (예전 값) 일시 3곳 → 4곳. 장소·정족수는 이 기사에 없음"
+  },
+  {
+   "name": "동명대",
+   "campus": null,
+   "date": "2026-12-28",
+   "time": "18:00",
+   "status": "scheduled",
+   "src": [
+    "namu",
+    "busan1224spread",
+    "kookje1224busan8",
+    "yna1225busan",
+    "chosun1225busan",
+    "nocut1225busan",
+    "newdaily1225sched",
+    "ekn1225busan"
+   ],
+   "note": "12/28 학생총회 소집을 부산일보(12/24 17:49)가 보도 — (예전 값) 2차 정리뿐 → 언론 보도 1곳. 시각·정족수는 여전히 2차 정리 값 국제신문(12/24 19:55)이 12/28 18시 동명스타디움으로 보도 — (예전 값) 시각은 2차 정리뿐 → 언론 보도 1곳. 날짜는 부산일보와 2곳. 정족수는 확인하지 못함 연합뉴스(12/25 07:20)도 12/28 18시 교내 스타디움으로 보도 — (예전 값) 시각·장소는 국제신문 1곳 → 2곳. 정족수는 여전히 확인하지 못함 조선일보(12/25 11:19)도 12/28 18시 동명스타디움으로 보도(시각·장소 3곳). 정족수는 여전히 확인하지 못함 부산노컷뉴스(12/25)도 12/28 18시 교내 스타디움으로 보도(시각·장소 4곳). 정족수는 여전히 확인하지 못함 뉴데일리(12/25 12:27)도 12/28 18시 동명스타디움 앞으로 보도(시각·장소 5곳). 정족수는 여전히 확인하지 못함 에너지경제(12/25 16:20)도 12/28 18시 동명스타디움으로 보도(시각·장소 6곳). 정족수는 여전히 확인하지 못함"
+  },
+  {
+   "name": "전북대",
+   "campus": null,
+   "date": "2026-12-28",
+   "time": "18:00",
+   "status": "scheduled",
+   "quorum": 1000,
+   "src": [
+    "namu",
+    "siguk",
+    "straight1224",
+    "khan1224sum",
+    "ytv1224spread",
+    "sedaily1224sum3",
+    "jlmaeil1225jbnu",
+    "joongang1225cont"
+   ],
+   "note": "12/28 예정은 경향신문 종합(12/24 08:15)도 보도(스트레이트뉴스와 2곳). 시각·정족수는 2차 정리 값 소집 날짜는 연합뉴스TV(12/24 08:36)도 같은 날로 보도 서울경제(12/24 17:40)도 12/28 예정으로 보도 전라매일(12/25)은 총학생회가 12/28 18:00 교내 역사의광장에서 전체 학생총회를 열어 규탄 여부와 후속 대응 방안을 논의한다고 보도 — (예전 값) 시각 18:00은 2차 정리뿐 → 언론 보도 1곳, 장소(역사의광장)는 새로 확인(전라매일 1곳). 날짜 12/28은 5곳. 정족수 1,000명은 여전히 2차 정리 값 중앙일보(12/25 17:10)도 12/28 18시 소집으로 보도 — (예전 값) 시각 18:00은 전라매일 1곳 → 2곳(확정). 정족수 1,000명은 여전히 2차 정리 값."
+  },
+  {
+   "name": "경북대",
+   "campus": null,
+   "date": "2026-12-28",
+   "time": "18:30",
+   "status": "scheduled",
+   "quorum": 2000,
+   "src": [
+    "namu",
+    "siguk",
+    "straight1224",
+    "khan1224sum",
+    "ytv1224spread",
+    "hankook1224postech",
+    "asiae1224sum",
+    "imaeil1224daegu",
+    "pn1224daegu",
+    "yna1224daegu",
+    "sedaily1224sum3",
+    "nocut1224daegu",
+    "yna1224daegu2",
+    "newspim1224daegu",
+    "news1_1224daegu",
+    "joongang1225tk",
+    "newdaily1225sched",
+    "donga1225tk",
+    "chosunbiz1225tk",
+    "dailyhk1225tk",
+    "seoul1225tk",
+    "imaeil1225knu",
+    "news1_1225knu",
+    "chosun1226online"
+   ],
+   "note": "12/28 예정은 경향신문 종합(12/24 08:15)도 보도(스트레이트뉴스와 2곳). 시각·정족수는 2차 정리 값 소집 날짜는 연합뉴스TV(12/24 08:36)도 같은 날로 보도. 12/28 18:30 대구캠퍼스 대운동장 개최를 한국일보(12/24 09:43)가 보도 — (예전 값) 시각은 2차 정리 값 → 언론 보도 1곳. 12/28 예정은 아시아경제(12/24)도 보도 12/28 18:30은 매일신문(12/24)도 보도(한국일보와 2곳) 12/28 18:30 대구캠퍼스 대운동장은 평화뉴스(12/24)도 보도(3곳). 개의 정족수 2,000명: (예전 값) 2차 정리 값 → 평화뉴스 보도 1곳(재학생·휴학생·수료생 포함). 안건 2건(대법원장 탄핵소추안 가결 규탄 결의의 건, 학생사회의 자주적 의사표명에 대한 왜곡과 정치적 도구화 규탄 결의의 건), 온라인 생중계, 재적 과반 찬성으로 통과 — 평화뉴스 보도 1곳 서울경제(12/24 17:40)도 12/28 예정으로 보도 노컷뉴스(12/24 17:19)도 12/28 18:30 대구캠퍼스 대운동장으로 보도(4곳). 개의 정족수 2,000명(학부 재학생 2천 명 이상 참석)은 (예전 값) 평화뉴스 1곳 → 노컷뉴스와 2곳(확정). 참석 대상 범위는 평화뉴스 \"재학생·휴학생·수료생 포함\", 노컷뉴스 \"학부 재학생\"으로 다르게 적음 연합뉴스 종합(12/24 21:34)도 12/28 개최로 보도 뉴스핌(12/24 21:57)도 12/28 개최로 보도 뉴스1 종합(12/24 21:49)도 12/28 18:30 교내 대운동장, 개회 정족수 2,000명으로 보도. 성립하면 2014년 이후 12년 만의 학생총회(뉴스1 1곳) 중앙일보(12/25 11:20)도 12/28 18:30 대운동장, 학부 과정 재적인원 2,000명 이상 출석 시 개의로 보도(기존 값과 일치). 새로 확인(중앙일보 1곳): 총학생회가 12/28~29 주차 요금을 1일 2,000원으로 할인하고 총회 참석에 따른 생활관 벌점을 면제한다고 밝힘 뉴데일리(12/25 12:27)도 12/28 개최로 보도 동아일보(12/25 15:06)도 12/28 18:30 개최로 보도(기존 값과 일치) 조선비즈(12/25)도 12/28 18:30 소집으로 보도(기존 값과 일치) 데일리한국(12/25 10:37)도 12/28 개최로 보도(기존 값과 일치) 서울신문(12/25 16:24)도 12/28 18:30 개최로 보도(기존 값과 일치) 매일신문(12/25 20:17, 1곳): 총학생회가 연 학생총회 홈페이지 기준 12/25 20:10 사전 신청 2,434명 — 개의 정족수 2,000명의 121.7%, 재적생 29,025명의 8.4%, 20개 단과대학·학부 모두에서 신청. 사전 신청일 뿐이고 실제 개의는 당일 현장 참석 인원으로 정해짐. 일시·장소·안건 2건은 기존 값과 일치. 총학생회 홈페이지 원문은 확인하지 못함. 뉴스1(12/25 21:42, 1곳): 총학생회 학생총회 홈페이지 기준 12/25 21:29 사전 신청 2,508명 — (예전 값) 12/25 20:10 기준 2,434명(매일신문) → 2,508명, 개회 정족수 2,000명보다 508명(25.4%) 많음. 현장 입장은 17:30부터(뉴스1 1곳). 12/28 18:30 교내 대운동장, 안건 2건, 2014년 이후 12년 만은 기존 값과 일치. 의결 요건은 뉴스1 \"전자투표로 참석 인원 과반수 찬성\", 평화뉴스 \"재적 과반 찬성\"으로 다르게 적어 둘 다 적어 둠. 사전 신청일 뿐이고 실제 개의는 당일 현장 참석 인원으로 정해짐. 총학생회 홈페이지 원문은 확인하지 못함. 조선일보(12/26 00:39)도 12/28 학생총회 소집으로 보도(기존 값과 일치)."
+  },
+  {
+   "name": "상명대",
+   "campus": "서울",
+   "date": "2026-12-28",
+   "time": "18:30",
+   "status": "scheduled",
+   "src": [
+    "namu"
+   ]
+  },
+  {
+   "name": "상명대",
+   "campus": "천안",
+   "date": "2026-12-28",
+   "time": "18:30",
+   "status": "scheduled",
+   "src": [
+    "namu",
+    "ccn1224"
+   ],
+   "quorum": 1709,
+   "note": "12/28 학생총회 예정, 정족수 1,709명(충청뉴스 12/24 보도 1곳) — (예전 값) 2차 정리뿐 → 언론 보도 1곳. 시각 18:30은 여전히 2차 정리 값"
+  },
+  {
+   "name": "인천대",
+   "campus": null,
+   "date": "2026-12-28",
+   "time": "18:30",
+   "status": "scheduled",
+   "src": [
+    "incheontoday1222",
+    "namu",
+    "joongang1224sum",
+    "yna1224sum",
+    "btv1224incheon",
+    "incheontoday1224",
+    "sedaily1224sum3",
+    "khan1225agenda",
+    "joongang1225cont",
+    "channela1225incheon"
+   ],
+   "note": "학생총회 소집 연서명이 12/22 시작, 같은 날 16시경 소집 요건 500명 달성(총학생회 관계자, 인천투데이 보도 1곳). 제안된 안건 2건 중 하나가 탄핵소추 반대 결의안. 12/28 18:30 일정은 2차 정리 기준, 언론 보도로는 확인하지 못함 12/28 학생총회 예정은 중앙일보·연합뉴스 종합(12/24)도 보도 — (예전 값) 언론 보도로 확인하지 못함 → 날짜는 언론 보도 2곳. 시각은 여전히 2차 정리 값 B tv 뉴스(12/24)가 12/28 18:30 교내 대강당에서 전체학생총회 개최로 보도 — (예전 값) 시각은 2차 정리 값·장소 미확인 → 시각·장소 언론 보도 1곳. 상정 예정 안건 2건: 탄핵소추 규탄 결의안, 교수 임용 과정 관련 결의안(B tv 뉴스 1곳) 인천투데이(12/24)도 총학생회가 12/28 18:30 교내 23호관 대강당에서 전체학생총회를 연다고 보도 — (예전 값) 시각·장소·안건 2건은 B tv 뉴스 1곳 → 2곳(확정). 새로 확인(인천투데이 1곳): 12/22 재학생 제안으로 시작한 소집 요구 연서명에 1,021명 참여(소집 요건 500명). 학생회칙상 전체 회원 중 1,000명 이상이 출석해야 개최되고 출석 회원 과반수 찬성으로 의결 서울경제(12/24 17:40)도 12/28 예정으로 보도 경향신문(12/25 06:00)도 인천대 총학생회를 인용해 12/28 전체학생총회에서 탄핵소추 규탄 결의 안건과 교수 임용 과정 관련 규탄 결의 안건을 다룬다고 보도(안건 2건 3곳). 임용 안건이 가결되면 대학 본부 공식 사과 등 5대 요구안도 논의 예정(경향신문 1곳) 중앙일보(12/25 17:10)도 12/28 총회와 교수 임용 과정 관련 안건 상정을 보도. 채널A(12/25 19:15)도 총학생회의 12/28 전체학생총회 소집 공고와 교수 임용 과정 관련 규탄 안건 상정을 보도. 1,000명 이상 출석해야 개회: (예전 값) 인천투데이 1곳 → 채널A와 2곳(확정). 다른 값: 채널A는 임용 관련 안건을 \"세번째 안건\"으로 적음 — 기존 값(안건 2건, B tv·인천투데이·경향신문)과 맞지 않으나 총학생회 공고 원문을 확인하지 못해 안건 수는 그대로 둠",
+   "quorum": 1000
+  },
+  {
+   "name": "부산가톨릭대",
+   "campus": null,
+   "date": "2026-12-28",
+   "time": "19:00",
+   "status": "scheduled",
+   "src": [
+    "namu",
+    "busan1224spread",
+    "kookje1224busan8",
+    "chosun1225busan",
+    "newdaily1225sched",
+    "ekn1225busan"
+   ],
+   "note": "12/28 학생총회 소집을 부산일보(12/24 17:49)가 보도 — (예전 값) 2차 정리뿐 → 언론 보도 1곳. 시각·정족수는 여전히 2차 정리 값 국제신문(12/24 19:55)이 12/28 19시 교내 학생회관 4층 대강당으로 보도 — (예전 값) 시각은 2차 정리뿐 → 언론 보도 1곳. 날짜는 부산일보와 2곳. 정족수는 확인하지 못함 조선일보(12/25 11:19)도 12/28 19시 교내 학생회관 4층 대강당으로 보도 — 시각·장소 (예전 값) 국제신문 1곳 → 2곳(확정). 정족수는 여전히 확인하지 못함 뉴데일리(12/25 12:27)도 12/28 개최로 보도 에너지경제(12/25 16:20)도 12/28 19시 학생회관 4층 대강당으로 보도(시각·장소 3곳). 정족수는 여전히 확인하지 못함"
+  },
+  {
+   "name": "충북대",
+   "campus": null,
+   "date": "2026-12-29",
+   "time": "16:00",
+   "status": "scheduled",
+   "src": [
+    "cctimes1223",
+    "chosun1223cbnu",
+    "namu",
+    "straight1224",
+    "ytv1224spread",
+    "daejonilbo1224",
+    "ccn1224",
+    "joongang1224spread",
+    "ytv1224sum20",
+    "yna1224chungju",
+    "chosun1224chungju",
+    "daejon1224chungju",
+    "newsis1224chungju",
+    "daejon1225kaist",
+    "joongang1225kaist",
+    "cctimes1225chungju"
+   ],
+   "quorum": 1780,
+   "note": "대운동장. 재학생의 7분의 1(1,780명) 이상 출석 시 개회. 안건: 규탄 결의, 후속 대응 중앙운영위 위임(충청타임즈·조선일보, 2곳). 총학생회가 12/22 단과대학 학생회장들과 회의에서 개최를 결정, 정족수에 이를 때까지 현장에서 기다릴 방침(조선일보) 소집 날짜는 연합뉴스TV(12/24 08:36)도 같은 날로 보도 대전일보(12/24)도 12/29 16:00 대운동장, 안건 2건으로 보도(3곳). 다른 값: 대전일보는 개회 정족수를 1,779명으로 적음 — 1,780명(충청타임즈·조선일보)은 그대로 둠 충청뉴스(12/24)도 12/29 개최, 안건 2건으로 보도. 정족수는 1,779명으로 적음(대전일보와 2곳) — 1,780명(충청타임즈·조선일보 2곳)은 그대로 두고 함께 적음 중앙일보(12/24 12:17)도 12/29 소집으로 보도. 다른 값: 중앙일보는 개의 정족수를 1,890명으로 적음(1곳) — 1,780명(충청타임즈·조선일보)·1,779명(대전일보·충청뉴스)과 달라 고치지 않고 함께 적음 연합뉴스TV(12/24 11:45)도 12/29 소집으로 보도 연합뉴스(12/24 20:56)도 12/29 16:00 대운동장으로 보도 조선일보(12/24 21:27)도 12/29 16:00 대운동장으로 보도(기존 값과 일치) 대전일보(12/24 21:33)도 12/29 16:00 대운동장으로 보도 뉴시스(12/24 22:14)도 12/29 16:00 대운동장으로 보도 대전일보(12/25)도 12/29 16:00 대운동장으로 보도, 정족수는 1,779명으로 적음(기존 다른 값과 같음) 중앙일보(미주중앙일보 게재, 12/25 10:23)도 12/29 개최로 보도(기존 값과 일치) 충청타임즈(12/25)도 12/29 16:00 대운동장 소집으로 보도(기존 값과 일치)"
+  },
+  {
+   "name": "가천대",
+   "campus": "글로벌·메디컬",
+   "date": "2026-12-29",
+   "time": "17:00",
+   "status": "scheduled",
+   "quorum": 2225,
+   "src": [
+    "yna1223gachon",
+    "namu",
+    "fn1224gyeonggi",
+    "khan1224gg",
+    "sedaily1224gg",
+    "hani1224gg",
+    "ytv1224sum20"
+   ],
+   "note": "소집 날짜는 파이낸셜뉴스(12/24 07:17)도 같은 날로 보도(2곳) 경향신문(12/24 08:39)도 12/29 소집으로 보도 서울경제(12/24)도 12/29 소집으로 보도. 17시 성남 글로벌캠퍼스에서 두 캠퍼스 공동 학생총회(서울경제 1곳) — (예전 값) 시각 17:00은 2차 정리뿐 → 언론 보도 1곳 한겨레(12/24)도 12/29 소집으로 보도 연합뉴스TV(12/24 11:45)도 12/29 소집으로 보도"
+  },
+  {
+   "name": "신한대",
+   "campus": "의정부·동두천",
+   "date": "2026-12-29",
+   "time": "17:00",
+   "status": "scheduled",
+   "src": [
+    "namu",
+    "hani1225gyeonggibuk",
+    "k1ilbo1225gyeonggibuk"
+   ],
+   "quorum": 800,
+   "note": "(예전 값) 2차 정리 값뿐 → 한겨레(12/25)가 총학생회의 12/23 긴급 총회 공고를 보도: 12/29 17:00 의정부캠퍼스 체육관, 800명 이상 출석 시 개회(언론 보도 1곳). 12/12 총학생회·단과대 학생회·동아리연합회가 탄핵소추권의 신중한 행사를 촉구하는 공동 성명. 공고 원문은 확인하지 못함 경원일보(12/25)도 총학생회의 12/23 긴급 학생총회 소집 공고, 12/29 17:00 의정부캠퍼스 체육관, 800명 이상 출석 시 개회로 보도 — (예전 값) 언론 보도 1곳 → 2곳. 한겨레 보도와 내용이 같아 따로 취재한 확인인지는 알 수 없음. 공고 원문은 여전히 확인하지 못함."
+  },
+  {
+   "name": "국립한밭대",
+   "campus": null,
+   "date": "2026-12-29",
+   "time": "18:00",
+   "status": "scheduled",
+   "src": [
+    "cctimes1223",
+    "namu",
+    "siguk",
+    "daejonilbo1224",
+    "ccn1224",
+    "joongang1224spread",
+    "tjb1224",
+    "daejon1225kaist",
+    "khan1225daejeon",
+    "newdaily1225sched",
+    "newsis1225daejeon10"
+   ],
+   "note": "12/29 학생총회 개최 추진, 개회 정족수는 전체 재학생의 10분의 1인 794명(대전일보 12/24 보도 1곳). 시각 18:00은 2차 정리 값 충청뉴스(12/24)도 12/29 개최, 정족수 794명으로 보도(대전일보와 2곳). 연서명 모집 하루 만에 정회원 300명 이상 확보, 긴급 사안의 공고 기간을 10일 전에서 3일 전으로 줄이는 학생회칙 개정 절차를 밟음(충청뉴스 1곳) 중앙일보(12/24 12:17)도 12/29 총회 소집 추진으로 보도(3곳) TJB(12/24): 총학생회가 전체학생대표자회의 등을 거쳐 12/29 18:00 혜움광장에서 학생총회를 열기로 함. (예전 값) 시각 18:00은 2차 정리 값·장소 미확인 → 시각·장소 언론 보도 1곳(TJB) 대전일보(12/25)도 12/29 총회 추진, 개회 정족수 794명으로 보도(기존 값과 일치) 경향신문(12/25 09:58)도 12/29 18:00 도서관 앞 혜움광장, 정족수 794명으로 보도 — (예전 값) 시각·장소 TJB 1곳 → 2곳 뉴데일리(12/25 12:27)도 12/29 개최로 보도 뉴시스(12/25 17:53)도 12/29 개최로 보도.",
+   "quorum": 794
+  },
+  {
+   "name": "국민대",
+   "campus": null,
+   "date": "2026-12-29",
+   "time": "18:00",
+   "status": "scheduled",
+   "src": [
+    "namu",
+    "asiatoday1224long",
+    "ytv1224sum20",
+    "ytv1224sum1930"
+   ],
+   "note": "아시아투데이(12/24, 1곳)는 총회 소집을 추진 중으로 보도. 날짜·시각은 2차 정리 값이며 언론 보도로 확인하지 못함 연합뉴스TV(12/24 11:45)는 12/29 총회를 소집하는 대학으로 국민대를 꼽음 — (예전 값) 날짜는 2차 정리뿐 → 언론 보도 1곳. 시각은 2차 정리 값 그대로"
+  },
+  {
+   "name": "명지대",
+   "campus": "인문",
+   "date": "2026-12-29",
+   "time": "18:00",
+   "status": "scheduled",
+   "src": [
+    "namu",
+    "yna1225myongji",
+    "ajunews1225myongji",
+    "newdaily1225sched",
+    "newsis1225myongji",
+    "sbs1225myongji",
+    "news1_1225myongji",
+    "edaily1225myongji"
+   ],
+   "note": "연합뉴스(12/25 09:44)가 12/29 18시 인문캠퍼스 운동장 개최로 보도 — (예전 값) 2차 정리뿐 → 언론 보도 1곳. 중앙운영위원회 위원 과반수의 소집 요구로 열림. 안건 2건(탄핵소추안 가결 규탄 결의, 후속 조치의 중앙운영위원회 위임). 정족수는 기사에 없음 아주경제(12/25 10:20)도 12/29 18시 교내 운동장, 중앙운영위원회 위원 과반수의 소집 요구, 같은 안건으로 보도 — (예전 값) 언론 보도 1곳 → 2곳. 정족수는 이 기사에도 없음 뉴데일리(12/25 12:27)도 12/29 캠퍼스 운동장 개최로 보도(날짜·장소 3곳). 시각·정족수는 이 기사에 없음 뉴시스(12/25 14:03)도 12/29 18시 교내 운동장 전체학생총회 개최 예정으로 보도(날짜·장소 4곳, 시각 3곳). 정족수는 이 기사에도 없음 SBS(12/25 13:23)도 12/29 18시 캠퍼스 운동장으로 같은 내용 보도 — 연합뉴스 기사를 받아 실은 것으로 보여 근거 수에 더하지 않음. 정족수는 여전히 확인하지 못함 뉴스1(12/25 15:32)도 12/29 인문캠퍼스 운동장 개최로 보도(날짜·장소 5곳, 시각은 이 기사에 없음). 개회 요건: (예전 값) 미확인 → 정회원 20분의 1 이상 출석으로 개회, 출석 정회원 과반수 찬성으로 의결(뉴스1 1곳). 정족수의 인원수는 기사에 없어 수치를 넣지 않음 이데일리(12/25 16:03)도 12/29 18시 교내 운동장, 중앙운영위원회 위원 과반수 요구로 개최한다고 보도(날짜·장소 6곳, 시각 4곳). 정족수의 인원수는 이 기사에도 없음"
+  },
+  {
+   "name": "명지대",
+   "campus": "자연",
+   "date": "2026-12-28",
+   "time": "13:00",
+   "status": "scheduled",
+   "src": [
+    "yna1225myongji",
+    "ajunews1225myongji",
+    "newdaily1225sched",
+    "newsis1225myongji",
+    "sbs1225myongji",
+    "news1_1225myongji",
+    "edaily1225myongji"
+   ],
+   "note": "자연캠퍼스 총학생회가 12/28 13시 학생총회 개최를 12/25 발표(연합뉴스 12/25 09:44 보도 1곳). 장소는 야외음악당에서 실내로 바꾸려고 물색 중이라 미정. 회칙상 전체 회원의 10분의 1인 517명 이상이 소집에 동의하면 열 수 있고, 12/24 18시 기준 846명이 동의·참석 의사를 밝혀 개최 확정(총학생회 발표). 안건 2건(탄핵소추안 가결 규탄 결의, 후속 조치의 중앙운영위원회 위임). 개회 정족수는 기사에 없음 아주경제(12/25 10:20)도 12/28 13시 개최, 소집 요건 517명(전체 회원의 10분의 1), 12/24 18시까지 846명 동의·참석 의사, 같은 안건으로 보도 — (예전 값) 언론 보도 1곳 → 2곳. 장소와 개회 정족수는 이 기사에도 없음 뉴데일리(12/25 12:27)도 12/28 13시 개최로 보도(시각 3곳). 장소와 개회 정족수는 이 기사에도 없음 뉴시스(12/25 14:03)도 12/28 13시 개최 예정, 설문에서 846명이 소집 동의·참석 의사를 밝혀 소집 요건 충족으로 보도(시각 4곳). 장소는 확정되면 정식 공고 예정(여전히 미정). 개회 정족수는 이 기사에도 없음 SBS(12/25 13:23)도 12/28 13시, 소집 요건 517명·846명 동의로 같은 내용 보도 — 연합뉴스 기사를 받아 실은 것으로 보여 근거 수(4곳)에 더하지 않음. 장소(실내 물색 중)와 개회 정족수는 여전히 미정·미확인 뉴스1(12/25 15:32)도 12/28 13시 개최 계획, 소집 요건 517명·12/24 18시 기준 846명 동의로 보도(시각 5곳). 개회 정족수: (예전 값) 미확인 → 1,034명(회칙상 회원 5분의 1 이상 출석, 뉴스1 1곳). 장소는 야외음악당 계획에 실내 물색 중으로 여전히 미정 이데일리(12/25 16:03)도 12/28 13시 개최 예정, 소집 요건 517명(전체 회원의 10분의 1)·12/24 18시 기준 846명 동의로 보도(시각 6곳). 개회 정족수 1,034명(전체 회원의 5분의 1 이상 참석): (예전 값) 뉴스1 1곳 → 이데일리와 2곳(확정). 장소는 야외음악당 계획에서 실내 물색 중으로 여전히 미정",
+   "quorum": 1034
+  },
+  {
+   "name": "충남대",
+   "campus": null,
+   "date": "2026-12-29",
+   "time": "18:00",
+   "status": "scheduled",
+   "src": [
+    "cctimes1223",
+    "namu",
+    "siguk",
+    "straight1224",
+    "ytv1224spread",
+    "daejonilbo1224",
+    "ccn1224",
+    "joongang1224spread",
+    "tjb1224",
+    "daejon1225kaist",
+    "seoul1225chung",
+    "khan1225daejeon",
+    "shinailbo1225cnu",
+    "donga1225kaist",
+    "newdaily1225sched",
+    "joongang1225cont",
+    "newsis1225daejeon10"
+   ],
+   "quorum": 1653,
+   "note": "재학생의 10분의 1(1,653명) 이상 출석 시 개회(충청타임즈) 소집 날짜는 연합뉴스TV(12/24 08:36)도 같은 날로 보도 12/29 18:00 유성캠퍼스 정심화홀 광장 개최 계획, 소집 연서명 1,890명(12/23 11시 기준, 소집 요건 1,000명), 개회 정족수 1,653명(재학생의 10분의 1) — 대전일보(12/24) 보도. (예전 값) 시각 18:00은 2차 정리뿐 → 언론 보도 1곳, 정족수는 충청타임즈와 2곳. 안건 2건(규탄 결의, 후속 대응 중앙운영위 위임) 충청뉴스(12/24)도 12/29 개최, 정족수 1,653명(3곳), 소집 연서명 1,890명(기준 1,000명, 대전일보와 2곳)으로 보도 중앙일보(12/24 12:17)도 12/29 소집, 개의 정족수 1,653명으로 보도(4곳) TJB(12/24)도 12/29 18:00 정심화 광장, 소집 연서 1,890명(기준 1,000명, 3곳), 개회 정족수 1,653명(5곳)으로 보도 — 시각·장소는 대전일보와 2곳 대전일보(12/25)도 12/29 18:00 유성캠퍼스 정심화홀 광장, 연서명 1,890명(기준 1,000명), 개회 정족수 1,653명으로 보도(기존 값과 일치). 정족수가 찰 때까지 기다린 뒤 별도 기자회견 없이 국회·사법부에 의견서를 전달할 방침 서울신문(12/25)도 12/29 18:00 정심화 광장, 최종 연서 1,890명으로 보도(기존 값과 일치). 연서 개시 12시간 만에 1,000명을 넘겼고, 비상대책위원회가 외부인과 정치인의 방문을 사양한다고 공지(서울신문 보도 1곳) 경향신문(12/25 09:58)도 12/29 18:00 정심화 광장, 개회 정족수 1,653명, 참석자 과반 찬성으로 의결로 보도(기존 값과 일치) 신아일보(12/25)도 12/29 18:00 정심화 광장, 개회 정족수 1,653명(재학생의 10분의 1), 안건 2건, 참석 재학생 과반 찬성으로 의결, 연서 1,890명(기준 1,000명), 정치인 방문 사양·외부인 출입 통제 계획으로 보도(기존 값과 일치, 정치인 방문 사양은 서울신문과 2곳). 캠퍼스 이름은 신아일보가 \"대덕캠퍼스\", 대전일보가 \"유성캠퍼스\"로 달리 적음(장소 정심화 광장은 같음). 연서는 12/22 23시~12/23 11시 온라인 진행, 12/24 확대운영위원회에서 총회 준비 안건 논의(신아일보 1곳). 동아일보(12/25)도 12/23 소집 공고, 12/29 18:00 정심화 광장으로 보도 뉴데일리(12/25 12:27)도 12/29 개최로 보도 중앙일보(12/25 17:10)도 12/29 소집으로 보도. 뉴시스(12/25 17:53)도 12/29 18:00 정심화 광장으로 보도(기존 값과 일치)."
+  },
+  {
+   "name": "한양대",
+   "campus": "ERICA",
+   "date": "2026-12-29",
+   "time": "18:00",
+   "status": "scheduled",
+   "quorum": 1486,
+   "src": [
+    "yna1223gachon",
+    "namu",
+    "fn1224gyeonggi",
+    "khan1224gg",
+    "sedaily1224gg",
+    "hani1224gg"
+   ],
+   "note": "소집 날짜는 파이낸셜뉴스(12/24 07:17)도 같은 날로 보도(2곳) 경향신문(12/24 08:39)도 12/29 소집으로 보도(3곳) 서울경제(12/24)도 12/29 소집으로 보도(4곳). 18시 안산캠퍼스 전체학생총회(서울경제 1곳) — (예전 값) 시각 18:00은 2차 정리뿐 → 언론 보도 1곳 한겨레(12/24)도 12/29 소집으로 보도"
+  },
+  {
+   "name": "가톨릭대",
+   "campus": null,
+   "date": "2026-12-29",
+   "time": "19:00",
+   "status": "scheduled",
+   "src": [
+    "namu"
+   ]
+  },
+  {
+   "name": "한국항공대",
+   "campus": null,
+   "date": "2026-12-29",
+   "time": "19:00",
+   "status": "scheduled",
+   "src": [
+    "namu",
+    "sedaily1224gg"
+   ],
+   "note": "12/29 19시 고양 캠퍼스에서 학생총회 예정, 안건은 규탄 결의안 채택과 향후 행동 방안 위임(서울경제(12/24) 보도 1곳) — (예전 값) 2차 정리뿐 → 언론 보도 1곳"
+  },
+  {
+   "name": "UNIST",
+   "campus": null,
+   "date": "2026-12-29",
+   "time": "20:00",
+   "status": "scheduled",
+   "src": [
+    "kbs1223ulsan",
+    "namu",
+    "ytv1224spread",
+    "joongang1224spread",
+    "donga1225tk"
+   ],
+   "note": "학부 총학생회가 비상학생총회 개최를 위한 연서명 시작(KBS 12/23 보도). 12/29 20:00 일정은 2차 정리 기준, 언론 보도로는 확인하지 못함 소집 날짜는 연합뉴스TV(12/24 08:36)도 같은 날로 보도 중앙일보(12/24 12:17)가 12/29 20시 스포츠센터 실내체육관 개최, 개의 정족수 306명으로 보도 — (예전 값) 시각은 2차 정리뿐, 정족수 없음 → 언론 보도 1곳 동아일보(12/25 15:06)도 12/29 20시 스포츠센터 실내체육관 개최로 보도 — (예전 값) 시각·장소 중앙일보 1곳 → 2곳(확정). 정족수 306명은 여전히 중앙일보 1곳",
+   "quorum": 306
+  },
+  {
+   "name": "홍익대",
+   "campus": "서울·대학로",
+   "date": "2026-12-29",
+   "time": "20:00",
+   "status": "scheduled",
+   "src": [
+    "namu",
+    "asiatoday1224long",
+    "yna1225kaist",
+    "daejon1225kaist",
+    "hani1225chungcheong",
+    "newdaily1225sched"
+   ],
+   "note": "아시아투데이(12/24, 1곳)는 총회 소집을 추진 중으로 보도. 날짜·시각은 2차 정리 값이며 언론 보도로 확인하지 못함 다른 값: 연합뉴스(12/25)는 12/29 총회를 \"홍익대 세종캠퍼스\"로 보도(1곳) — 한겨레(12/24)는 서울캠퍼스로 적음. 같은 날 캠퍼스별로 따로 여는지는 확인하지 못해 항목을 나누지 않음 대전일보(12/25)도 12/29 총회를 \"홍익대 세종캠퍼스\"로 보도(연합뉴스와 2곳). 캠퍼스별로 따로 여는지는 여전히 확인하지 못함 한겨레(12/25 09:54)도 12/29 총회를 \"홍익대 세종캠퍼스\"로 보도(연합뉴스·대전일보와 3곳). 캠퍼스별로 따로 여는지는 여전히 확인하지 못함 뉴데일리(12/25 12:27)도 12/29 총회를 \"홍익대 세종캠퍼스\"로 보도(연합뉴스·대전일보·한겨레와 4곳). 캠퍼스별로 따로 여는지는 여전히 확인하지 못함"
+  },
+  {
+   "name": "인하대",
+   "campus": null,
+   "date": "2026-12-29",
+   "time": "21:00",
+   "status": "scheduled",
+   "src": [
+    "incheontoday1222",
+    "namu",
+    "btv1224incheon",
+    "incheontoday1224",
+    "khan1224spread20"
+   ],
+   "note": "인천투데이(12/22) 보도: 학생총회가 아니라 학생총투표 시행을 요구하는 연서명이 12/21 시작, 요건은 선거권자의 10분의 1인 1,607명, 12/22까지 1,838명 참여. 안건 3건(탄핵소추안 가결 규탄 결의, 한국대학 총학생회 공동포럼 가입, 후속 조치 위임). 회원 3분의 1 이상이 투표해야 개표. 12/29 21:00 일정은 2차 정리 기준, 언론 보도로는 확인하지 못함 B tv 뉴스(12/24)가 총학생회가 12/29 21:00 교내 통일광장에서 긴급학생총회를 열어 탄핵소추 규탄 결의안과 시국선언 채택안을 논의할 예정이라고 보도 — (예전 값) 일시는 2차 정리 값·장소 미확인 → 일시·장소 언론 보도 1곳. 인천투데이(12/22)는 학생총투표 요구 연서명·안건 3건으로 보도해 형식과 안건이 서로 다름 — 둘 다 적음 인천투데이(12/24)도 총학생회가 12/29 21:00 긴급학생총회를 열어 탄핵소추안 가결 규탄 결의안과 인하대 학생 명의의 규탄 시국선언 채택안을 논의할 예정이라고 보도 — (예전 값) 일시·형식·안건은 B tv 뉴스 1곳 → 2곳(확정). 장소(통일광장)는 여전히 B tv 뉴스 1곳. 새로 확인(인천투데이 1곳): 재학생·휴학생을 포함한 전체 회원 25,317명 중 10%인 2,532명이 출석해야 개최되고, 안건 의결은 정회원 16,061명의 20%인 3,213명 출석과 과반수 찬성이 필요. 12/22 인천투데이의 학생총투표 요구 연서명 보도는 예전 값으로 남김 경향신문(12/24 18:31)도 12/28~29 사이 개최 예정 대학으로 보도"
+  },
+  {
+   "name": "신라대",
+   "campus": null,
+   "date": "2026-12-30",
+   "time": "13:00",
+   "status": "scheduled",
+   "src": [
+    "namu",
+    "busan1224spread",
+    "kookje1224busan8",
+    "chosun1225busan",
+    "ekn1225busan"
+   ],
+   "note": "12/30 학생총회 소집을 부산일보(12/24 17:49)가 보도 — (예전 값) 2차 정리뿐 → 언론 보도 1곳. 시각은 여전히 2차 정리 값 국제신문(12/24 19:55)도 12/30 개최로 보도(날짜 2곳). 시각은 여전히 2차 정리 값 조선일보(12/25 11:19)가 12/30 13시 교내 대운동장으로 보도 — (예전 값) 시각은 2차 정리뿐, 장소 없음 → 언론 보도 1곳. 날짜는 3곳. 정족수는 확인하지 못함 에너지경제(12/25 16:20)도 12/30 13시 교내 대운동장으로 보도 — 시각·장소 (예전 값) 조선일보 1곳 → 2곳(확정). 날짜는 4곳. 정족수는 여전히 확인하지 못함"
+  },
+  {
+   "name": "수원대",
+   "campus": null,
+   "date": "2026-12-30",
+   "time": "15:00",
+   "status": "scheduled",
+   "src": [
+    "namu",
+    "newspim1224sched",
+    "hani1224pause"
+   ],
+   "note": "다른 값: 뉴스핌(12/24)은 케이유니랭크 집계를 인용해 12/29 소집으로 보도(1곳) — 표의 12/30 15:00은 2차 정리 값. 총학생회 공지를 확인하지 못해 날짜는 고치지 않고 함께 적음 한겨레(12/24 17:38)는 12/30 소집 예정으로 보도(1곳) — 표의 12/30과 같은 날짜. 12/29로 적은 뉴스핌과 다른 값은 그대로 함께 적음. 시각 15:00은 여전히 2차 정리 값."
+  },
+  {
+   "name": "국립한국교통대",
+   "campus": "충주·증평·의왕",
+   "date": "2026-12-27",
+   "time": "19:00",
+   "status": "scheduled",
+   "src": [
+    "namu",
+    "ccn1224",
+    "ytv1224sum1930",
+    "yna1224chungju",
+    "chosun1224chungju",
+    "daejon1224chungju",
+    "newsis1224chungju",
+    "joongang1225kaist",
+    "cctimes1225chungju",
+    "kbs1224chungju",
+    "chosunbiz1225tally"
+   ],
+   "note": "12/30 학생총회 예정, 개의 정족수 393명(충청뉴스(12/24) 보도 1곳) — (예전 값) 2차 정리뿐 → 언론 보도 1곳. 시각 18:00은 여전히 2차 정리 값 다른 값(2026-12-24 21:15 확인): 연합뉴스(12/24 20:56)는 총학생회가 12/27 19:00 의왕캠퍼스 운동장에서 학생총회를 연다고 보도(1곳) — 기존 값 12/30(충청뉴스·연합뉴스TV 2곳)과 달라 날짜를 고치지 않고 함께 적음. 연합뉴스는 소집 대상을 충주·증평·의왕캠퍼스 재학생 7,582명, 개회 정족수를 20분의 1(393명)로 적음(정족수 393명은 충청뉴스와 2곳). 안건: 규탄 결의, 후속 대응 중앙운영위원회 위임(연합뉴스 1곳) 조선일보(12/24 21:27)도 총학생회가 12/27 19:00 의왕캠퍼스 운동장에서 연다고 12/24 밝혔다고 보도 — 12/27은 연합뉴스와 2곳, 12/30도 2곳(충청뉴스·연합뉴스TV)이라 날짜는 여전히 고치지 않음(총학생회 공지 원문은 확인하지 못함). 소집 대상 7,582명·정족수 393명은 조선일보도 같은 값(정족수 3곳) 대전일보(12/24 21:33)도 12/27 19:00 의왕캠퍼스 운동장 소집으로 보도 — 12/27은 3곳(연합뉴스·조선일보·대전일보), 12/30은 2곳(충청뉴스·연합뉴스TV). 대전일보는 \"대학가에 따르면\"으로 적었고 총학생회 공지 원문은 여전히 확인하지 못해 날짜는 고치지 않음. 소집 대상 7,582명·정족수 393명은 같은 값(정족수 4곳) 뉴시스(12/24 22:14)도 12/27 19:00 의왕캠퍼스 운동장으로 보도 — 12/27은 4곳(연합뉴스·조선일보·대전일보·뉴시스), 12/30은 2곳(충청뉴스·연합뉴스TV). 뉴시스도 \"대학가에 따르면\"으로 적었고 총학생회 공지 원문은 여전히 확인하지 못해 날짜는 고치지 않음. 정족수는 전체 재학생의 20분의 1로 적음(수치 없음) 날짜 고침(2026-12-25T11:32:03+09:00): (예전 값) 12/30 18:00(날짜는 충청뉴스·연합뉴스TV 2곳, 시각은 2차 정리 값) → 12/27 19:00 의왕캠퍼스 운동장. 중앙일보(미주중앙일보 게재, 12/25 10:23)도 총학생회가 12/27 19:00 의왕캠퍼스 운동장에서 연다고 보도해 12/27은 5곳(연합뉴스·조선일보·대전일보·뉴시스·중앙일보), 모두 12/30 보도보다 나중에 나왔고 시각·장소까지 같음. 12/30으로 적은 보도 2곳은 그대로 남겨 둠. 총학생회 공지 원문은 여전히 직접 확인하지 못함. 소집 대상 7,582명·정족수 393명(20분의 1)은 같은 값(5곳) 충청타임즈(12/25)도 총학생회가 12/27 19:00 의왕캠퍼스 운동장에서 연다고 보도 — 12/27은 6곳. 소집 대상 7,582명·정족수 393명(20분의 1), 안건 2건은 같은 값 KBS(12/25 08:37)도 12/27 19:00 의왕캠퍼스, 393명 이상 참석 시 성립·참석 과반 의결로 보도 — 12/27은 7곳. 조선비즈(12/25 21:01)도 12/27 학생총회 예고로 보도.",
+   "quorum": 393
+  },
+  {
+   "name": "순천향대",
+   "campus": null,
+   "date": "2026-12-30",
+   "time": "20:00",
+   "status": "scheduled",
+   "src": [
+    "namu",
+    "ccn1224",
+    "ytv1224sum1930",
+    "yna1225kaist",
+    "daejon1225kaist",
+    "newdaily1225sched",
+    "newsis1225daejeon10"
+   ],
+   "note": "12/30 학생총회 예정(충청뉴스(12/24) 보도 1곳) — (예전 값) 2차 정리뿐 → 언론 보도 1곳. 시각 20:00은 여전히 2차 정리 값 연합뉴스(12/25)도 12/30 총회 예정으로 보도 — (예전 값) 언론 보도 1곳 → 2곳. 시각은 여전히 2차 정리 값 대전일보(12/25)도 12/30 총회 예정으로 보도(3곳) 뉴데일리(12/25 12:27)도 12/30 개최로 보도 뉴시스(12/25 17:53)도 12/30 총회 예정으로 보도. 시각은 여전히 2차 정리 값."
+  },
+  {
+   "name": "연세대",
+   "campus": "미래",
+   "status": "scheduled",
+   "note": "중앙운영위 명의 학생 총의 조사 결정 (예전 값: 총의 조사 결정) → 중앙운영위원회가 12/24 총학생회칙 제36조에 따른 비상 학생총회 개최를 의결(학생총회 공동대응협의체 발표, 연합뉴스 12/24 17:19 보도 1곳). 안건 3건: 대법원장 탄핵소추 규탄 결의, 행정안전부 장관의 미래캠퍼스 학생 대상 공식 사과 요구 결의, 후속 조치의 중앙운영위원회 위임. 소집 연서명은 정족수 800명을 넘김. 개최 일시·장소는 기사에 없어 일정 미정으로 둠 → (예전 값) 준비 중·일정 미정 → 12/28 16:00 미래캠퍼스 정의관 대강당에서 개최(조선일보 12/24 18:35 보도 1곳). 재학생·휴학생 1,000명 이상 출석해야 개회(조선일보 1곳). 비상 학생총회 의결·안건 3건·연서명 800명 초과는 조선일보도 같은 내용(2곳). 연서명은 12/22 시작(조선일보 1곳) 연합뉴스TV(12/24 17:49)도 비상 학생총회 의결·안건 3건·연서명 800명 초과를 같은 내용으로 보도 경향신문(12/25 06:00)도 12/28 비상학생총회 소집 공고, 탄핵 규탄 안건과 행정안전부 장관 공식 사과 요구 안건 상정 계획으로 보도 — (예전 값) 12/28 날짜는 조선일보 1곳 → 2곳(확정). 시각·장소는 조선일보 1곳 그대로 중앙일보(12/25 17:10)도 중앙운영위원회의 12/28 총회 소집 결정과 안건(탄핵 규탄 결의, 행정안전부 장관 공식 사과 요구)을 보도 — 날짜 12/28은 3곳. 시각·장소는 조선일보 1곳 그대로. 동아일보(12/25 20:16)도 12/28 총회에 탄핵소추 규탄 안건과 행정안전부 장관 공식 사과 요구 안건 상정으로 보도(기존 값과 일치). G1방송(12/25 22:39)도 학생총회 소집, 규탄 결의와 후속 대응 논의 계획으로 보도(기존 값과 일치, 날짜는 기사에 따로 없음) 조선일보(12/26 00:39)도 12/28 학생총회 소집으로 보도(기존 값과 일치). 시각·장소는 조선일보(12/24) 1곳 그대로.",
+   "src": [
+    "namu",
+    "yna1224mirae",
+    "chosun1224mirae",
+    "ytv1224mirae",
+    "khan1225agenda",
+    "joongang1225cont",
+    "donga1225holiday",
+    "g1_1225gangwon",
+    "chosun1226online"
+   ],
+   "date": "2026-12-28",
+   "time": "16:00",
+   "quorum": 1000
+  },
+  {
+   "name": "경상국립대",
+   "campus": null,
+   "status": "preparing",
+   "note": "소집 서명 요건 충족, 일정 미정 (예전 값) 일정 미정 → 서울신문(12/24, 1곳): 12/22 소집 요구 연서명에서 회칙상 필요한 1,168명 확보. 총학생회가 12/26 전체학생대표자회의 등 의결 절차를 거쳐 총회를 열 예정 — 총회 날짜는 아직 없음. 개의에는 4,675명 이상 참석 필요 중앙일보(12/24 12:17)도 소집 요구 유효 서명 확보, 개의에 4,675명 넘게 필요하다고 보도(서울신문과 2곳). 총회 날짜는 여전히 없음 서울경제(12/24)도 12/22 연서명 1,168명 확보, 12/26 전체학생대표자회의 등 의결 절차 예정, 개의에 4,675명 이상 필요로 보도(3곳). 총회 날짜는 여전히 없음 부산일보(12/25)도 12/22 연서명 1,168명 확보, 12/26 전체학생대표자회의 등 의결 절차 예정, 개의에 4,675명 이상 필요로 보도(4곳). 총회 날짜는 여전히 없음 뉴스1(12/25 15:19)도 12/22 연서명 1,168명 확보, 개회 정족수 4,675명으로 보도(5곳). 새로 확인(뉴스1 1곳): 총학생회가 12/30 개최를 추진 중이며 대의원총회·전체학생대표자회의 등의 의결을 거쳐 일정을 확정할 예정 — 잠정 일정이라 준비 중 그대로",
+   "src": [
+    "namu",
+    "seoul1224gn",
+    "joongang1224spread",
+    "sedaily1224gn",
+    "busan1225gn",
+    "news1_1225gn"
+   ]
+  },
+  {
+   "name": "계명대",
+   "campus": null,
+   "status": "scheduled",
+   "note": "소집 서명 요건 충족, 일정 미정. 총학생회가 12/24 19:00 성서캠퍼스 총학생회실에서 중앙운영위원회를 열어 학생총회 소집 여부를 논의할 예정(한국일보·경향신문 2곳). 소집은 회의 참석자 과반 찬성으로 가능하고, 총회는 재학생 약 2,000명 출석 시 성립(경향신문 12/24 10:27 보도 1곳) 12/24 19:00 중앙운영위원회 논의 예정은 매일신문(12/24)도 보도(3곳) 12/24 19:00 중앙운영위원회 논의 예정은 평화뉴스(12/24)도 보도(4곳). 소집 연서명 재학생 1,351명(12/23 기준, 평화뉴스 보도 1곳). 회의 결과는 아직 확인하지 못함 (예전 값: 준비 중·일정 미정) → 총학생회가 12/29 14:00 대구 달서구 캠퍼스 체육관에서 학생총회를 소집(연합뉴스 종합 12/24 21:34 보도 1곳). 개의 정족수는 전체 재학생의 10%인 2,032명 이상 — (예전 값) 약 2,000명(경향신문). 안건 2건: 국회의 대법원장 탄핵소추안 규탄의 건, 후속 행동 중앙운영위원회 위임의 건. 참석 인원 과반 찬성으로 통과되면 성명 발표 뒤 캠퍼스에서 대구 중구 2·28기념중앙공원까지 행진할 계획(연합뉴스는 구간을 18㎞로 적음, 1곳). 총학생회 공지 원문은 확인하지 못함 뉴스핌(12/24 21:57)도 12/29 14:00 대구 달서구 캠퍼스 체육관, 정족수 2,032명 이상, 안건 2건, 가결 시 성명 발표 뒤 2·28기념중앙공원까지 약 18㎞ 행진 방침을 같은 내용으로 보도 — (예전 값) 연합뉴스 1곳 → 2곳(확정) 뉴스1 종합(12/24 21:49)도 12/29 14:00 성서캠퍼스 체육관, 재학생 20,319명 중 2,032명 이상 참석 시 성립, 참석자 과반 찬성으로 의결로 보도(3곳). 행진 구간 거리는 매체마다 다름: 연합뉴스·뉴스핌 약 18㎞, 뉴스1 12㎞ — 둘 다 적음. 행진 출발은 당일 19:00(뉴스1 1곳) 매일신문(12/24 20:43)도 12/24 19:00 중앙운영위원회에서 12/29 14:00 교내 체육관 개최를 결정, 재학생 20,319명 기준 개회 정족수 2,032명으로 보도(4곳). 소집 연서명: (예전 값) 1,351명(12/23 기준, 평화뉴스) → 매일신문은 1,351명이 목표 인원이었고 최종 1,609명이 참여했다고 보도(1곳) 중앙일보(12/25 11:20)도 12/29 14:00 대구 달서구 캠퍼스 체육관, 2,032명 이상(전체 재학생의 10%), 안건 2건, 가결 시 2·28기념중앙공원까지 18㎞ 행진 계획으로 보도(기존 값과 일치) 뉴데일리(12/25 12:27)도 12/29 개최로 보도 동아일보(12/25 15:06)도 12/29 14:00 성서캠퍼스 체육관, 안건 2건, 2건 모두 가결 시 규탄 성명 발표와 2·28기념중앙공원까지 행진 계획으로 보도(기존 값과 일치) 조선비즈(12/25)도 12/29 14:00 소집, 안건 가결 시 2·28기념중앙공원까지 행진 계획으로 보도(기존 값과 일치) 데일리한국(12/25 10:37)도 12/29 소집, 안건 2건 가결 시 성명 발표 뒤 2·28기념중앙공원까지 18㎞ 행진 계획으로 보도(기존 값과 일치) 서울신문(12/25 16:24)도 12/29 14:00 성서캠퍼스 체육관, 안건 2건(규탄, 후속 대응 권한의 중앙운영위원회 위임), 모두 가결 시 규탄 성명 발표와 2·28기념중앙공원까지 행진 계획으로 보도(기존 값과 일치) 동아일보(12/25 20:16)도 12/29 14:00 학생총회, 가결 시 캠퍼스 정문에서 2·28기념중앙공원까지 행진 계획으로 보도(기존 값과 일치). 다른 값: 동아일보는 행진 거리를 약 11km로 적음 — 연합뉴스·데일리한국의 18㎞와 다름(둘 다 적음, 총학생회 공지 원문은 확인하지 못함).",
+   "src": [
+    "namu",
+    "hankook1224postech",
+    "khan1224keimyung",
+    "imaeil1224daegu",
+    "pn1224daegu",
+    "yna1224daegu2",
+    "newspim1224daegu",
+    "news1_1224daegu",
+    "imaeil1224daegu2",
+    "joongang1225tk",
+    "newdaily1225sched",
+    "donga1225tk",
+    "chosunbiz1225tk",
+    "dailyhk1225tk",
+    "seoul1225tk",
+    "donga1225holiday"
+   ],
+   "date": "2026-12-29",
+   "time": "14:00",
+   "quorum": 2032
+  },
+  {
+   "name": "국립창원대",
+   "campus": null,
+   "status": "scheduled",
+   "note": "12/30 소집 목표, 수요조사 참석 희망 940명 12/30 목표 추진은 연합뉴스TV(12/24 08:36)도 보도 (예전 값) 준비 중·12/30 소집 목표 → 서울신문(12/24): 총학생회가 12/30 18시 교내 대운동장에서 학생총회를 연다고 보도(시각·장소 1곳). 12/23까지의 사전 수요조사에서 소집 요건(재적 인원의 20분의 1) 이상이 참여 의사를 밝힘. 안건은 탄핵소추안 가결 규탄 결의와 후속 대응의 중앙운영위원회 위임 2건 중앙일보(12/24 12:17)도 12/30 18시 교내 대운동장, 사전 수요조사에서 재적 인원의 20분의 1 이상 참여 의사로 보도 — (예전 값) 시각·장소 서울신문 1곳 → 2곳(확정) 서울경제(12/24)도 12/30 18시 대운동장, 사전 수요조사에서 재적 인원의 20분의 1 이상 참여 의사로 보도(3곳) 경남신문(12/24 14:00)도 12/30 18시 대운동장, 사전 설문 참석 의사 940명으로 보도(4곳). 새로 확인(경남신문 1곳): 688명 이상이 참석하고 참석자 과반수가 찬성하면 결의안 가결 아시아경제(12/25 00:06)도 12/30 18시 학생총회, 안건 2건, 사전 수요조사에서 재적 인원의 20분의 1 이상 참여 의사로 보도(5곳). 개회 정족수 688명(재적 인원의 10분의 1) — (예전 값) 경남신문 1곳 → 아시아경제도 보도(2곳, 확정) 부산일보(12/25)도 12/30 18시 교내 대운동장, 안건 2건, 사전 수요조사에서 재적 인원의 20분의 1 이상 참여 의사로 보도(6곳). 새로 확인(부산일보 1곳): 재적 인원 9,603명. 다른 값 그대로: 부산일보는 개회 기준을 \"재적 인원의 10분의 1 이상\"으로만 적었고 9,603명의 10분의 1은 약 961명이라 기존 정족수 688명(경남신문·아시아경제)과 맞지 않음 — 총학생회 공지를 확인하지 못해 688명을 그대로 둠 동아일보(12/25 15:06)도 12/30 18시 대운동장 개최로 보도(7곳) 뉴스1(12/25 15:19)도 12/30 18시 교내 대운동장, 수요조사에서 재적 인원의 20분의 1 이상 참여 의사, 개회 정족수 688명(재적 인원의 10분의 1)으로 보도(기존 값과 일치) 중앙일보(12/25 17:10)도 12/30 소집으로 보도.",
+   "src": [
+    "namu",
+    "ytv1224spread",
+    "seoul1224gn",
+    "joongang1224spread",
+    "sedaily1224gn",
+    "knnews1224cwnu",
+    "asiae1225cwnu",
+    "busan1225gn",
+    "donga1225tk",
+    "news1_1225gn",
+    "joongang1225cont"
+   ],
+   "date": "2026-12-30",
+   "time": "18:00",
+   "quorum": 688
+  },
+  {
+   "name": "한경국립대",
+   "campus": null,
+   "status": "preparing",
+   "note": "연서명 12/28까지, 충족 시 12/30 13시 개최",
+   "src": [
+    "namu"
+   ]
+  },
+  {
+   "name": "국립경국대",
+   "campus": null,
+   "status": "scheduled",
+   "note": "285명 서명으로 요건 충족, 총학 논의 중 (예전 값: 준비 중·총학 논의 중, 2차 정리뿐) → 12/29 18:30 경북 안동 캠퍼스 중앙광장에서 학생총회를 열어 대법원장 탄핵소추안 가결 규탄 결의의 건 등을 논의할 예정(연합뉴스 종합 12/24 21:34 보도 1곳. 기사는 계명대 12/29 총회에 이어 \"같은 날\"로 적음). 정족수는 기사에 없음. 총학생회 공지 원문은 확인하지 못함 뉴스핌(12/24 21:57)도 12/29 18:30 안동캠퍼스 중앙광장 개최로 보도 — (예전 값) 연합뉴스 1곳 → 2곳(확정) 뉴스1 종합(12/24 21:49)도 12/29 18:30 교내 중앙광장 개최로 보도(3곳). 소집 요구 연서: (예전 값) 285명(2차 정리) → 재학생 356명(뉴스1 1곳) 뉴시스(12/24 21:05, 총학생회 인용)도 12/29 18:30 교내 중앙광장 개최로 보도(4곳). 소집 요구 연서 재학생 356명: (예전 값) 뉴스1 1곳 → 뉴시스도 보도(2곳, 확정). 안건 2건(탄핵소추안 가결 관련 규탄 결의안, 1호 안건 의결에 따른 후속 조치 위임의 건)(뉴시스 1곳). 정족수는 여전히 기사에 없음 중앙일보(12/25 11:20)도 12/29 18:30 캠퍼스 중앙광장 개최로 보도(기존 값과 일치). 정족수는 여전히 기사에 없음 뉴데일리(12/25 12:27)도 12/29 개최로 보도 동아일보(12/25 15:06)도 12/29 18:30 안동캠퍼스 중앙광장 개최로 보도(기존 값과 일치). 정족수는 여전히 기사에 없음 조선비즈(12/25)도 12/29 18:30 소집으로 보도(기존 값과 일치) 데일리한국(12/25 10:37)도 12/29 소집으로 보도(기존 값과 일치) 서울신문(12/25 16:24)도 12/29 18:30 안동캠퍼스 중앙광장 개최로 보도(기존 값과 일치). 정족수는 여전히 기사에 없음",
+   "src": [
+    "namu",
+    "yna1224daegu2",
+    "newspim1224daegu",
+    "news1_1224daegu",
+    "newsis1224gknu",
+    "joongang1225tk",
+    "newdaily1225sched",
+    "donga1225tk",
+    "chosunbiz1225tk",
+    "dailyhk1225tk",
+    "seoul1225tk"
+   ],
+   "date": "2026-12-29",
+   "time": "18:30"
+  },
+  {
+   "name": "한국교원대",
+   "campus": null,
+   "status": "scheduled",
+   "note": "1/10 연서명으로 임시회 소집 요구 (예전 값) 준비 중, 근거 2차 정리뿐 → 한겨레(12/25 09:54, 1곳, 각 대학 총학생회 인스타그램 인용)가 12/28 학생총회 개최로 보도. 시각·장소·정족수와 총학생회 공지 원문은 확인하지 못함",
+   "src": [
+    "namu",
+    "hani1225chungcheong"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "name": "숙명여대",
+   "campus": null,
+   "status": "preparing",
+   "note": "연서명 진행",
+   "src": [
+    "namu"
+   ]
+  },
+  {
+   "name": "성신여대",
+   "campus": null,
+   "status": "preparing",
+   "note": "연서명 진행",
+   "src": [
+    "namu"
+   ]
+  },
+  {
+   "name": "서울여대",
+   "campus": null,
+   "status": "preparing",
+   "note": "연서명 진행",
+   "src": [
+    "namu"
+   ]
+  },
+  {
+   "name": "서경대",
+   "campus": null,
+   "status": "preparing",
+   "note": "연서명 진행",
+   "src": [
+    "namu"
+   ]
+  },
+  {
+   "name": "협성대",
+   "campus": null,
+   "status": "preparing",
+   "note": "연서명 진행",
+   "src": [
+    "namu"
+   ]
+  },
+  {
+   "name": "원광대",
+   "campus": null,
+   "status": "preparing",
+   "note": "연서명 12/25까지",
+   "src": [
+    "namu"
+   ]
+  },
+  {
+   "name": "대구대",
+   "campus": null,
+   "status": "scheduled",
+   "note": "연서명 진행 (예전 값: 준비 중·연서명 진행) → 총학생회가 12/24 제42대 중앙운영위원회에서 '대법원장 탄핵소추안 가결에 따른 긴급 학생총회 소집의 건'을 의결, 12/28 18:00 교내 자유광장에서 학생총회 개최. 안건 2건: 탄핵소추안 가결 규탄 결의, 시국선언문 작성·발표 권한의 운영위원회 위임(매일신문·연합뉴스 12/24 보도 2곳, 장소는 연합뉴스 표기로 경북 경산시 캠퍼스 자유광장). 개의 정족수는 전체 학부 재학생의 10분의 1인 1,400명가량(연합뉴스 1곳, 예전 값: 정족수는 기사에 없음). 소집 연서명은 회칙상 기준인 학부 재학생 20분의 1 이상을 채움(연합뉴스 1곳). 경향신문(12/24 18:02)도 12/28 18:00 경북 경산시 캠퍼스 자유광장 개최, 안건 2건, 12/24 오전 중앙운영위원회 의결을 같은 내용으로 보도(3곳). 개의 정족수 약 1,400명(학부 재학생의 10분의 1)과 소집 연서명 20분의 1 이상 충족은 (예전 값) 연합뉴스 1곳 → 경향신문도 보도(2곳, 확정. 정족수는 어림값) 노컷뉴스(12/24 17:19)도 12/28 18:00 교내 자유광장, 정족수 학부 재학생 10분의 1인 1,400명 이상으로 보도(일시·장소 4곳, 정족수 3곳) 연합뉴스 종합(12/24 21:34)도 같은 값(12/28 18:00, 정족수 1,400명가량)으로 보도 뉴스핌(12/24 21:57)도 12/28 18:00 경산캠퍼스 자유광장, 정족수 약 1,400명으로 보도 뉴스1 종합(12/24 21:49)도 12/28 18:00 경산캠퍼스 자유광장으로 보도. 개회 정족수는 뉴스1이 1,448명으로 적음(다른 매체는 1,400명가량·1,400명 이상) — 둘 다 적음. 소집 요구 연서명에 재학생 1,000명 이상 참여(뉴스1 1곳) 중앙일보(12/25 11:20)도 12/28~30 총회를 소집하는 대구·경북권 6개 대학의 하나로 보도(일시·장소는 이 기사에 없음) 뉴데일리(12/25 12:27)도 12/28 개최로 보도 동아일보(12/25 15:06)도 12/28 18:00 개최로 보도(기존 값과 일치) 조선비즈(12/25)도 12/28 18:00 소집으로 보도(기존 값과 일치) 데일리한국(12/25 10:37)도 12/28 18:00 경북 경산시 캠퍼스 자유광장 개최, 소집 연서명 20분의 1 이상 충족, 12/24 중앙운영위원회 소집 의결로 보도(기존 값과 일치) 서울신문(12/25 16:24)도 12/28 18:00 개최로 보도(기존 값과 일치)",
+   "src": [
+    "namu",
+    "imaeil1224daegu",
+    "yna1224daegu",
+    "khan1224daegu",
+    "nocut1224daegu",
+    "yna1224daegu2",
+    "newspim1224daegu",
+    "news1_1224daegu",
+    "joongang1225tk",
+    "newdaily1225sched",
+    "donga1225tk",
+    "chosunbiz1225tk",
+    "dailyhk1225tk",
+    "seoul1225tk"
+   ],
+   "date": "2026-12-28",
+   "time": "18:00",
+   "quorum": 1400
+  },
+  {
+   "name": "대구가톨릭대",
+   "campus": null,
+   "status": "scheduled",
+   "note": "12/30 18:00 경북 경산시 캠퍼스 소운동장에서 학생총회 소집(연합뉴스 종합 12/24 21:34 보도 1곳). 정족수·안건은 기사에 없음. 총학생회 공지 원문은 확인하지 못함 뉴스핌(12/24 21:57)도 12/30 18:00 경산캠퍼스 소운동장 개최로 보도 — (예전 값) 연합뉴스 1곳 → 2곳(확정) 뉴스1 종합(12/24 21:49)도 12/30 18:00 교내 소운동장 개최로 보도(3곳). 12/24 중앙운영위원회에서 소집을 의결(뉴스1 1곳) 매일신문(12/24 20:43)도 12/30 18:00 교내 소운동장 개최로 보도(4곳). 12/24 중앙운영위원회의 소집 의결 — (예전 값) 뉴스1 1곳 → 매일신문도 보도(2곳, 확정) 중앙일보(12/25 11:20)도 12/30 18:00 경산시 캠퍼스 소운동장 소집으로 보도(기존 값과 일치) 동아일보(12/25 15:06)도 12/30 18:00 경산캠퍼스 소운동장 개최로 보도(기존 값과 일치) 조선비즈(12/25)도 12/30 18:00 소집으로 보도(기존 값과 일치) 데일리한국(12/25 10:37)도 12/30 소집으로 보도(기존 값과 일치) 서울신문(12/25 16:24)도 12/30 18:00 경산캠퍼스 소운동장 개최로 보도(기존 값과 일치)",
+   "src": [
+    "yna1224daegu2",
+    "newspim1224daegu",
+    "news1_1224daegu",
+    "imaeil1224daegu2",
+    "joongang1225tk",
+    "donga1225tk",
+    "chosunbiz1225tk",
+    "dailyhk1225tk",
+    "seoul1225tk"
+   ],
+   "date": "2026-12-30",
+   "time": "18:00"
+  },
+  {
+   "name": "국립순천대",
+   "campus": null,
+   "status": "preparing",
+   "note": "연서명 진행",
+   "src": [
+    "namu"
+   ]
+  },
+  {
+   "name": "한국전통문화대",
+   "campus": null,
+   "status": "preparing",
+   "note": "연서명 진행",
+   "src": [
+    "namu"
+   ]
+  },
+  {
+   "name": "한국기술교육대",
+   "campus": null,
+   "status": "scheduled",
+   "note": "개회 동의 설문 진행 (예전 값) 준비 중, 근거 2차 정리뿐 → 한겨레(12/25 09:54, 1곳, 각 대학 총학생회 인스타그램 인용)가 12/28 학생총회 개최로 보도. 시각·장소·정족수와 총학생회 공지 원문은 확인하지 못함 뉴시스(12/25 17:53)도 12/28 개최로 보도 — (예전 값) 날짜 한겨레 1곳, 시각·장소·정족수 미확인 → 날짜 2곳, 12/28 17:00 제1캠퍼스 담헌실학관 담헌홀·개회 정족수 762명(재학생 3,806명의 5분의 1)은 뉴시스 1곳. 안건: 탄핵소추안 통과 규탄 결의, 후속 조치 권한을 총학생회·중앙운영위원회에 위임. 휴학생·졸업생은 참관만 가능, 정족수 미달에 대비해 당일 22:00까지 개회를 기다릴 계획(뉴시스 1곳). 총학생회 공지 원문은 확인하지 못함.",
+   "src": [
+    "namu",
+    "hani1225chungcheong",
+    "newsis1225daejeon10"
+   ],
+   "date": "2026-12-28",
+   "time": "17:00",
+   "quorum": 762
+  },
+  {
+   "name": "동아방송예술대",
+   "campus": null,
+   "status": "preparing",
+   "note": "연서명 진행",
+   "src": [
+    "namu"
+   ]
+  },
+  {
+   "name": "두원공대",
+   "campus": null,
+   "status": "preparing",
+   "note": "연서명 진행",
+   "src": [
+    "namu"
+   ]
+  },
+  {
+   "name": "동국대",
+   "campus": "WISE",
+   "status": "preparing",
+   "note": "설문조사 후 개최 여부 검토",
+   "src": [
+    "namu"
+   ]
+  },
+  {
+   "name": "국립한국해양대",
+   "campus": null,
+   "status": "preparing",
+   "note": "총의 조사 12/25까지 연합뉴스(12/25, 1곳): 총학생회가 12/22~12/25 온라인 총의 조사 진행 중. 학생총회 개회 정족수는 재학생 5,893명(12/22 기준)의 4분의 1 이상인 1,474명 — (예전 값) 2차 정리뿐 → 언론 보도 1곳. 학생총회 소집은 아직 확정되지 않음 조선일보(12/25 11:19)도 총회 소집 연서명 또는 온라인 총의 조사를 진행 중인 대학으로 보도(세부 내용 없음) 부산노컷뉴스(12/25)도 12/22~12/25 온라인 총의 조사, 개회 정족수는 전체 재학생 5,893명의 4분의 1인 1,474명 이상으로 보도 — (예전 값) 연합뉴스 1곳 → 2곳. 학생총회 소집은 여전히 확정되지 않음 에너지경제(12/25 16:20)는 개최 일정을 아직 확정하지 않았다고 보도(기존 값과 일치). 다른 값: 이 기사는 학생총회 소집 서명을 받는 중이라고 적음 — 기존 값(연합뉴스·부산노컷뉴스 2곳)은 온라인 총의 조사. 기존 값을 그대로 둠",
+   "src": [
+    "namu",
+    "yna1225busan",
+    "chosun1225busan",
+    "nocut1225busan",
+    "ekn1225busan"
+   ],
+   "quorum": 1474
+  },
+  {
+   "name": "광운대",
+   "campus": null,
+   "status": "scheduled",
+   "note": "개최·총투표 의견 설문 (예전 값) 준비 중(개최·총투표 의견 설문), 날짜 없음 → 뉴스핌(12/24)이 대학 정보 플랫폼 케이유니랭크 집계를 인용해 12/28 학생총회 예정으로 보도(1곳). 시각·장소·정족수는 확인하지 못함. 총학생회 공지는 확인하지 못함 (예전 값) 시각 없음 → 데일리저널(12/24 23:48)이 대학가 집계를 인용해 12/28 17:00으로 보도(1곳). 장소·정족수와 총학생회 공지는 확인하지 못함",
+   "src": [
+    "namu",
+    "newspim1224sched",
+    "dailyjn1224sum"
+   ],
+   "date": "2026-12-28",
+   "time": "17:00"
+  },
+  {
+   "name": "경남대",
+   "campus": null,
+   "status": "scheduled",
+   "note": "연서명·수요조사 계획 서울신문(12/24, 1곳): 총학생회가 12/23 오후부터 소집 요구·참여 수요조사 진행 중, 재학생 1,000명 이상이 서명하면 2027-01-04 학생총회 개최 예정 중앙일보(12/24 12:17)도 총회 소집 시 참가 의향 수요조사 중으로 보도(서울신문과 2곳) 서울경제(12/24)도 12/23 18:30부터 수요조사, 재학생 1,000명 이상 서명 시 2027-01-04 개최 예정으로 보도 — (예전 값) 세부 서울신문 1곳 → 2곳 부산일보(12/25)도 소집 요구·수요조사 진행 중, 재학생 1,000명 이상 서명 시 2027-01-04 개최 계획으로 보도 — (예전 값) 세부 2곳 → 3곳 동아일보(12/25 15:06)도 재학생 참여 수요조사 진행 중으로 보도(기존 값과 일치) (예전 값: 준비 중·요건 충족 시 2027-01-04 개최 예정) → 뉴스1(12/25 15:19): 총학생회가 2027-01-04 교내 대운동장에서 학생총회를 연다고 보도(일정 확정·장소 1곳). 12/23부터의 서명에서 1,000명 이상이 소집을 요구해 회칙상 요건을 충족한 것으로 알려졌다고 적음. 개회 정족수는 전체 재학생 7,492명의 4분의 1인 1,873명(뉴스1 1곳). 시각은 기사에 없음. 총학생회 공지 원문은 확인하지 못함 조선일보(12/26 00:39)도 2027-01-04 학생총회 개최로 보도 — (예전 값) 일정 확정은 뉴스1 1곳 → 2곳. 시각은 여전히 기사에 없음.",
+   "src": [
+    "namu",
+    "seoul1224gn",
+    "joongang1224spread",
+    "sedaily1224gn",
+    "busan1225gn",
+    "donga1225tk",
+    "news1_1225gn",
+    "chosun1226online"
+   ],
+   "date": "2027-01-04",
+   "quorum": 1873
+  },
+  {
+   "name": "동서대",
+   "campus": null,
+   "status": "preparing",
+   "note": "총의 조사 12/25까지 재학생 대상 총의 조사를 12/25 20시까지 진행(부산일보(12/24 17:49) 1곳) — (예전 값) 2차 정리뿐 → 언론 보도 1곳 조선일보(12/25 11:19)도 총회 소집 연서명 또는 온라인 총의 조사를 진행 중인 대학으로 보도(세부 내용 없음) 에너지경제(12/25 16:20)도 온라인 총의 조사 진행 중, 개최 일정 미확정으로 보도 — 총의 조사 (예전 값) 부산일보 1곳 → 2곳",
+   "src": [
+    "namu",
+    "busan1224spread",
+    "chosun1225busan",
+    "ekn1225busan"
+   ]
+  },
+  {
+   "name": "울산대",
+   "campus": null,
+   "status": "preparing",
+   "note": "온라인 의견 수렴 12/25까지(2차 정리 기준). 총학생회가 국회에 탄핵소추 근거 설명을 촉구하는 시국선언문 발표(KBS 12/23 보도) 12/30을 목표로 학생총회 개최를 추진(연합뉴스TV 12/24 08:36 보도 1곳) 중앙일보(12/24 12:17): 12/25까지 온라인 설문조사, 500명 이상이 소집을 요구하면 12/30 총회를 열 계획 — (예전 값) 설문 기한은 2차 정리뿐 → 언론 보도 1곳, 12/30 목표는 연합뉴스TV와 2곳. 소집 기준 500명은 1곳 뉴스포스트(12/24 17:20)도 설문 기간(12/23 18:00~12/25 18:00, 총학생회 공식 계정)과 소집 기준 500명을 보도 — 500명 기준은 2곳 다른 값: 연합뉴스TV(12/25 14:09)는 총학생회가 12/25 18시부터 SNS로 학생총회 소집 온라인 설문조사를 진행한다고 보도(1곳) — 기존 값(12/23 18:00~12/25 18:00, 중앙일보·뉴스포스트)과 다름. 어느 쪽이 맞는지 확인하지 못해 둘 다 적음. 상태는 준비 중 그대로 다른 값: 동아일보(12/25 15:06)는 총학생회가 12/30 18시 교내 중앙정원에서 학생총회를 열 예정이라고 보도(1곳) — 기존 보도(설문에서 500명 이상이 소집을 요구하면 12/30 개최)와 달리 조건 없이 적음. 시각·장소는 이 1곳뿐이고 소집 확정 공고를 확인하지 못해 상태는 준비 중 그대로",
+   "src": [
+    "kbs1223ulsan",
+    "namu",
+    "ytv1224spread",
+    "joongang1224spread",
+    "newspost1224",
+    "ytv1225sched",
+    "donga1225tk"
+   ]
+  },
+  {
+   "name": "청운대",
+   "campus": "인천",
+   "status": "preparing",
+   "note": "설문조사 진행",
+   "src": [
+    "namu"
+   ]
+  },
+  {
+   "name": "경희대",
+   "campus": "국제",
+   "status": "scheduled",
+   "note": "12/25 회의에서 학생총회 개최 여부를 논의할 예정으로 전해짐(서울경제(12/24) 보도 1곳). 개최는 정해지지 않음 연합뉴스(매일경제 게재, 12/25 19:00, 1곳): 국제캠퍼스 총학생회가 12/28 18:00 선승관에서 학생총회를 연다고 12/25 밝힘 — (예전 값) 준비 중, 12/25 회의에서 개최 여부 논의 예정 → 예정. 12/25 서면으로 연 제1차 긴급 임시 확대운영위원회에서 소집 안건 가결(재적 59명 중 50명 출석, 찬성 44·반대 0·기권 1·무효 5). 안건 2건: 대법원장 탄핵소추안 가결 규탄 결의안, 결의 결과에 따른 후속 행동을 중앙운영위원회에 위임하는 건. 개회 정족수는 기사에 없음. 총학생회 공지 원문은 확인하지 못함. 조선일보(12/25 19:28)도 총학생회가 12/28 18:00 선승관에서 학생총회를 연다고 12/25 밝혔다고 보도 — 일시·장소 (예전 값) 연합뉴스 1곳 → 2곳(확정). 확대운영위원회 표결(재적 59명 중 50명 출석, 찬성 44·반대 0·기권 1·무효 5)과 안건 2건도 같은 값(2곳). 새로 확인(조선일보 1곳): 총학생회칙상 총학생회장 또는 중앙운영위원 2분의 1 이상, 확대운영위원 4분의 1 이상, 회원 20분의 1 이상의 요구가 있으면 의결을 거쳐 총회를 소집할 수 있음. 개회 정족수는 이 기사에도 없음. 파이낸셜뉴스(12/25 19:52)도 12/28 18:00 선승관, 확대운영위원회 표결(재적 59명 중 50명 출석, 찬성 44·반대 0·기권 1·무효 5), 안건 2건, 총회 소집 요건을 같은 값으로 보도 — 일시·장소 (예전 값) 2곳 → 3곳, 소집 요건 (예전 값) 조선일보 1곳 → 2곳. 개회 정족수는 이 기사에도 없음. 서울경제(12/25 20:04)도 12/28 18:00 선승관, 확대운영위원회 표결, 안건 2건, 총회 소집 요건을 같은 값으로 보도 — 일시·장소 (예전 값) 3곳 → 4곳, 소집 요건 (예전 값) 2곳 → 3곳. 개회 정족수는 이 기사에도 없음.",
+   "src": [
+    "sedaily1224gg",
+    "yna1225khuglobal",
+    "chosun1225khuglobal",
+    "fn1225khuglobal",
+    "sedaily1225khuglobal"
+   ],
+   "date": "2026-12-28",
+   "time": "18:00"
+  },
+  {
+   "name": "대진대",
+   "campus": null,
+   "status": "scheduled",
+   "note": "학생총회 소집 연서명 진행 중: 12/24 10:05 기준 514명(주최 측 집계), 소집 요건 757명(재학생 7,565명의 10분의 1)의 67.9%. 12/22 22시 시작, 12/25 22시까지. 안건은 탄핵소추안 가결 규탄 결의안과 후속 대응의 중앙운영위원회 위임. 요건을 채우면 총학생회에 소집을 요구할 계획 — 총회 일정은 미정. 포천일보(12/24) 보도 1곳 (예전 값) 12/24 10:05 기준 514명(67.9%) → 12/24 12:02 기준 539명(재학 여부 확인 전 잠정 집계, 소집 요건 757명의 71.2%, 218명 남음). 12/24 08:55에 500명을 넘김. 같은 학번은 1명으로 집계, 목표 900명. 총회는 정회원 10분의 1 이상 출석으로 개회, 출석 과반 찬성으로 의결. 성사되면 개교 이래 첫 학생총회(주최 측 설명). CNB뉴스(12/24) 보도 — 연서명·안건·마감 일시는 포천일보와 2곳 (예전 값) 12/24 12:02 기준 539명(71.2%) → 12/25 10:30 기준 787명 서명(잠정 집계)으로 소집 요건 757명을 넘김(한겨레 12/25 보도 1곳, 총학생회 등의 설명 인용). 재학 여부 확인 전 값이며, 12/25 22시 마감 뒤 재학생 서명이 기준을 채우면 총학생회에 소집을 요구할 방침 — 학생총회 소집과 일시는 아직 확정되지 않음. 총학생회 비상대책위원회가 12/24 공식 계정으로 서명 안내를 공유. 연서명 시작·안건 2건·개교 이래 첫 학생총회(주최 측 설명)는 기존 값과 일치(3곳) (예전 값) 준비 중·총회 일시 미정 → 12/29 18:00 교내 체육관에서 비상학생총회 예정: 제35대 학생중앙운영위원회가 12/25 소집을 공고(인천일보 12/25 14:28 보도 1곳, 공고문 인용). 안건은 탄핵소추안 가결 규탄 결의, 결의 결과에 따른 후속 사항의 중앙운영위원회 위임(사전 안건: 집행위원회 진행 위임). 개회 정족수는 재학생 7,567명의 12분의 1인 631명, 의결은 출석 과반 찬성 — 의장의 소집 권한으로 여는 비상학생총회라 일반 학생총회 소집 요구 기준(10분의 1, 757명)과 다름. 재학생 수는 앞선 보도의 7,565명과 2명 다름(둘 다 적음). 연서명: (예전 값) 12/25 10:30 기준 787명 → 12/25 00:29에 757명을 넘겼고 14:00 기준 818명(재학 여부 확인 전 잠정 집계, 같은 학번 중복 제외, 목표 900명). 다른 매체의 확인은 아직 없음 내외뉴스통신(12/25 19:20)도 12/29 18:00 교내 체육관 비상학생총회, 12/25 소집 공고, 안건 2건(사전 안건: 집행위원회 진행 위임), 개회 정족수 631명(재학생 7,567명의 12분의 1)·출석 과반 의결로 보도 — (예전 값) 일시·장소·정족수 인천일보 1곳 → 2곳(확정), 정족수 칸에 631 기입(예전 값: 비어 있음). 연서명은 12/25 13:12 기준 잠정 805명(내외뉴스통신 1곳, 앞서 적은 14:00 기준 818명보다 이른 시각의 값). 총학생회 공고 원문은 확인하지 못함. 경원일보(12/25)도 12/29 18:00 교내 체육관 비상학생총회, 12/25 소집 공고, 안건 2건, 개회 정족수 631명(재학생 7,567명의 12분의 1)·출석 과반 의결, 연서명 12/25 00:29에 757명 초과·13:12 기준 잠정 805명으로 보도 — 기존 값과 일치, (예전 값) 일시·장소·정족수 2곳 → 3곳. 내외뉴스통신 보도와 내용이 거의 같아 따로 취재한 확인인지는 알 수 없음.",
+   "src": [
+    "pcib1224daejin",
+    "cnb1224daejin",
+    "hani1225gyeonggibuk",
+    "incheonilbo1225daejin",
+    "nbn1225daejin",
+    "k1ilbo1225gyeonggibuk"
+   ],
+   "date": "2026-12-29",
+   "time": "18:00",
+   "quorum": 631
+  },
+  {
+   "name": "인제대",
+   "campus": null,
+   "status": "scheduled",
+   "note": "총학생회가 12/25 20시까지 재학생 참여 의사 조사. 전체 재학생 6,436명의 10분의 1인 644명 이상이 참석 의사를 밝히면 12/28 총회 소집 절차에 들어갈 계획 — 총회 일정은 미정. 서울신문(12/24) 보도 1곳 중앙일보(12/24 12:17)도 총회 소집 시 참가 의향 수요조사 중으로 보도(서울신문과 2곳) 서울경제(12/24)도 12/23 20시~12/25 20시 총의 조사, 재학생 6,436명의 10분의 1인 644명, 요건 충족 시 12/28 소집 절차로 보도 — (예전 값) 세부 서울신문 1곳 → 2곳 부산일보(12/25)도 12/25까지 참석 의사 조사, 재학생 6,436명의 10분의 1인 644명 이상이면 12/28 소집 절차로 보도 — (예전 값) 세부 2곳 → 3곳. 조사 결과는 아직 확인되지 않음 동아일보(12/25 15:06)도 재학생 참여 수요조사 진행 중으로 보도(기존 값과 일치). 조사 결과는 여전히 확인되지 않음 (예전 값: 준비 중·일정 미정) → 뉴스1(12/25 15:19): 총학생회가 12/28 18시 김해캠퍼스 대운동장에서 학생총회를 연다고 보도(일시·장소 1곳). 12/23 20시부터의 수요조사에서 12/24 오후까지 재학생 644명 이상이 참석 의사를 밝혀 회칙상 소집 요건 충족. 개회 정족수는 전체 재학생 6,436명의 5분의 1 이상인 1,288명(뉴스1 1곳). 총학생회 공지 원문은 확인하지 못함",
+   "src": [
+    "seoul1224gn",
+    "joongang1224spread",
+    "sedaily1224gn",
+    "busan1225gn",
+    "donga1225tk",
+    "news1_1225gn"
+   ],
+   "date": "2026-12-28",
+   "time": "18:00",
+   "quorum": 1288
+  },
+  {
+   "name": "차의과학대",
+   "campus": null,
+   "date": "2026-12-27",
+   "status": "scheduled",
+   "src": [
+    "newspim1224sched",
+    "ytv1224sum1930",
+    "hani1225gyeonggibuk",
+    "chosunbiz1225tally",
+    "k1ilbo1225gyeonggibuk",
+    "chosun1226online"
+   ],
+   "note": "뉴스핌(12/24)이 대학 정보 플랫폼 케이유니랭크 집계를 인용해 12/27 학생총회 예정으로 보도(1곳, 기사 표기는 \"차의과대학\"). 시각·장소·정족수는 확인하지 못함. 총학생회 공지는 확인하지 못함 (예전 값) 시각·장소·정족수 미확인, 집계 인용 보도 1곳 → 한겨레(12/25)가 비상대책위원회의 12/24 총회 공고를 보도: 12/27 15:00 교내 해솔마당, 재학생 763명 이상 출석 시 개회, 개교 이래 첫 총회(시각·장소·정족수는 한겨레 1곳, 날짜는 2곳). 12/12 국회에 탄핵소추 근거 설명을 요구하는 시국선언. 공고 원문은 확인하지 못함 조선비즈(12/25 21:01)도 12/27 학생총회 예고로 보도. 경원일보(12/25)도 비상대책위원회의 12/24 소집 공고, 12/27 15:00 교내 해솔마당, 재학생 763명 이상 출석 시 개회로 보도 — (예전 값) 시각·장소·정족수 한겨레 1곳 → 2곳. 한겨레 보도와 내용이 같아 따로 취재한 확인인지는 알 수 없음. 공고 원문은 여전히 확인하지 못함. 조선일보(12/26 00:39)도 12/27 학생총회 소집으로 보도(기존 값과 일치).",
+   "time": "15:00",
+   "quorum": 763
+  },
+  {
+   "name": "호남대",
+   "campus": null,
+   "status": "preparing",
+   "note": "총학생회가 학생총회 개최를 준비 중. 교내 대강당 개최를 검토하며 일시·안건은 내부 회의를 거쳐 정할 예정. 학생회칙상 재학생 5분의 1 이상 참석 시 개회, 출석 3분의 2 이상 찬성으로 가결(뉴스1 12/24, 동아일보 게재 1곳) 한국일보(12/24)도 개최 일정과 안건을 논의 중으로 보도(2곳)",
+   "src": [
+    "donga1224honam",
+    "hk1224honam"
+   ]
+  },
+  {
+   "name": "광주대",
+   "campus": null,
+   "status": "preparing",
+   "note": "총학생회가 12/23 SNS로 학생총회 소집 요구·참여 의사 조사를 조속히 실시하겠다고 밝힘. 재적 회원 3분의 1 이상 출석 시 개회, 출석 3분의 2 이상 찬성으로 의결(뉴스1 12/24, 동아일보 게재 1곳) 한국일보(12/24)도 학생 참여 의사를 조사할 계획으로 보도(2곳)",
+   "src": [
+    "donga1224honam",
+    "hk1224honam"
+   ]
+  },
+  {
+   "name": "경성대",
+   "campus": null,
+   "date": "2026-12-28",
+   "status": "scheduled",
+   "src": [
+    "busan1224spread",
+    "kookje1224busan8",
+    "chosun1225busan",
+    "newdaily1225sched",
+    "ekn1225busan"
+   ],
+   "note": "12/28 학생총회 소집(부산일보(12/24 17:49) 1곳). 시각·장소·정족수는 확인하지 못함 국제신문(12/24 19:55)이 12/28 18시 교내 자연관 주차장 앞으로 보도 — (예전 값) 시각·장소 확인하지 못함 → 언론 보도 1곳. 날짜는 부산일보와 2곳. 정족수는 확인하지 못함 조선일보(12/25 11:19)도 12/28 18시 교내 자연관 주차장 앞으로 보도 — 시각·장소 (예전 값) 국제신문 1곳 → 2곳(확정). 정족수는 여전히 확인하지 못함 뉴데일리(12/25 12:27)도 12/28 18시 교내 자연관 주차장 앞으로 보도(시각·장소 3곳). 정족수는 여전히 확인하지 못함 에너지경제(12/25 16:20)도 12/28 18시 자연관 주차장 앞으로 보도(시각·장소 4곳). 정족수는 여전히 확인하지 못함",
+   "time": "18:00"
+  },
+  {
+   "name": "고신대",
+   "campus": null,
+   "status": "preparing",
+   "note": "12/28 개최를 목표로 재학생 대상 총회 소집 연서명을 받는 중(부산일보(12/24 17:49) 1곳) 조선일보(12/25 11:19)도 총회 소집 연서명 또는 온라인 총의 조사를 진행 중인 대학으로 보도(세부 내용 없음) 에너지경제(12/25 16:20)도 학생총회 소집 서명을 받는 중이며 개최 일정은 아직 확정하지 않았다고 보도 — 소집 서명 진행 (예전 값) 부산일보 1곳 → 2곳",
+   "src": [
+    "busan1224spread",
+    "chosun1225busan",
+    "ekn1225busan"
+   ]
+  },
+  {
+   "name": "부산외대",
+   "campus": null,
+   "status": "preparing",
+   "note": "12/23 저녁부터 학생 의견 수렴 진행(부산일보(12/24 17:49) 1곳)",
+   "src": [
+    "busan1224spread"
+   ]
+  },
+  {
+   "name": "총신대",
+   "campus": null,
+   "date": "2026-12-28",
+   "time": "18:00",
+   "status": "scheduled",
+   "note": "데일리저널(12/24 23:48)이 대학가 집계를 인용해 12/28 18:00 학생총회 예정으로 보도(1곳). 장소·정족수·안건과 총학생회 공지는 확인하지 못함",
+   "src": [
+    "dailyjn1224sum"
+   ]
+  },
+  {
+   "name": "KAIST",
+   "campus": null,
+   "date": "2026-12-28",
+   "time": "17:00",
+   "status": "scheduled",
+   "quorum": 510,
+   "src": [
+    "yna1225kaist",
+    "daejon1225kaist",
+    "etoday1225kaist",
+    "news1_1225kaist",
+    "chosun1225kaist",
+    "newspim1225kaist",
+    "channela1225kaist",
+    "seoul1225chung",
+    "khan1225daejeon",
+    "hankyung1225kaist",
+    "mt1225kaist",
+    "joongang1225kaist",
+    "pennmike1225kaist",
+    "dailymag1225kaist",
+    "donga1225kaist",
+    "newdaily1225sched",
+    "gokorea1225kaist",
+    "joongang1225cont",
+    "hankook1225kaist",
+    "obs1225kaist",
+    "newsis1225daejeon10",
+    "tjb1225chung"
+   ],
+   "note": "학부 총학생회가 12/28 17:00 교내 대강당에서 비상학생총회 소집. 안건 2건(탄핵소추안 통과 규탄 결의, 후속 행동의 중앙운영위원회 위임). 소집 대상 학부 재학생·휴학생·수료생 등 5,100명, 510명 이상 출석 시 개회, 안건 통과에는 638명 이상 출석·과반 찬성 필요. 회원 20분의 1 이상 연서와 중앙운영위 의결로 소집(연합뉴스 12/25 보도 1곳, 총학생회 발표 인용) 대전일보(12/25)도 12/28 17:00 교내 대강당(E15), 안건 2건, 소집 대상 5,100명(재학생·휴학생·수료생·유예생), 510명 이상 출석 시 개회, 638명 이상 출석·과반 찬성으로 의결로 보도 — (예전 값) 언론 보도 1곳 → 2곳(둘 다 총학생회 발표 인용) 이투데이(12/25)도 12/28 17:00 교내 대강당, 안건 2건, 소집 대상 5,100명, 510명 이상 출석 시 개회, 638명 이상 출석·과반 찬성으로 보도 — (예전 값) 2곳 → 3곳(모두 총학생회 발표 인용) 뉴스1(12/25)도 12/28 17:00 교내 대강당, 안건 2건, 전체 학생 5,100명 중 10분의 1 이상 참여 시 개회, 638명 이상 출석·과반 찬성으로 보도 — (예전 값) 3곳 → 4곳(모두 총학생회 발표 인용) 조선일보(12/25 08:56)도 12/28 17:00 교내 대강당, 안건 2건, 소집 대상 5,100명, 510명 이상 출석 시 개회, 638명 이상 출석·과반 찬성으로 보도 — (예전 값) 4곳 → 5곳(모두 총학생회 발표 인용) 뉴스핌(12/25)·채널A(12/25)도 12/28 17:00 교내 대강당, 안건 2건, 소집 대상 5,100명, 510명 이상 출석 시 개회, 638명 이상 출석·과반 찬성으로 보도 — (예전 값) 5곳 → 7곳(모두 총학생회 공고 인용) 서울신문(12/25)도 12/28 17:00 교내 대강당, 안건 2건, 소집 대상 5,100명(학부 재학생·휴학생·수료생 등), 510명 이상 출석 시 개회, 638명 이상 출석·과반 찬성으로 보도 — (예전 값) 7곳 → 8곳(모두 총학생회 발표 인용). 앞서 총학생회 차원의 대응 여부를 묻는 학생 투표에서 88.48%(1,321명)가 대응해야 한다고 답함(서울신문 보도 1곳) 경향신문(12/25 09:58)도 12/28 17:00 교내 대강당, 안건 2건, 5,100명 중 510명 이상 출석 시 성사, 638명 이상 출석·과반 찬성으로 보도 — (예전 값) 8곳 → 9곳(모두 총학생회 발표 인용) 한국경제·머니투데이(12/25)도 12/28 17:00 교내 대강당, 안건 2건, 5,100명, 510명 이상(10분의 1) 출석 시 개회, 638명 이상 출석·과반 찬성으로 보도 — (예전 값) 9곳 → 11곳(모두 총학생회 공고 인용) 중앙일보(미주중앙일보 게재, 12/25 10:23)도 12/28 17:00 교내 대강당, 안건 2건, 5,100명, 510명 이상 출석 시 개회, 638명 이상 출석·과반 찬성으로 보도 — (예전 값) 11곳 → 12곳(모두 총학생회 공고 인용) 펜앤마이크(12/25)도 12/28 17:00 교내 대강당, 안건 2건, 5,100명, 510명 이상 출석 시 개회, 638명 이상 출석·과반 찬성으로 보도 — (예전 값) 12곳 → 13곳(모두 총학생회 공고 인용) 데일리매거진(12/25)도 12/28 17:00 교내 대강당, 안건 2건, 510명 이상 출석 시 개회, 638명 이상 출석·과반 찬성으로 보도 — (예전 값) 13곳 → 14곳(모두 총학생회 발표 인용) 동아일보(12/25)도 12/28 17:00 교내 대강당, 안건 2건, 5,100명 중 10분의 1 이상 참석 시 개회, 638명 이상 출석·과반 찬성으로 보도 — (예전 값) 14곳 → 15곳(모두 총학생회 발표 인용) 뉴데일리(12/25 12:27)도 12/28 비상학생총회 소집, 안건 2건(규탄 결의, 후속 행동 중앙운영위원회 위임)으로 보도(총학생회 인용, 16곳). 시각·장소·정족수는 이 기사에 없음 공감신문(12/25)도 12/28 17:00 교내 대강당, 안건 2건, 5,100명, 510명 이상 출석 시 개회, 638명 이상 출석·과반 찬성으로 보도 — 연합뉴스 보도와 내용이 같아 근거 수(16곳)에 더하지 않음 중앙일보(12/25 17:10)도 12/28 소집으로 보도. 한국일보(12/25 18:00)도 12/28 17:00 교내 대강당, 안건 2건, 5,100명, 510명 이상 출석 시 개회, 638명 이상 출석·과반 찬성, 20분의 1 이상 연서와 중앙운영위원회 의결로 소집으로 보도 — 기존 값과 일치(총학생회 SNS 인용, 근거에 한국일보 추가). OBS경인TV(12/25 15:04)도 12/28 17:00 비상학생총회 소집, 규탄 결의 안건으로 보도 — 기존 값과 일치(근거에 OBS 추가, 장소·정족수는 이 기사에 없음). 뉴시스(12/25 17:53)도 12/28 17:00 교내 대강당, 638명 이상 출석·과반 찬성으로 의결, 중앙운영위원회 의결과 20분의 1 이상 연서로 소집으로 보도 — 기존 값과 일치(근거에 뉴시스 추가). TJB(12/25 18:35)도 12/28 비상학생총회, 638명 이상 출석·과반 찬성으로 통과로 보도 — 기존 값과 일치(근거에 TJB 추가, 시각·장소는 이 기사에 없음)."
+  },
+  {
+   "name": "국립공주대",
+   "campus": null,
+   "date": "2026-12-30",
+   "status": "scheduled",
+   "src": [
+    "yna1225kaist",
+    "daejon1225kaist",
+    "hani1225chungcheong",
+    "newdaily1225sched",
+    "newsis1225daejeon10",
+    "tjb1225chung"
+   ],
+   "note": "연합뉴스(12/25)가 12/30 학생총회 예정으로 보도(1곳). 시각·장소·정족수와 총학생회 공지는 확인하지 못함 대전일보(12/25)도 12/30 총회 예정으로 보도 — (예전 값) 1곳 → 2곳. 시각·장소·정족수는 여전히 확인하지 못함 한겨레(12/25 09:54)도 12/30 총회로 보도(3곳). 시각·장소·정족수는 여전히 확인하지 못함 뉴데일리(12/25 12:27)도 12/30 총회로 보도(4곳). 시각·장소·정족수는 여전히 확인하지 못함 뉴시스(12/25 17:53)도 12/30 총회로 보도(5곳). 시각·장소·정족수는 여전히 확인하지 못함. TJB(12/25 18:35)도 12/30 총회로 보도(6곳). 시각·장소·정족수는 여전히 확인하지 못함."
+  },
+  {
+   "name": "목원대",
+   "campus": null,
+   "status": "preparing",
+   "note": "총학생회가 학생총회 소집을 위한 연서명 시작(뉴스1 12/25 08:54 보도 1곳, 총학생회 공지 인용). 학생회칙상 600명 이상 소집 요구 시 총학생회장이 소집, 개회에는 전체 회원(학부 재학생 7,646명)의 5분의 1인 1,530명 이상 출석 필요. 연서명·총회 대상은 학부 재학생. 학생총회 소집과 일시는 아직 확정되지 않음 뉴스핌(12/25)도 연서명 시작, 600명 이상 소집 요구 시 소집, 학부 재학생 7,646명의 5분의 1인 1,530명 이상 참석 필요로 보도(2곳). 일시는 아직 확정되지 않음 한겨레(12/25 09:54)도 총회 소집을 위한 연서명 등 학생 의견 수렴을 보도(3곳), 마감은 12/26(한겨레 1곳). 일시는 아직 확정되지 않음 경향신문(12/25 09:58)도 12/26까지 연서명, 600명 이상 동의 시 날짜를 정해 소집으로 보도 — (예전 값) 마감 12/26 한겨레 1곳 → 2곳 뉴시스(12/25 17:53)도 연서명 진행 중, 600명 이상 소집 요구 시 소집, 재학생 7,646명의 5분의 1인 1,530명 이상 참석 필요로 보도(기존 값과 일치). 일시는 아직 확정되지 않음.",
+   "src": [
+    "news1_1225hannam",
+    "newspim1225hannam",
+    "hani1225chungcheong",
+    "khan1225daejeon",
+    "newsis1225daejeon10"
+   ],
+   "quorum": 1530
+  },
+  {
+   "name": "호서대",
+   "campus": null,
+   "status": "preparing",
+   "note": "학생총회를 열기 위해 12/26까지 연서명 등 학생 의견을 받는 중(한겨레 12/25 09:54 보도 1곳, 총학생회 인스타그램 인용). 학생총회 소집과 일시는 아직 확정되지 않음. 총학생회 공지 원문은 확인하지 못함 대전MBC(12/25 20:40)도 학생총회 소집 추진으로 보도 — (예전 값) 한겨레 1곳 → 2곳. 일시는 아직 확정되지 않음.",
+   "src": [
+    "hani1225chungcheong",
+    "tjmbc1225"
+   ]
+  },
+  {
+   "name": "선문대",
+   "campus": null,
+   "status": "preparing",
+   "note": "학생총회를 열기 위해 12/27까지 연서명 등 학생 의견을 받는 중(한겨레 12/25 09:54 보도 1곳, 총학생회 인스타그램 인용). 학생총회 소집과 일시는 아직 확정되지 않음. 총학생회 공지 원문은 확인하지 못함 대전MBC(12/25 20:40)도 학생총회 소집 추진으로 보도 — (예전 값) 한겨레 1곳 → 2곳. 일시는 아직 확정되지 않음.",
+   "src": [
+    "hani1225chungcheong",
+    "tjmbc1225"
+   ]
+  },
+  {
+   "name": "한서대",
+   "campus": null,
+   "status": "preparing",
+   "note": "학생총회를 열기 위해 12/27까지 연서명 등 학생 의견을 받는 중(한겨레 12/25 09:54 보도 1곳, 총학생회 인스타그램 인용). 학생총회 소집과 일시는 아직 확정되지 않음. 총학생회 공지 원문은 확인하지 못함",
+   "src": [
+    "hani1225chungcheong"
+   ]
+  },
+  {
+   "name": "대전대",
+   "campus": null,
+   "date": "2026-12-30",
+   "status": "scheduled",
+   "note": "총학생회가 12/30 학생총회 개최를 예정하고 사전 참여 수요조사를 진행 중(경향신문 12/25 09:58 보도 1곳). 시각·장소·정족수·안건은 확인하지 못함. 총학생회 공지 원문은 확인하지 못함 뉴스1(12/25 16:05): 총학생회가 12/25 공식 SNS로 12/30 17:00 교내 광장 학생총회를 공고 — (예전 값) 개최 예정·수요조사 중, 시각·장소·안건 미확인(경향신문 1곳) → 날짜 2곳, 시각·장소·안건은 뉴스1 1곳. 안건 2건: 대법원장 탄핵소추안 통과 규탄 결의, 결의 결과에 따른 후속 행동을 전체학생대표자회의에 위임. 사전 참여 조사에서 12/24 참여 의사를 밝힌 학생이 소집 기준 678명을 넘어 개최를 결정. 개회 정족수는 기사에 없음. 총학생회 공지 원문은 확인하지 못함 뉴시스(12/25 17:53)도 12/30 17:00 교내 광장, 안건 2건, 사전 참여 조사에서 소집 기준 678명을 넘어 개최 결정으로 보도 — (예전 값) 시각·장소·안건 뉴스1 1곳 → 2곳, 날짜 3곳. 개회 정족수는 여전히 기사에 없음.",
+   "src": [
+    "khan1225daejeon",
+    "news1_1225daejeonu",
+    "newsis1225daejeon10"
+   ],
+   "time": "17:00"
+  },
+  {
+   "name": "우송대",
+   "campus": null,
+   "status": "preparing",
+   "note": "총학생회가 학생총회 개최 여부를 정하기 위해 12/28 긴급 임시대의원회를 소집(경향신문 12/25 09:58 보도 1곳). 학생총회 소집과 일시는 아직 확정되지 않음. 총학생회 공지 원문은 확인하지 못함 뉴스1(12/25 16:05)도 대의원회와 총학생회가 학생총회 개최 여부를 심의·의결하기 위해 12/28 긴급 임시대의원회를 열기로 했다고 보도 — (예전 값) 경향신문 1곳 → 2곳. 학생총회 일시는 아직 정해지지 않음 뉴시스(12/25 17:53)도 12/28 긴급 임시대의원회에서 학생총회 개최 여부를 심의·의결할 예정으로 보도(3곳). 학생총회 일시는 아직 정해지지 않음.",
+   "src": [
+    "khan1225daejeon",
+    "news1_1225daejeonu",
+    "newsis1225daejeon10"
+   ]
+  },
+  {
+   "name": "장로회신학대",
+   "campus": null,
+   "date": "2026-12-31",
+   "status": "scheduled",
+   "note": "중앙일보(12/25 17:10) 보도 1곳: 12/31 총회 소집. 시각·장소·안건·정족수는 기사에 없어 확인하지 못함. 총학생회 공지 원문은 확인하지 못함",
+   "src": [
+    "joongang1225cont"
+   ]
+  },
+  {
+   "name": "경일대",
+   "campus": null,
+   "status": "preparing",
+   "note": "학생총회 소집을 위한 온라인 의견 수렴 진행 중. 전체 학생의 20% 수준인 1,300여 명이 소집을 요구하면 학생총회를 열 방침(데일리한국 12/25 10:37 보도 1곳). 학생총회 소집과 일시는 아직 확정되지 않음. 총학생회 공지 원문은 확인하지 못함",
+   "src": [
+    "dailyhk1225tk"
+   ]
+  },
+  {
+   "name": "DGIST",
+   "campus": null,
+   "date": "2026-12-26",
+   "time": "18:00",
+   "status": "scheduled",
+   "note": "대구경북과학기술원(DGIST) 총학생회가 12/26 18:00 대강당에서 '대법원장 탄핵소추 규탄'을 안건으로 상정한 학생총회를 연다고 12/25 밝힘(동아일보 12/25 20:16 보도 1곳). 12/26 개최는 이데일리(12/25 16:03)·중앙일보(12/25 17:10)도 보도(날짜 3곳). 시각·장소는 동아일보 1곳. 개회 정족수와 총학생회 공지 원문은 확인하지 못함 조선비즈(12/25 21:01)도 12/26 학생총회 소집으로 보도.",
+   "src": [
+    "donga1225holiday",
+    "edaily1225myongji",
+    "joongang1225cont",
+    "chosunbiz1225tally"
+   ]
+  },
+  {
+   "name": "한동대",
+   "campus": null,
+   "date": "2026-12-27",
+   "status": "scheduled",
+   "note": "조선비즈(12/25 21:01)가 12/27 학생총회 예고로 보도(1곳, 같은 기사는 학생총회 현황 집계 '시국 투데이'를 인용). 시각·장소·정족수·안건과 총학생회 공지 원문은 확인하지 못함",
+   "src": [
+    "chosunbiz1225tally"
+   ]
+  },
+  {
+   "name": "한국성서대",
+   "campus": null,
+   "date": "2026-12-27",
+   "status": "scheduled",
+   "note": "조선비즈(12/25 21:01)가 12/27 학생총회 예고로 보도(1곳, 같은 기사는 학생총회 현황 집계 '시국 투데이'를 인용). 시각·장소·정족수·안건과 총학생회 공지 원문은 확인하지 못함",
+   "src": [
+    "chosunbiz1225tally"
+   ]
+  }
+ ],
+ "jointActions": [
+  {
+   "date": "2026-12-13",
+   "event": "전국 대학 총학생회 공동행동 결성",
+   "src": [
+    "namu",
+    "yna1222police"
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "event": "전국 대학생 총의 조사(12/17~19): 응답 13,803건, 탄핵소추 반대 94.78%, 찬성 3.69%",
+   "src": [
+    "etoday1221"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "event": "신촌 총궐기 후 국회 행진. 32개 대학 공동 시국선언. 주최 측 추산 약 4,600명(19:30) → 약 8,500명(22:00, 국회 앞). 22:53경 충돌 없이 종료",
+   "src": [
+    "etoday1223",
+    "newdaily1223",
+    "yna1223rally",
+    "joongang1223",
+    "tf1223",
+    "mbc1223"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "event": "공동행동, 정치권과 만나 학생들의 요구를 전하고 책임 있는 응답을 듣겠다는 입장을 밝힘. 추가 집회 등 후속 계획은 참여 총학생회 논의로 정하기로 함. 공동행동이 먼저 만남을 제안할 계획이며 우선 더불어민주당과의 면담을 추진, 대상·일정은 미정(뉴스1 보도). 경향신문(12/25 16:05): 공동행동이 다음 주 중 회의를 소집해 정치권과의 만남, 다음 집회 여부 등 후속 행동을 논의할 예정이며 소속 학교 대표자들의 결정에 따르기로 함. 2차 총궐기대회는 검토 단계로 일시·장소는 정해지지 않음",
+   "src": [
+    "yna1224contact",
+    "hankyung1224contact",
+    "donga1224contact",
+    "news1_1224invite",
+    "khan1225joint"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "event": "헌재 첫 변론준비기일 15:00",
+   "src": [
+    "newdaily1223"
+   ]
+  }
+ ]
+}

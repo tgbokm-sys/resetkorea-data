@@ -1,0 +1,40 @@
+{
+ "updatedAt": "2026-12-25T09:31+09:00",
+ "note": "최근 1주 유튜브 조회수 순(언론사·학내 언론 공식 채널). 조회수는 확인 시각 기준. 3일마다 갱신.",
+ "items": [
+  {
+   "kind": "video",
+   "title": "[LIVE] 국회의 대법원장 탄핵소추 규탄 여부에 관한 서울대학교 전체학생총회 | SUB × 대학신문 공동 중계",
+   "source": "서울대학교 대학신문 및 서울대학교 방송 SUB",
+   "views": 2579998,
+   "link": "https://www.youtube.com/watch?v=eA6AbTkSXPI",
+   "thumb": "https://i.ytimg.com/vi/eA6AbTkSXPI/hqdefault.jpg",
+   "checkedAt": "2026-12-25T09:31+09:00",
+   "url": "https://www.youtube.com/watch?v=eA6AbTkSXPI",
+   "viewsText": "258만"
+  },
+  {
+   "kind": "video",
+   "title": "[현장영상] \"탄핵 주도한 사람들 책임져야\" 분노한 대학생들, 민주당 의원들 앞에서 '대폭격'",
+   "source": "OBS뉴스",
+   "views": 1807351,
+   "link": "https://www.youtube.com/watch?v=94I14IxcPYk",
+   "thumb": "https://i.ytimg.com/vi/94I14IxcPYk/hqdefault.jpg",
+   "checkedAt": "2026-12-25T09:31+09:00",
+   "url": "https://www.youtube.com/watch?v=94I14IxcPYk",
+   "viewsText": "181만"
+  },
+  {
+   "kind": "video",
+   "title": "[속보] 탄핵 반대 고대생 학생 총회서 \"저 좌파입니다\" [뉴스플레이리스트] / 채널A",
+   "source": "채널A News",
+   "views": 1500374,
+   "link": "https://www.youtube.com/watch?v=TrcH2vZBLbM",
+   "thumb": "https://i.ytimg.com/vi/TrcH2vZBLbM/hqdefault.jpg",
+   "checkedAt": "2026-12-25T09:31+09:00",
+   "url": "https://www.youtube.com/watch?v=TrcH2vZBLbM",
+   "viewsText": "150만"
+  }
+ ],
+ "basis": "유튜브 언론사·학내 언론 채널 · 이번 주 조회수순"
+}
